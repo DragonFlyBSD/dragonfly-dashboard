@@ -1,5 +1,5 @@
 {
-  "authority_hash": "4c3ae9478b8b9f3391caa1f3febf547ccd9cd822e3510c246d8efbb919a35e1b",
+  "authority_hash": "cfb01a2a417abd41915bc9eb3ba4ab6a31ae626ecf8286239406c0aa3aa8190d",
   "cascades": [
     {
       "source_label": "kernel",
@@ -185,7 +185,7 @@
     }
   ],
   "critical_count": 0,
-  "data_hash": "2a7ddd4c904e41640ac894741ce0313b6ce546f234b7161800adc5839c83db8a",
+  "data_hash": "fd94ead0b8384754a46c3d20888b07b6b8205937d1858e22b3c46ebcf8dd7a37",
   "flow": {
     "labels": [
       "accounting",
@@ -4510,7 +4510,7 @@
     ],
     "total_cross_label_deps": 43
   },
-  "generated_at": "2026-11-28T12:00:21Z",
+  "generated_at": "2026-11-29T23:13:40Z",
   "healthy_count": 0,
   "labels": [
     {
@@ -4519,7 +4519,7 @@
       "open_count": 31,
       "closed_count": 4,
       "blocked_count": 28,
-      "health": 65,
+      "health": 63,
       "health_level": "warning",
       "attention_score": 2.026407413217273,
       "normalized_score": 1,
@@ -4657,10 +4657,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-13T19:24:57Z",
-        "avg_days_since_update": 1.1301221149494585,
+        "avg_days_since_update": 2.5977082559742266,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 95
+        "freshness_score": 90
       },
       "flow": {
         "incoming_deps": 10,
@@ -4692,7 +4692,7 @@
       "open_count": 10,
       "closed_count": 0,
       "blocked_count": 1,
-      "health": 47,
+      "health": 46,
       "health_level": "warning",
       "attention_score": 2,
       "normalized_score": 0.9869683593511204,
@@ -4825,10 +4825,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-13T19:24:57Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.148155164576377,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 4,
@@ -4864,7 +4864,7 @@
       "open_count": 5,
       "closed_count": 0,
       "blocked_count": 1,
-      "health": 47,
+      "health": 46,
       "health_level": "warning",
       "attention_score": 2,
       "normalized_score": 0.9869683593511204,
@@ -4997,10 +4997,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-13T19:24:57Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 4,
@@ -5036,7 +5036,7 @@
       "open_count": 5,
       "closed_count": 0,
       "blocked_count": 1,
-      "health": 47,
+      "health": 45,
       "health_level": "warning",
       "attention_score": 1.9999999999999996,
       "normalized_score": 0.9869683593511202,
@@ -5169,10 +5169,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-13T19:24:58Z",
-        "avg_days_since_update": 0.8645991161442014,
+        "avg_days_since_update": 2.3321852571689696,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 96
+        "freshness_score": 91
       },
       "flow": {
         "incoming_deps": 4,
@@ -5208,7 +5208,7 @@
       "open_count": 2,
       "closed_count": 0,
       "blocked_count": 1,
-      "health": 48,
+      "health": 46,
       "health_level": "warning",
       "attention_score": 1.9999999999999998,
       "normalized_score": 0.9869683593511203,
@@ -5337,10 +5337,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-13T19:24:58Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 4,
@@ -5376,7 +5376,7 @@
       "open_count": 25,
       "closed_count": 6,
       "blocked_count": 8,
-      "health": 64,
+      "health": 63,
       "health_level": "warning",
       "attention_score": 1.4418374667173819,
       "normalized_score": 0.7115239794885151,
@@ -5524,10 +5524,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-07T12:16:53Z",
-        "avg_days_since_update": 0.9336829124404977,
+        "avg_days_since_update": 2.401269053465267,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 96
+        "freshness_score": 91
       },
       "flow": {
         "incoming_deps": 13,
@@ -5567,7 +5567,7 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 52,
+      "health": 50,
       "health_level": "warning",
       "attention_score": 1,
       "normalized_score": 0.4934841796755602,
@@ -5672,10 +5672,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-25T16:53:01Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 0,
@@ -5701,7 +5701,7 @@
       "open_count": 2,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 52,
+      "health": 50,
       "health_level": "warning",
       "attention_score": 1,
       "normalized_score": 0.4934841796755602,
@@ -5818,10 +5818,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-10T15:22:09Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 0,
@@ -5847,7 +5847,7 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 52,
+      "health": 50,
       "health_level": "warning",
       "attention_score": 1,
       "normalized_score": 0.4934841796755602,
@@ -5960,10 +5960,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-13T19:24:59Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 0,
@@ -5989,7 +5989,7 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 51,
+      "health": 50,
       "health_level": "warning",
       "attention_score": 1,
       "normalized_score": 0.4934841796755602,
@@ -6098,10 +6098,10 @@
       "freshness": {
         "most_recent_update": "2026-11-26T21:35:20Z",
         "oldest_open_issue": "2026-11-25T23:00:10Z",
-        "avg_days_since_update": 1.6007079124404975,
+        "avg_days_since_update": 3.0682940534652663,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 94
+        "freshness_score": 89
       },
       "flow": {
         "incoming_deps": 0,
@@ -6127,7 +6127,7 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 52,
+      "health": 50,
       "health_level": "warning",
       "attention_score": 1,
       "normalized_score": 0.4934841796755602,
@@ -6240,10 +6240,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-10T15:22:09Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 0,
@@ -6269,7 +6269,7 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 52,
+      "health": 50,
       "health_level": "warning",
       "attention_score": 1,
       "normalized_score": 0.4934841796755602,
@@ -6382,10 +6382,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-13T19:25:00Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 0,
@@ -6411,7 +6411,7 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 52,
+      "health": 50,
       "health_level": "warning",
       "attention_score": 1,
       "normalized_score": 0.4934841796755602,
@@ -6524,10 +6524,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-13T19:25:00Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 0,
@@ -6553,7 +6553,7 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 52,
+      "health": 50,
       "health_level": "warning",
       "attention_score": 1,
       "normalized_score": 0.4934841796755602,
@@ -6670,10 +6670,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-13T19:24:59Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 0,
@@ -6699,7 +6699,7 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 52,
+      "health": 50,
       "health_level": "warning",
       "attention_score": 1,
       "normalized_score": 0.4934841796755602,
@@ -6808,10 +6808,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-07T12:16:53Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 0,
@@ -6837,7 +6837,7 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 52,
+      "health": 50,
       "health_level": "warning",
       "attention_score": 1,
       "normalized_score": 0.4934841796755602,
@@ -6946,10 +6946,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-20T12:38:21Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 0,
@@ -6975,7 +6975,7 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 52,
+      "health": 50,
       "health_level": "warning",
       "attention_score": 1,
       "normalized_score": 0.4934841796755602,
@@ -7084,10 +7084,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-14T12:32:02Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 0,
@@ -7113,7 +7113,7 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 52,
+      "health": 50,
       "health_level": "warning",
       "attention_score": 1,
       "normalized_score": 0.4934841796755602,
@@ -7230,10 +7230,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-13T19:24:58Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 0,
@@ -7259,7 +7259,7 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 52,
+      "health": 50,
       "health_level": "warning",
       "attention_score": 1,
       "normalized_score": 0.4934841796755602,
@@ -7372,10 +7372,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-13T19:24:57Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 0,
@@ -7401,7 +7401,7 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 51,
+      "health": 50,
       "health_level": "warning",
       "attention_score": 1,
       "normalized_score": 0.4934841796755602,
@@ -7514,10 +7514,10 @@
       "freshness": {
         "most_recent_update": "2026-11-26T21:35:18Z",
         "oldest_open_issue": "2026-11-19T00:18:51Z",
-        "avg_days_since_update": 1.6007310605886458,
+        "avg_days_since_update": 3.0683172016134144,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 94
+        "freshness_score": 89
       },
       "flow": {
         "incoming_deps": 0,
@@ -7543,7 +7543,7 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 52,
+      "health": 50,
       "health_level": "warning",
       "attention_score": 1,
       "normalized_score": 0.4934841796755602,
@@ -7656,10 +7656,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-07T12:54:56Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 0,
@@ -7685,7 +7685,7 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 52,
+      "health": 50,
       "health_level": "warning",
       "attention_score": 1,
       "normalized_score": 0.4934841796755602,
@@ -7790,10 +7790,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-25T16:53:01Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 0,
@@ -7819,7 +7819,7 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 52,
+      "health": 50,
       "health_level": "warning",
       "attention_score": 1,
       "normalized_score": 0.4934841796755602,
@@ -7928,10 +7928,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-20T12:38:21Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 0,
@@ -7957,7 +7957,7 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 52,
+      "health": 50,
       "health_level": "warning",
       "attention_score": 1,
       "normalized_score": 0.4934841796755602,
@@ -8074,10 +8074,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-13T19:24:59Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 0,
@@ -8103,7 +8103,7 @@
       "open_count": 3,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 52,
+      "health": 50,
       "health_level": "warning",
       "attention_score": 1,
       "normalized_score": 0.4934841796755602,
@@ -8224,10 +8224,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-07T12:54:56Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 0,
@@ -8253,7 +8253,7 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 52,
+      "health": 50,
       "health_level": "warning",
       "attention_score": 1,
       "normalized_score": 0.4934841796755602,
@@ -8358,10 +8358,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-19T00:18:50Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 0,
@@ -8387,7 +8387,7 @@
       "open_count": 2,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 52,
+      "health": 50,
       "health_level": "warning",
       "attention_score": 1,
       "normalized_score": 0.4934841796755602,
@@ -8504,10 +8504,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-13T19:25:00Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 0,
@@ -8533,7 +8533,7 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 52,
+      "health": 50,
       "health_level": "warning",
       "attention_score": 1,
       "normalized_score": 0.4934841796755602,
@@ -8642,10 +8642,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-20T15:50:10Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 0,
@@ -8671,7 +8671,7 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 52,
+      "health": 50,
       "health_level": "warning",
       "attention_score": 1,
       "normalized_score": 0.4934841796755602,
@@ -8784,10 +8784,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-13T19:24:59Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 0,
@@ -8813,7 +8813,7 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 52,
+      "health": 50,
       "health_level": "warning",
       "attention_score": 1,
       "normalized_score": 0.4934841796755602,
@@ -8918,10 +8918,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-19T09:55:54Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 0,
@@ -8947,7 +8947,7 @@
       "open_count": 2,
       "closed_count": 1,
       "blocked_count": 0,
-      "health": 54,
+      "health": 53,
       "health_level": "warning",
       "attention_score": 0.3333333333333333,
       "normalized_score": 0.16449472655852007,
@@ -9072,10 +9072,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-13T19:24:57Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 0,
@@ -9101,7 +9101,7 @@
       "open_count": 2,
       "closed_count": 1,
       "blocked_count": 0,
-      "health": 54,
+      "health": 53,
       "health_level": "warning",
       "attention_score": 0.3333333333333333,
       "normalized_score": 0.16449472655852007,
@@ -9226,10 +9226,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-10T15:24:23Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 0,
@@ -9255,7 +9255,7 @@
       "open_count": 2,
       "closed_count": 1,
       "blocked_count": 0,
-      "health": 54,
+      "health": 53,
       "health_level": "warning",
       "attention_score": 0.3333333333333333,
       "normalized_score": 0.16449472655852007,
@@ -9380,10 +9380,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-07T12:54:56Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 0,
@@ -9409,7 +9409,7 @@
       "open_count": 2,
       "closed_count": 1,
       "blocked_count": 0,
-      "health": 54,
+      "health": 52,
       "health_level": "warning",
       "attention_score": 0.3333333333333333,
       "normalized_score": 0.16449472655852007,
@@ -9534,10 +9534,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-07T12:16:53Z",
-        "avg_days_since_update": 1.140638467996053,
+        "avg_days_since_update": 2.608224609020822,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 95
+        "freshness_score": 90
       },
       "flow": {
         "incoming_deps": 0,
@@ -9563,7 +9563,7 @@
       "open_count": 1,
       "closed_count": 1,
       "blocked_count": 0,
-      "health": 56,
+      "health": 55,
       "health_level": "warning",
       "attention_score": 0.25,
       "normalized_score": 0.12337104491889005,
@@ -9684,10 +9684,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-19T00:18:51Z",
-        "avg_days_since_update": 1.6007310605886458,
+        "avg_days_since_update": 3.0683172016134144,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 94
+        "freshness_score": 89
       },
       "flow": {
         "incoming_deps": 0,
@@ -9713,7 +9713,7 @@
       "open_count": 1,
       "closed_count": 1,
       "blocked_count": 0,
-      "health": 56,
+      "health": 55,
       "health_level": "warning",
       "attention_score": 0.25,
       "normalized_score": 0.12337104491889005,
@@ -9834,10 +9834,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-19T00:18:51Z",
-        "avg_days_since_update": 1.6007310605886458,
+        "avg_days_since_update": 3.0683172016134144,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 94
+        "freshness_score": 89
       },
       "flow": {
         "incoming_deps": 0,
@@ -9863,7 +9863,7 @@
       "open_count": 1,
       "closed_count": 1,
       "blocked_count": 0,
-      "health": 54,
+      "health": 53,
       "health_level": "warning",
       "attention_score": 0.25,
       "normalized_score": 0.12337104491889005,
@@ -9984,10 +9984,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-07T12:54:56Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 0,
@@ -10013,7 +10013,7 @@
       "open_count": 1,
       "closed_count": 1,
       "blocked_count": 0,
-      "health": 54,
+      "health": 53,
       "health_level": "warning",
       "attention_score": 0.25,
       "normalized_score": 0.12337104491889005,
@@ -10134,10 +10134,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-07T12:54:56Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 0,
@@ -10163,7 +10163,7 @@
       "open_count": 21,
       "closed_count": 3,
       "blocked_count": 21,
-      "health": 59,
+      "health": 57,
       "health_level": "warning",
       "attention_score": 0.20309477724912098,
       "normalized_score": 0.10022405954717309,
@@ -10282,10 +10282,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-20T12:59:52Z",
-        "avg_days_since_update": 1.218129098507517,
+        "avg_days_since_update": 2.685715239532286,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 95
+        "freshness_score": 90
       },
       "flow": {
         "incoming_deps": 2,
@@ -10314,7 +10314,7 @@
       "open_count": 1,
       "closed_count": 1,
       "blocked_count": 0,
-      "health": 57,
+      "health": 56,
       "health_level": "warning",
       "attention_score": 0.17543868096793097,
       "normalized_score": 0.08657621356082174,
@@ -10431,10 +10431,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-25T21:58:43Z",
-        "avg_days_since_update": 1.6005805976256828,
+        "avg_days_since_update": 3.068166738650451,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 94
+        "freshness_score": 89
       },
       "flow": {
         "incoming_deps": 0,
@@ -10460,7 +10460,7 @@
       "open_count": 2,
       "closed_count": 2,
       "blocked_count": 0,
-      "health": 57,
+      "health": 55,
       "health_level": "warning",
       "attention_score": 0.16666666666666666,
       "normalized_score": 0.08224736327926004,
@@ -10586,10 +10586,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-07T12:54:56Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 0,
@@ -10615,7 +10615,7 @@
       "open_count": 24,
       "closed_count": 4,
       "blocked_count": 21,
-      "health": 61,
+      "health": 60,
       "health_level": "warning",
       "attention_score": 0.16080402357907883,
       "normalized_score": 0.07935424166445115,
@@ -10749,10 +10749,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-20T12:38:21Z",
-        "avg_days_since_update": 1.1892732095083989,
+        "avg_days_since_update": 2.656859350533168,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 95
+        "freshness_score": 90
       },
       "flow": {
         "incoming_deps": 2,
@@ -10781,7 +10781,7 @@
       "open_count": 1,
       "closed_count": 2,
       "blocked_count": 0,
-      "health": 57,
+      "health": 55,
       "health_level": "warning",
       "attention_score": 0.1111111111111111,
       "normalized_score": 0.05483157551950669,
@@ -10907,10 +10907,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-13T19:25:00Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 0,
@@ -10936,7 +10936,7 @@
       "open_count": 1,
       "closed_count": 3,
       "blocked_count": 0,
-      "health": 60,
+      "health": 58,
       "health_level": "warning",
       "attention_score": 0.042735047802900696,
       "normalized_score": 0.0210890700084103,
@@ -11065,10 +11065,10 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-14T12:32:02Z",
-        "avg_days_since_update": 0.6805690235516089,
+        "avg_days_since_update": 2.1481551645763775,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 97
+        "freshness_score": 92
       },
       "flow": {
         "incoming_deps": 0,
@@ -13447,7 +13447,7 @@
     }
   ],
   "output_format": "json",
-  "scope_hash": "dea05ebb064eb462773eaa01fa61b71d1ea510c7b09c7a9eb3e53fb866b7f315",
+  "scope_hash": "12d8f10ef04ee28c05ab7b0ccffccd0e7b4005622d5ca75635e6c160a568c116",
   "source_authority": {
     "state": "complete",
     "claim_safe": true,
@@ -13467,7 +13467,7 @@
         "source_path": "/home/runner/work/_temp/dragonfly-dashboard/public/issues.jsonl",
         "source_kind": "jsonl_local",
         "status": "loaded",
-        "data_hash": "2a7ddd4c904e41640ac894741ce0313b6ce546f234b7161800adc5839c83db8a",
+        "data_hash": "fd94ead0b8384754a46c3d20888b07b6b8205937d1858e22b3c46ebcf8dd7a37",
         "valid": 108,
         "errors": 0,
         "skipped": 0,
