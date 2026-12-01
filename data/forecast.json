@@ -1,18 +1,18 @@
 {
-  "authority_hash": "ce1f5bbb410c272db9ca8f1656dc967c338f210c52f693b7f2b73dca8b36b224",
-  "data_hash": "b0c6c6f9948c3c0542e51d7c7fb8441c38c404eb492fce769bc54c947087af1d",
-  "generated_at": "2026-11-30T22:10:13Z",
+  "authority_hash": "acfadbbcb1ea1566c748f650edb4f08125848208f24395a48ce5868369ecc9fa",
+  "data_hash": "4e23b458fbd58ef3b12050dff1b50a9239e43b7afa6a9475006ac37c90e40426",
+  "generated_at": "2026-12-01T16:30:04Z",
   "global_capacity": {
-    "open_count": 89,
-    "total_minutes": 9557,
+    "open_count": 88,
+    "total_minutes": 9465,
     "critical_path_minutes": 590,
-    "parallelizable_pct": 93.82651459663074,
+    "parallelizable_pct": 93.76650818806128,
     "velocity_minutes_per_day": 90,
-    "days_1_agent": 106.18888888888888,
-    "days_2_agents_min": 53.09444444444444,
-    "days_2_agents_max": 56.37222222222222,
-    "days_4_agents_min": 26.54722222222222,
-    "days_4_agents_max": 31.46388888888889,
+    "days_1_agent": 105.16666666666667,
+    "days_2_agents_min": 52.583333333333336,
+    "days_2_agents_max": 55.861111111111114,
+    "days_4_agents_min": 26.291666666666668,
+    "days_4_agents_max": 31.208333333333332,
     "critical_path_ids": [
       "dragonfly-6es.1",
       "dragonfly-6es.2",
@@ -33,7 +33,7 @@
       ],
       "current_priority": 1,
       "suggested_priority": 2,
-      "impact_score": 0.43537946438676706,
+      "impact_score": 0.4394700451303858,
       "confidence": 0.8999999999999999,
       "reasoning": [
         "High centrality in dependency graph",
@@ -60,7 +60,7 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.28200690006025775,
+      "impact_score": 0.28397635305476326,
       "confidence": 0.8999999999999999,
       "reasoning": [
         "High centrality in dependency graph",
@@ -87,7 +87,7 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.27994378372732287,
+      "impact_score": 0.28212915644909553,
       "confidence": 0.8999999999999999,
       "reasoning": [
         "High centrality in dependency graph",
@@ -120,12 +120,12 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.270990546016399,
+      "impact_score": 0.27226434017216783,
       "confidence": 0.7,
       "reasoning": [
         "High centrality in dependency graph",
         "Blocks 1 other item",
-        "aging (17 days)"
+        "aging (18 days)"
       ],
       "direction": "decrease",
       "what_if": {
@@ -151,10 +151,10 @@
       ],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.21495602054128463,
+      "impact_score": 0.21608246394526906,
       "confidence": 0.7,
       "reasoning": [
-        "aging (23 days)",
+        "aging (24 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -178,10 +178,10 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.1899475524191635,
+      "impact_score": 0.19107438238499902,
       "confidence": 0.7,
       "reasoning": [
-        "aging (23 days)",
+        "aging (24 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -205,10 +205,10 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.18871666625329253,
+      "impact_score": 0.18990587632232914,
       "confidence": 0.7,
       "reasoning": [
-        "aging (20 days)",
+        "aging (21 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -231,10 +231,10 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.1887159147575797,
+      "impact_score": 0.18990516590904397,
       "confidence": 0.7,
       "reasoning": [
-        "aging (20 days)",
+        "aging (21 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -258,10 +258,10 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.186797922350261,
+      "impact_score": 0.1880994860807709,
       "confidence": 0.7,
       "reasoning": [
-        "aging (17 days)",
+        "aging (18 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -285,10 +285,10 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.18679789642452832,
+      "impact_score": 0.18809946175214545,
       "confidence": 0.7,
       "reasoning": [
-        "aging (17 days)",
+        "aging (18 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -312,10 +312,10 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.18679789642452832,
+      "impact_score": 0.18809946175214545,
       "confidence": 0.7,
       "reasoning": [
-        "aging (17 days)",
+        "aging (18 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -337,8 +337,8 @@
       ],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.20606318965895226,
-      "confidence": 0.6793987777380033,
+      "impact_score": 0.20774424718939283,
+      "confidence": 0.6841126067085335,
       "reasoning": [
         "moderate time pressure",
         "Parallel-friendly (slack available)"
@@ -364,8 +364,8 @@
       ],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.2066697119347059,
-      "confidence": 0.6793987023390946,
+      "impact_score": 0.2084066374411796,
+      "confidence": 0.6841125391036607,
       "reasoning": [
         "moderate time pressure",
         "Parallel-friendly (slack available)"
@@ -389,8 +389,8 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.18041694782517728,
-      "confidence": 0.6767119944557881,
+      "impact_score": 0.18214287061329834,
+      "confidence": 0.6817035580186166,
       "reasoning": [
         "moderate time pressure",
         "Parallel-friendly (slack available)"
@@ -415,8 +415,8 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.17840650182060602,
-      "confidence": 0.6683916550462534,
+      "impact_score": 0.18027376835606138,
+      "confidence": 0.6742432976816991,
       "reasoning": [
         "moderate time pressure",
         "Parallel-friendly (slack available)"
@@ -441,8 +441,8 @@
       ],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.20213771422558655,
-      "confidence": 0.6673041156294364,
+      "impact_score": 0.20386019034360048,
+      "confidence": 0.6732681779447787,
       "reasoning": [
         "moderate time pressure",
         "Parallel-friendly (slack available)"
@@ -463,8 +463,8 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.20178524263158173,
-      "confidence": 0.6668553507277444,
+      "impact_score": 0.20347116791514056,
+      "confidence": 0.6728658021723604,
       "reasoning": [
         "moderate time pressure",
         "Parallel-friendly (slack available)"
@@ -485,8 +485,8 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.20287860193373278,
-      "confidence": 0.6662183328693427,
+      "impact_score": 0.20478339469398432,
+      "confidence": 0.6722946332777964,
       "reasoning": [
         "moderate time pressure",
         "Parallel-friendly (slack available)"
@@ -507,8 +507,8 @@
       "labels": [],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.17787857829687304,
-      "confidence": 0.6662182356773525,
+      "impact_score": 0.17978337274107448,
+      "confidence": 0.6722945461326075,
       "reasoning": [
         "moderate time pressure",
         "Parallel-friendly (slack available)"
@@ -529,8 +529,8 @@
       "labels": [],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.17779605335457757,
-      "confidence": 0.6641648958225383,
+      "impact_score": 0.17981653016561833,
+      "confidence": 0.6704534613975871,
       "reasoning": [
         "moderate time pressure",
         "Parallel-friendly (slack available)"
@@ -546,7 +546,7 @@
       }
     }
   ],
-  "scope_hash": "3573dde5b57520f6149a1ac60cb68144b45bf5eaab0ef18d569916b501334c33",
+  "scope_hash": "525bd2e2765fb60ecae91ee99959dee005d0aa2cd6ba81c3d88e28eb1af1bf61",
   "source_authority": {
     "state": "complete",
     "claim_safe": true,
@@ -554,11 +554,11 @@
     "loaded": 1,
     "failed": 0,
     "disabled": 0,
-    "valid": 114,
+    "valid": 113,
     "errors": 0,
     "skipped": 0,
     "read_errors": 0,
-    "visible": 114,
+    "visible": 113,
     "tombstones": 0,
     "warning_count": 0,
     "sources": [
@@ -566,12 +566,12 @@
         "source_path": "/home/runner/work/_temp/dragonfly-dashboard/public/issues.jsonl",
         "source_kind": "jsonl_local",
         "status": "loaded",
-        "data_hash": "b0c6c6f9948c3c0542e51d7c7fb8441c38c404eb492fce769bc54c947087af1d",
-        "valid": 114,
+        "data_hash": "4e23b458fbd58ef3b12050dff1b50a9239e43b7afa6a9475006ac37c90e40426",
+        "valid": 113,
         "errors": 0,
         "skipped": 0,
         "read_errors": 0,
-        "visible": 114,
+        "visible": 113,
         "tombstones": 0,
         "stale": false,
         "warning_count": 0
