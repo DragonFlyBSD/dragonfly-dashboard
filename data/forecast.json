@@ -1,18 +1,18 @@
 {
-  "authority_hash": "acfadbbcb1ea1566c748f650edb4f08125848208f24395a48ce5868369ecc9fa",
-  "data_hash": "4e23b458fbd58ef3b12050dff1b50a9239e43b7afa6a9475006ac37c90e40426",
-  "generated_at": "2026-12-01T16:30:04Z",
+  "authority_hash": "70d98b00da95f2897cb900f1ea279f160e0b3a3231b42c196acb8adbc9e80f00",
+  "data_hash": "2cc4f4191bd8da755a77ab77326f8a9a2024d6263d6daf297a650722ee4664fb",
+  "generated_at": "2026-12-04T00:09:55Z",
   "global_capacity": {
-    "open_count": 88,
-    "total_minutes": 9465,
+    "open_count": 105,
+    "total_minutes": 11502,
     "critical_path_minutes": 590,
-    "parallelizable_pct": 93.76650818806128,
-    "velocity_minutes_per_day": 90,
-    "days_1_agent": 105.16666666666667,
-    "days_2_agents_min": 52.583333333333336,
-    "days_2_agents_max": 55.861111111111114,
-    "days_4_agents_min": 26.291666666666668,
-    "days_4_agents_max": 31.208333333333332,
+    "parallelizable_pct": 94.87045731177186,
+    "velocity_minutes_per_day": 94.4,
+    "days_1_agent": 121.84322033898304,
+    "days_2_agents_min": 60.92161016949152,
+    "days_2_agents_max": 64.04661016949152,
+    "days_4_agents_min": 30.46080508474576,
+    "days_4_agents_max": 35.14830508474576,
     "critical_path_ids": [
       "dragonfly-6es.1",
       "dragonfly-6es.2",
@@ -25,42 +25,12 @@
   "output_format": "json",
   "priority_recommendations": [
     {
-      "issue_id": "dragonfly-6es.1",
-      "title": "vmod 0: branch from master and guest test setup",
-      "labels": [
-        "kernel",
-        "virtio"
-      ],
-      "current_priority": 1,
-      "suggested_priority": 2,
-      "impact_score": 0.4394700451303858,
-      "confidence": 0.8999999999999999,
-      "reasoning": [
-        "High centrality in dependency graph",
-        "Blocks 1 other item",
-        "Deep in critical path (depth 6), median estimate 60m"
-      ],
-      "direction": "decrease",
-      "what_if": {
-        "direct_unblocks": 1,
-        "transitive_unblocks": 7,
-        "blocked_reduction": 1,
-        "depth_reduction": 0.6,
-        "estimated_days_saved": 0.125,
-        "unblocked_issue_ids": [
-          "dragonfly-6es.2"
-        ],
-        "parallelization_gain": 0,
-        "explanation": "Completing this directly unblocks 1 item (7 total including cascades), clears 1 blocked"
-      }
-    },
-    {
       "issue_id": "dragonfly-9g2",
       "title": "drm: kldunload of radeon or amdgpu leaves the drm device registered",
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.28397635305476326,
+      "impact_score": 0.2898088410497021,
       "confidence": 0.8999999999999999,
       "reasoning": [
         "High centrality in dependency graph",
@@ -87,7 +57,7 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.28212915644909553,
+      "impact_score": 0.287721279484161,
       "confidence": 0.8999999999999999,
       "reasoning": [
         "High centrality in dependency graph",
@@ -109,6 +79,36 @@
       }
     },
     {
+      "issue_id": "dragonfly-6es.1",
+      "title": "vmod 0: branch from master and guest test setup",
+      "labels": [
+        "kernel",
+        "virtio"
+      ],
+      "current_priority": 1,
+      "suggested_priority": 2,
+      "impact_score": 0.4504573681750136,
+      "confidence": 0.8,
+      "reasoning": [
+        "High centrality in dependency graph",
+        "Blocks 1 other item",
+        "Deep in critical path (depth 6), median estimate 60m"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 1,
+        "transitive_unblocks": 7,
+        "blocked_reduction": 1,
+        "depth_reduction": 0.6,
+        "estimated_days_saved": 0.125,
+        "unblocked_issue_ids": [
+          "dragonfly-6es.2"
+        ],
+        "parallelization_gain": 0,
+        "explanation": "Completing this directly unblocks 1 item (7 total including cascades), clears 1 blocked"
+      }
+    },
+    {
       "issue_id": "dragonfly-ck4",
       "title": "pc64: cpu_reset() last resort does not reset, reboot hangs",
       "labels": [
@@ -120,12 +120,12 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.27226434017216783,
+      "impact_score": 0.27607529049255697,
       "confidence": 0.7,
       "reasoning": [
         "High centrality in dependency graph",
         "Blocks 1 other item",
-        "aging (18 days)"
+        "aging (20 days)"
       ],
       "direction": "decrease",
       "what_if": {
@@ -151,37 +151,10 @@
       ],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.21608246394526906,
+      "impact_score": 0.2120151517533674,
       "confidence": 0.7,
       "reasoning": [
-        "aging (24 days)",
-        "Parallel-friendly (slack available)"
-      ],
-      "direction": "decrease",
-      "what_if": {
-        "direct_unblocks": 0,
-        "transitive_unblocks": 0,
-        "blocked_reduction": 0,
-        "depth_reduction": 0.1,
-        "parallelization_gain": -1,
-        "explanation": "No immediate downstream impact"
-      }
-    },
-    {
-      "issue_id": "dragonfly-586",
-      "title": "libc: nlist(3) overruns its buffer on a malformed symtab size",
-      "labels": [
-        "libc",
-        "nlist",
-        "regression",
-        "robustness"
-      ],
-      "current_priority": 2,
-      "suggested_priority": 3,
-      "impact_score": 0.19107438238499902,
-      "confidence": 0.7,
-      "reasoning": [
-        "aging (24 days)",
+        "aging (26 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -205,10 +178,10 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.18990587632232914,
+      "impact_score": 0.19349660917145428,
       "confidence": 0.7,
       "reasoning": [
-        "aging (21 days)",
+        "aging (23 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -231,10 +204,10 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.18990516590904397,
+      "impact_score": 0.19349600488269764,
       "confidence": 0.7,
       "reasoning": [
-        "aging (21 days)",
+        "aging (23 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -258,10 +231,37 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.1880994860807709,
+      "impact_score": 0.19198181392428243,
       "confidence": 0.7,
       "reasoning": [
-        "aging (18 days)",
+        "aging (20 days)",
+        "Parallel-friendly (slack available)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.1,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
+      "issue_id": "dragonfly-586",
+      "title": "libc: nlist(3) overruns its buffer on a malformed symtab size",
+      "labels": [
+        "libc",
+        "nlist",
+        "regression",
+        "robustness"
+      ],
+      "current_priority": 2,
+      "suggested_priority": 3,
+      "impact_score": 0.18820529487499701,
+      "confidence": 0.7,
+      "reasoning": [
+        "aging (26 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -285,10 +285,10 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.18809946175214545,
+      "impact_score": 0.18804707063875567,
       "confidence": 0.7,
       "reasoning": [
-        "aging (18 days)",
+        "aging (20 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -312,10 +312,10 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.18809946175214545,
+      "impact_score": 0.18678094698574893,
       "confidence": 0.7,
       "reasoning": [
-        "aging (18 days)",
+        "aging (20 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -337,37 +337,10 @@
       ],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.20774424718939283,
-      "confidence": 0.6841126067085335,
+      "impact_score": 0.21262639125964014,
+      "confidence": 0.6956442548900141,
       "reasoning": [
-        "moderate time pressure",
-        "Parallel-friendly (slack available)"
-      ],
-      "direction": "decrease",
-      "what_if": {
-        "direct_unblocks": 0,
-        "transitive_unblocks": 0,
-        "blocked_reduction": 0,
-        "depth_reduction": 0.1,
-        "parallelization_gain": -1,
-        "explanation": "No immediate downstream impact"
-      }
-    },
-    {
-      "issue_id": "dragonfly-epd",
-      "title": "nfs: HAMMER/HAMMER2 create may honour a client's uid/gid",
-      "labels": [
-        "hammer",
-        "hammer2",
-        "kernel",
-        "nfs"
-      ],
-      "current_priority": 1,
-      "suggested_priority": 3,
-      "impact_score": 0.2084066374411796,
-      "confidence": 0.6841125391036607,
-      "reasoning": [
-        "moderate time pressure",
+        "aging (15 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -389,10 +362,10 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.18214287061329834,
-      "confidence": 0.6817035580186166,
+      "impact_score": 0.18714448649572551,
+      "confidence": 0.6939146406102625,
       "reasoning": [
-        "moderate time pressure",
+        "aging (15 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -415,8 +388,8 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.18027376835606138,
-      "confidence": 0.6742432976816991,
+      "impact_score": 0.1856532402743455,
+      "confidence": 0.6885584297277654,
       "reasoning": [
         "moderate time pressure",
         "Parallel-friendly (slack available)"
@@ -441,8 +414,8 @@
       ],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.20386019034360048,
-      "confidence": 0.6732681779447787,
+      "impact_score": 0.20890804472437988,
+      "confidence": 0.687858327223194,
       "reasoning": [
         "moderate time pressure",
         "Parallel-friendly (slack available)"
@@ -463,8 +436,8 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.20347116791514056,
-      "confidence": 0.6728658021723604,
+      "impact_score": 0.20843695993269168,
+      "confidence": 0.6875694352283108,
       "reasoning": [
         "moderate time pressure",
         "Parallel-friendly (slack available)"
@@ -485,8 +458,8 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.20478339469398432,
-      "confidence": 0.6722946332777964,
+      "impact_score": 0.2102635259730489,
+      "confidence": 0.687159355564781,
       "reasoning": [
         "moderate time pressure",
         "Parallel-friendly (slack available)"
@@ -507,8 +480,8 @@
       "labels": [],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.17978337274107448,
-      "confidence": 0.6722945461326075,
+      "impact_score": 0.18526350854002638,
+      "confidence": 0.6871592929975263,
       "reasoning": [
         "moderate time pressure",
         "Parallel-friendly (slack available)"
@@ -529,8 +502,30 @@
       "labels": [],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.17981653016561833,
-      "confidence": 0.6704534613975871,
+      "impact_score": 0.19157771028774964,
+      "confidence": 0.685837457344618,
+      "reasoning": [
+        "moderate time pressure",
+        "Parallel-friendly (slack available)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.1,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
+      "issue_id": "dragonfly-i25",
+      "title": "drm: Linux 'wait forever' (MAX_SCHEDULE_TIMEOUT) completion and wait_event waits return after one tick",
+      "labels": [],
+      "current_priority": 1,
+      "suggested_priority": 3,
+      "impact_score": 0.20980223282374144,
+      "confidence": 0.685504449998455,
       "reasoning": [
         "moderate time pressure",
         "Parallel-friendly (slack available)"
@@ -546,7 +541,7 @@
       }
     }
   ],
-  "scope_hash": "525bd2e2765fb60ecae91ee99959dee005d0aa2cd6ba81c3d88e28eb1af1bf61",
+  "scope_hash": "ec7b3780c1686392dfbfa28ce1c59a7d42f9ae11a444a5791422b903124be7d0",
   "source_authority": {
     "state": "complete",
     "claim_safe": true,
@@ -554,11 +549,11 @@
     "loaded": 1,
     "failed": 0,
     "disabled": 0,
-    "valid": 113,
+    "valid": 131,
     "errors": 0,
     "skipped": 0,
     "read_errors": 0,
-    "visible": 113,
+    "visible": 131,
     "tombstones": 0,
     "warning_count": 0,
     "sources": [
@@ -566,12 +561,12 @@
         "source_path": "/home/runner/work/_temp/dragonfly-dashboard/public/issues.jsonl",
         "source_kind": "jsonl_local",
         "status": "loaded",
-        "data_hash": "4e23b458fbd58ef3b12050dff1b50a9239e43b7afa6a9475006ac37c90e40426",
-        "valid": 113,
+        "data_hash": "2cc4f4191bd8da755a77ab77326f8a9a2024d6263d6daf297a650722ee4664fb",
+        "valid": 131,
         "errors": 0,
         "skipped": 0,
         "read_errors": 0,
-        "visible": 113,
+        "visible": 131,
         "tombstones": 0,
         "stale": false,
         "warning_count": 0
