@@ -1,44 +1,44 @@
 {
-  "authority_hash": "25f09ffb6e6faa656ab18b55e53d1176a09c0ace4ca1b974c5361d536d952715",
+  "authority_hash": "aa7761728ac0b15f97a0116a5e328b3324eac99d6c25ee7ef42d27d07a90785d",
   "counts": {
-    "total": 151,
-    "open": 57,
-    "closed": 26,
+    "total": 155,
+    "open": 62,
+    "closed": 31,
     "blocked": 0,
     "actionable": 92,
-    "not_closed": 125,
-    "dependency_blocked": 33,
+    "not_closed": 124,
+    "dependency_blocked": 32,
     "by_status": {
-      "closed": 26,
+      "closed": 31,
       "deferred": 1,
-      "in_progress": 67,
-      "open": 57
+      "in_progress": 61,
+      "open": 62
     },
     "by_type": {
-      "bug": 111,
-      "epic": 2,
-      "feature": 11,
+      "bug": 113,
+      "epic": 3,
+      "feature": 12,
       "spike": 1,
       "task": 26
     },
     "by_priority": {
-      "1": 50,
-      "2": 60,
-      "3": 38,
+      "1": 51,
+      "2": 61,
+      "3": 40,
       "4": 3
     }
   },
-  "data_hash": "99bd53bb8d43c5e4d84ccbfad3559a94e59c8055de520b89658bc9a37ae8f440",
-  "generated_at": "2026-12-06T23:26:37Z",
+  "data_hash": "57d5a9e3136e2d1847555b3fc2deeba67d40b27996c203750620b2ae46d4a685",
+  "generated_at": "2026-12-07T22:58:30Z",
   "graph": {
-    "node_count": 151,
+    "node_count": 155,
     "edge_count": 15,
-    "density": 0.0006622516556291391,
+    "density": 0.0006284038542103058,
     "has_cycles": false,
     "phase2_ready": true
   },
   "output_format": "json",
-  "scope_hash": "b3017f55d49b6e4f4737a3ee37b0761596698b0b047f26ff75a6c818a6025f21",
+  "scope_hash": "2a435888f43104055f171ab1c93b75a027ffe10592c44c0474fdddf67bd0a268",
   "source_authority": {
     "state": "complete",
     "claim_safe": true,
@@ -46,11 +46,11 @@
     "loaded": 1,
     "failed": 0,
     "disabled": 0,
-    "valid": 151,
+    "valid": 155,
     "errors": 0,
     "skipped": 0,
     "read_errors": 0,
-    "visible": 151,
+    "visible": 155,
     "tombstones": 0,
     "warning_count": 0,
     "sources": [
@@ -58,12 +58,12 @@
         "source_path": "/home/runner/work/_temp/dragonfly-dashboard/public/issues.jsonl",
         "source_kind": "jsonl_local",
         "status": "loaded",
-        "data_hash": "99bd53bb8d43c5e4d84ccbfad3559a94e59c8055de520b89658bc9a37ae8f440",
-        "valid": 151,
+        "data_hash": "57d5a9e3136e2d1847555b3fc2deeba67d40b27996c203750620b2ae46d4a685",
+        "valid": 155,
         "errors": 0,
         "skipped": 0,
         "read_errors": 0,
-        "visible": 151,
+        "visible": 155,
         "tombstones": 0,
         "stale": false,
         "warning_count": 0
@@ -73,10 +73,14 @@
   "source_kind": "jsonl_local",
   "source_path": "/home/runner/work/_temp/dragonfly-dashboard/public/issues.jsonl",
   "velocity": {
-    "closed_last_7_days": 5,
-    "closed_last_30_days": 26,
-    "avg_days_to_close": 3.647432781339032,
+    "closed_last_7_days": 6,
+    "closed_last_30_days": 31,
+    "avg_days_to_close": 4.931335125448029,
     "weekly": [
+      {
+        "week_start": "2026-12-07T00:00:00Z",
+        "closed": 5
+      },
       {
         "week_start": "2026-11-30T00:00:00Z",
         "closed": 5
@@ -103,10 +107,6 @@
       },
       {
         "week_start": "2026-10-19T00:00:00Z",
-        "closed": 0
-      },
-      {
-        "week_start": "2026-10-12T00:00:00Z",
         "closed": 0
       }
     ]
