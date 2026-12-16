@@ -1,18 +1,18 @@
 {
-  "authority_hash": "5137d0d7d93b4d507c4c1b21110aa28c865037ccac447b1af78dc6b25d534e0b",
-  "data_hash": "01920bddcef30d4f4909bd2e132bdb3397ba39a0f3d16eea140bfd58429dceef",
-  "generated_at": "2026-12-15T15:33:15Z",
+  "authority_hash": "7cdbaff607789ae9388808798c29e0b961ea0e1939ca9f55990c69380684a70c",
+  "data_hash": "55074c2866acd59a547d4843f2338c5099679adda8b2929448c4fc057b90984a",
+  "generated_at": "2026-12-16T17:35:59Z",
   "global_capacity": {
-    "open_count": 142,
-    "total_minutes": 15881,
+    "open_count": 176,
+    "total_minutes": 18959,
     "critical_path_minutes": 590,
-    "parallelizable_pct": 96.28486871103836,
-    "velocity_minutes_per_day": 157.8,
-    "days_1_agent": 100.64005069708492,
-    "days_2_agents_min": 50.32002534854246,
-    "days_2_agents_max": 52.18948035487959,
-    "days_4_agents_min": 25.16001267427123,
-    "days_4_agents_max": 27.96419518377693,
+    "parallelizable_pct": 96.88802152012236,
+    "velocity_minutes_per_day": 200.93333333333334,
+    "days_1_agent": 94.35467816854678,
+    "days_2_agents_min": 47.17733908427339,
+    "days_2_agents_max": 48.64548772395488,
+    "days_4_agents_min": 23.588669542136696,
+    "days_4_agents_max": 25.790892501658924,
     "critical_path_ids": [
       "dragonfly-6es.1",
       "dragonfly-6es.2",
@@ -30,12 +30,12 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 2,
-      "impact_score": 0.3275883423595165,
+      "impact_score": 0.32950527352618264,
       "confidence": 1,
       "reasoning": [
         "High centrality in dependency graph",
         "Blocks 1 other item",
-        "Stale for 15+ days"
+        "Stale for 16+ days"
       ],
       "direction": "decrease",
       "what_if": {
@@ -57,12 +57,12 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 2,
-      "impact_score": 0.325848219204819,
+      "impact_score": 0.3277787879993574,
       "confidence": 1,
       "reasoning": [
         "High centrality in dependency graph",
         "Blocks 1 other item",
-        "Stale for 14+ days"
+        "Stale for 15+ days"
       ],
       "direction": "decrease",
       "what_if": {
@@ -79,46 +79,16 @@
       }
     },
     {
-      "issue_id": "dragonfly-6es.1",
-      "title": "vmod 0: branch from master and guest test setup",
-      "labels": [
-        "kernel",
-        "virtio"
-      ],
-      "current_priority": 1,
-      "suggested_priority": 2,
-      "impact_score": 0.4989520866649509,
-      "confidence": 0.8999999999999999,
-      "reasoning": [
-        "High centrality in dependency graph",
-        "Blocks 1 other item",
-        "Stale for 17+ days"
-      ],
-      "direction": "decrease",
-      "what_if": {
-        "direct_unblocks": 1,
-        "transitive_unblocks": 7,
-        "blocked_reduction": 1,
-        "depth_reduction": 0.6,
-        "estimated_days_saved": 0.125,
-        "unblocked_issue_ids": [
-          "dragonfly-6es.2"
-        ],
-        "parallelization_gain": 0,
-        "explanation": "Completing this directly unblocks 1 item (7 total including cascades), clears 1 blocked"
-      }
-    },
-    {
       "issue_id": "dragonfly-i25",
       "title": "drm: Linux 'wait forever' (MAX_SCHEDULE_TIMEOUT) completion and wait_event waits return after one tick",
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.2466426177962723,
+      "impact_score": 0.2485273946244444,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 17+ days",
-        "aging (25 days)",
+        "Stale for 18+ days",
+        "aging (26 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -137,11 +107,11 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.24549806271675378,
+      "impact_score": 0.2474680313063339,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 17+ days",
-        "aging (23 days)",
+        "Stale for 18+ days",
+        "aging (24 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -160,11 +130,11 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.24500243537569155,
+      "impact_score": 0.2470115955249009,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 17+ days",
-        "aging (22 days)",
+        "Stale for 18+ days",
+        "aging (23 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -187,11 +157,11 @@
       ],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.24448571676154307,
+      "impact_score": 0.24631336379158145,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 15+ days",
-        "aging (25 days)",
+        "Stale for 16+ days",
+        "aging (26 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -210,11 +180,11 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.24384063711170612,
+      "impact_score": 0.2456597048100593,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 15+ days",
-        "aging (25 days)",
+        "Stale for 16+ days",
+        "aging (26 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -233,11 +203,11 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.24225662301991835,
+      "impact_score": 0.24419255456967495,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 15+ days",
-        "aging (22 days)",
+        "Stale for 16+ days",
+        "aging (23 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -259,11 +229,11 @@
       ],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.2337063466738324,
+      "impact_score": 0.2355197463630755,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 17+ days",
-        "aging (27 days)",
+        "Stale for 18+ days",
+        "aging (28 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -282,11 +252,11 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.2314980627167538,
+      "impact_score": 0.2334680313063339,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 17+ days",
-        "aging (23 days)",
+        "Stale for 18+ days",
+        "aging (24 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -305,11 +275,11 @@
       "labels": [],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.2227612101750967,
+      "impact_score": 0.22466254676696082,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 18+ days",
-        "aging (25 days)",
+        "Stale for 19+ days",
+        "aging (26 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -332,11 +302,11 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.22195375980966367,
+      "impact_score": 0.22381680988711664,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 17+ days",
-        "aging (25 days)",
+        "Stale for 18+ days",
+        "aging (26 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -355,11 +325,11 @@
       "labels": [],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.22006889516816783,
+      "impact_score": 0.22207272590552113,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 17+ days",
-        "aging (22 days)",
+        "Stale for 18+ days",
+        "aging (23 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -378,11 +348,11 @@
       "labels": [],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.22004972205868836,
+      "impact_score": 0.22205508798470572,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 17+ days",
-        "aging (22 days)",
+        "Stale for 18+ days",
+        "aging (23 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -406,11 +376,39 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.21987135364844806,
+      "impact_score": 0.22153661755091947,
+      "confidence": 0.8,
+      "reasoning": [
+        "Stale for 15+ days",
+        "aging (33 days)",
+        "Parallel-friendly (slack available)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.1,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
+      "issue_id": "dragonfly-c8n",
+      "title": "kqueue: ppoll() precise timeouts round up to a tick",
+      "labels": [
+        "kernel",
+        "kqueue",
+        "master-fixes",
+        "timers"
+      ],
+      "current_priority": 2,
+      "suggested_priority": 3,
+      "impact_score": 0.2199993955273367,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 14+ days",
-        "aging (32 days)",
+        "aging (33 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -429,11 +427,11 @@
       "labels": [],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.21751949213934282,
+      "impact_score": 0.2194349277364402,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 15+ days",
-        "aging (23 days)",
+        "Stale for 16+ days",
+        "aging (24 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -455,11 +453,11 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.2145514913512704,
+      "impact_score": 0.21663945479981153,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 14+ days",
-        "aging (20 days)",
+        "Stale for 15+ days",
+        "aging (21 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -480,11 +478,11 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.2093984276647161,
+      "impact_score": 0.21198956296185167,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 14+ days",
-        "aging (15 days)",
+        "Stale for 15+ days",
+        "aging (16 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -498,16 +496,19 @@
       }
     },
     {
-      "issue_id": "dragonfly-xpk",
-      "title": "DPorts x11/sddm: greeter PAM needs pam_xdg.so, which DragonFly base lacks (black screen)",
-      "labels": [],
+      "issue_id": "dragonfly-r8w",
+      "title": "tcp: send(MSG_OOB) over 8 KB marks every chunk urgent and drops in-band bytes",
+      "labels": [
+        "kernel",
+        "tcp"
+      ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.20733349219633487,
+      "impact_score": 0.20961721340422873,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 17+ days",
-        "aging (24 days)",
+        "Stale for 15+ days",
+        "aging (15 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -521,7 +522,7 @@
       }
     }
   ],
-  "scope_hash": "557cb61c06e0c9b13030de209e99a0657e1d29b3f31418b69db824a823c2f6d9",
+  "scope_hash": "f98177ec71f473afc4d94cd041090a5c5f0c45c216a950cb174dfdd6dd2d92b4",
   "source_authority": {
     "state": "complete",
     "claim_safe": true,
@@ -529,11 +530,11 @@
     "loaded": 1,
     "failed": 0,
     "disabled": 0,
-    "valid": 183,
+    "valid": 230,
     "errors": 0,
     "skipped": 0,
     "read_errors": 0,
-    "visible": 183,
+    "visible": 230,
     "tombstones": 0,
     "warning_count": 0,
     "sources": [
@@ -541,12 +542,12 @@
         "source_path": "/home/runner/work/_temp/dragonfly-dashboard/public/issues.jsonl",
         "source_kind": "jsonl_local",
         "status": "loaded",
-        "data_hash": "01920bddcef30d4f4909bd2e132bdb3397ba39a0f3d16eea140bfd58429dceef",
-        "valid": 183,
+        "data_hash": "55074c2866acd59a547d4843f2338c5099679adda8b2929448c4fc057b90984a",
+        "valid": 230,
         "errors": 0,
         "skipped": 0,
         "read_errors": 0,
-        "visible": 183,
+        "visible": 230,
         "tombstones": 0,
         "stale": false,
         "warning_count": 0
