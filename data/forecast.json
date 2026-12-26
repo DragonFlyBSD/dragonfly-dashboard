@@ -1,18 +1,18 @@
 {
-  "authority_hash": "00b0eda93bda0df5e4892e82f1ad92638174bb25097a29ad63dce0ee5d3524ac",
-  "data_hash": "cd813b47e4aca3584e3c23bde90a3c35482212f876b2c5a99285ec7c3561bf64",
-  "generated_at": "2026-12-17T23:26:07Z",
+  "authority_hash": "bc43756178ba61d20d0b57c4f8880efb74ff600d67cb590a6b2457b79dc37e68",
+  "data_hash": "4ed378f07e4c22b3be0e4485961200513159c1291cdd0f1adcaa9b69a13a1455",
+  "generated_at": "2026-12-26T13:17:45Z",
   "global_capacity": {
-    "open_count": 187,
-    "total_minutes": 20368,
+    "open_count": 190,
+    "total_minutes": 20782,
     "critical_path_minutes": 590,
-    "parallelizable_pct": 97.10329929300863,
-    "velocity_minutes_per_day": 204.9,
-    "days_1_agent": 99.40458760370912,
-    "days_2_agents_min": 49.70229380185456,
-    "days_2_agents_max": 51.142020497803806,
-    "days_4_agents_min": 24.85114690092728,
-    "days_4_agents_max": 27.010736944851146,
+    "parallelizable_pct": 97.16100471561928,
+    "velocity_minutes_per_day": 159.03333333333333,
+    "days_1_agent": 130.67700691678894,
+    "days_2_agents_min": 65.33850345839447,
+    "days_2_agents_max": 67.19346049046321,
+    "days_4_agents_min": 32.669251729197235,
+    "days_4_agents_max": 35.45168727730036,
     "critical_path_ids": [
       "dragonfly-6es.1",
       "dragonfly-6es.2",
@@ -30,12 +30,12 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 2,
-      "impact_score": 0.3316695602982846,
+      "impact_score": 0.346073064887254,
       "confidence": 1,
       "reasoning": [
         "High centrality in dependency graph",
         "Blocks 1 other item",
-        "Stale for 17+ days"
+        "Stale for 26+ days"
       ],
       "direction": "decrease",
       "what_if": {
@@ -57,12 +57,12 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 2,
-      "impact_score": 0.3299556088104489,
+      "impact_score": 0.34438918504068095,
       "confidence": 1,
       "reasoning": [
         "High centrality in dependency graph",
         "Blocks 1 other item",
-        "Stale for 16+ days"
+        "Stale for 25+ days"
       ],
       "direction": "decrease",
       "what_if": {
@@ -86,8 +86,8 @@
       ],
       "current_priority": 1,
       "suggested_priority": 2,
-      "impact_score": 0.30551393598696486,
-      "confidence": 0.8,
+      "impact_score": 0.3607289581387064,
+      "confidence": 0.8999999999999999,
       "reasoning": [
         "High centrality in dependency graph",
         "Blocks 1 other item",
@@ -113,11 +113,11 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.2506622229444499,
+      "impact_score": 0.26499001634248626,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 20+ days",
-        "aging (27 days)",
+        "Stale for 28+ days",
+        "aging (35 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -136,11 +136,11 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.24968798244888255,
+      "impact_score": 0.26436904419176327,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 20+ days",
-        "aging (25 days)",
+        "Stale for 28+ days",
+        "aging (34 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -159,11 +159,11 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.24927060647273072,
+      "impact_score": 0.2641121293683701,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 20+ days",
-        "aging (24 days)",
+        "Stale for 28+ days",
+        "aging (33 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -186,11 +186,11 @@
       ],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.24838910476502665,
+      "impact_score": 0.2624345445295084,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 18+ days",
-        "aging (27 days)",
+        "Stale for 26+ days",
+        "aging (36 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -209,11 +209,11 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.24772637142475065,
+      "impact_score": 0.2617248073221591,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 17+ days",
-        "aging (27 days)",
+        "Stale for 26+ days",
+        "aging (36 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -232,11 +232,11 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.24637602020992677,
+      "impact_score": 0.26085784551646285,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 17+ days",
-        "aging (25 days)",
+        "Stale for 26+ days",
+        "aging (33 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -258,11 +258,11 @@
       ],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.23758298421499044,
+      "impact_score": 0.2556088655059037,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 20+ days",
-        "aging (29 days)",
+        "Stale for 28+ days",
+        "aging (38 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -281,11 +281,34 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.23568798244888253,
+      "impact_score": 0.25436904419176326,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 20+ days",
-        "aging (25 days)",
+        "Stale for 28+ days",
+        "aging (34 days)",
+        "Parallel-friendly (slack available)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.1,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
+      "issue_id": "dragonfly-k29.1",
+      "title": "toolchain: aarch64 in the base gcc 12 and binutils 2.34",
+      "labels": [],
+      "current_priority": 1,
+      "suggested_priority": 3,
+      "impact_score": 0.2429189377087634,
+      "confidence": 0.8,
+      "reasoning": [
+        "Stale for 18+ days",
+        "aging (19 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -304,11 +327,11 @@
       "labels": [],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.22681481302321715,
+      "impact_score": 0.24123158695397892,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 21+ days",
-        "aging (27 days)",
+        "Stale for 29+ days",
+        "aging (36 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -331,34 +354,11 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.2259298757044218,
+      "impact_score": 0.2401664284626537,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 20+ days",
-        "aging (27 days)",
-        "Parallel-friendly (slack available)"
-      ],
-      "direction": "decrease",
-      "what_if": {
-        "direct_unblocks": 0,
-        "transitive_unblocks": 0,
-        "blocked_reduction": 0,
-        "depth_reduction": 0.1,
-        "parallelization_gain": -1,
-        "explanation": "No immediate downstream impact"
-      }
-    },
-    {
-      "issue_id": "dragonfly-y11",
-      "title": "pci: non-root users can't open /dev/pci read-only (EPERM), breaks pciconf -l, libpci, Chromium GPU",
-      "labels": [],
-      "current_priority": 2,
-      "suggested_priority": 3,
-      "impact_score": 0.22432642879503284,
-      "confidence": 0.8,
-      "reasoning": [
-        "Stale for 20+ days",
-        "aging (24 days)",
+        "Stale for 28+ days",
+        "aging (36 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -377,11 +377,34 @@
       "labels": [],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.22431032002072498,
+      "impact_score": 0.23913635901189398,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 20+ days",
-        "aging (24 days)",
+        "Stale for 28+ days",
+        "aging (33 days)",
+        "Parallel-friendly (slack available)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.1,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
+      "issue_id": "dragonfly-3q4",
+      "title": "radeon: reloading radeon after kldunload panics in radeon_device_init()",
+      "labels": [],
+      "current_priority": 2,
+      "suggested_priority": 3,
+      "impact_score": 0.235995805280148,
+      "confidence": 0.8,
+      "reasoning": [
+        "Stale for 26+ days",
+        "aging (34 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -405,34 +428,11 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.2224834832940235,
+      "impact_score": 0.23556595565895705,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 14+ days",
-        "aging (40 days)",
-        "Parallel-friendly (slack available)"
-      ],
-      "direction": "decrease",
-      "what_if": {
-        "direct_unblocks": 0,
-        "transitive_unblocks": 0,
-        "blocked_reduction": 0,
-        "depth_reduction": 0.1,
-        "parallelization_gain": -1,
-        "explanation": "No immediate downstream impact"
-      }
-    },
-    {
-      "issue_id": "dragonfly-3q4",
-      "title": "radeon: reloading radeon after kldunload panics in radeon_device_init()",
-      "labels": [],
-      "current_priority": 2,
-      "suggested_priority": 3,
-      "impact_score": 0.22159794576874536,
-      "confidence": 0.8,
-      "reasoning": [
-        "Stale for 17+ days",
-        "aging (25 days)",
+        "Stale for 23+ days",
+        "aging (49 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -454,11 +454,39 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.21897353986149357,
+      "impact_score": 0.2340537332980392,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 16+ days",
-        "aging (22 days)",
+        "Stale for 25+ days",
+        "aging (30 days)",
+        "Parallel-friendly (slack available)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.1,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
+      "issue_id": "dragonfly-4ys",
+      "title": "tcp_input: kernel without INET6 does not build",
+      "labels": [
+        "build",
+        "kernel",
+        "master-fixes",
+        "netinet"
+      ],
+      "current_priority": 2,
+      "suggested_priority": 3,
+      "impact_score": 0.23309368175803435,
+      "confidence": 0.8,
+      "reasoning": [
+        "Stale for 22+ days",
+        "aging (43 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -479,37 +507,11 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.2148196346050938,
+      "impact_score": 0.2318514183903173,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 17+ days",
-        "aging (18 days)",
-        "Parallel-friendly (slack available)"
-      ],
-      "direction": "decrease",
-      "what_if": {
-        "direct_unblocks": 0,
-        "transitive_unblocks": 0,
-        "blocked_reduction": 0,
-        "depth_reduction": 0.1,
-        "parallelization_gain": -1,
-        "explanation": "No immediate downstream impact"
-      }
-    },
-    {
-      "issue_id": "dragonfly-r8w",
-      "title": "tcp: send(MSG_OOB) over 8 KB marks every chunk urgent and drops in-band bytes",
-      "labels": [
-        "kernel",
-        "tcp"
-      ],
-      "current_priority": 2,
-      "suggested_priority": 3,
-      "impact_score": 0.21260445636972905,
-      "confidence": 0.8,
-      "reasoning": [
-        "Stale for 16+ days",
-        "aging (16 days)",
+        "Stale for 25+ days",
+        "aging (26 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -523,7 +525,7 @@
       }
     }
   ],
-  "scope_hash": "923817c2fe0dd288d5d36603bd796232836d5e3cda95ffbb9edcab66a9ba16b9",
+  "scope_hash": "84e3053567eac07f07f47b147a73503f17fda8f1bf50f1594ba7fcd197f2afd0",
   "source_authority": {
     "state": "complete",
     "claim_safe": true,
@@ -531,11 +533,11 @@
     "loaded": 1,
     "failed": 0,
     "disabled": 0,
-    "valid": 242,
+    "valid": 249,
     "errors": 0,
     "skipped": 0,
     "read_errors": 0,
-    "visible": 242,
+    "visible": 249,
     "tombstones": 0,
     "warning_count": 0,
     "sources": [
@@ -543,12 +545,12 @@
         "source_path": "/home/runner/work/_temp/dragonfly-dashboard/public/issues.jsonl",
         "source_kind": "jsonl_local",
         "status": "loaded",
-        "data_hash": "cd813b47e4aca3584e3c23bde90a3c35482212f876b2c5a99285ec7c3561bf64",
-        "valid": 242,
+        "data_hash": "4ed378f07e4c22b3be0e4485961200513159c1291cdd0f1adcaa9b69a13a1455",
+        "valid": 249,
         "errors": 0,
         "skipped": 0,
         "read_errors": 0,
-        "visible": 242,
+        "visible": 249,
         "tombstones": 0,
         "stale": false,
         "warning_count": 0

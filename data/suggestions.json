@@ -1,9 +1,9 @@
 {
-  "authority_hash": "00b0eda93bda0df5e4892e82f1ad92638174bb25097a29ad63dce0ee5d3524ac",
-  "data_hash": "cd813b47e4aca3584e3c23bde90a3c35482212f876b2c5a99285ec7c3561bf64",
-  "generated_at": "2026-12-17T23:26:07Z",
+  "authority_hash": "bc43756178ba61d20d0b57c4f8880efb74ff600d67cb590a6b2457b79dc37e68",
+  "data_hash": "4ed378f07e4c22b3be0e4485961200513159c1291cdd0f1adcaa9b69a13a1455",
+  "generated_at": "2026-12-26T13:17:45Z",
   "output_format": "json",
-  "scope_hash": "923817c2fe0dd288d5d36603bd796232836d5e3cda95ffbb9edcab66a9ba16b9",
+  "scope_hash": "84e3053567eac07f07f47b147a73503f17fda8f1bf50f1594ba7fcd197f2afd0",
   "source_authority": {
     "state": "complete",
     "claim_safe": true,
@@ -11,11 +11,11 @@
     "loaded": 1,
     "failed": 0,
     "disabled": 0,
-    "valid": 242,
+    "valid": 249,
     "errors": 0,
     "skipped": 0,
     "read_errors": 0,
-    "visible": 242,
+    "visible": 249,
     "tombstones": 0,
     "warning_count": 0,
     "sources": [
@@ -23,12 +23,12 @@
         "source_path": "/home/runner/work/_temp/dragonfly-dashboard/public/issues.jsonl",
         "source_kind": "jsonl_local",
         "status": "loaded",
-        "data_hash": "cd813b47e4aca3584e3c23bde90a3c35482212f876b2c5a99285ec7c3561bf64",
-        "valid": 242,
+        "data_hash": "4ed378f07e4c22b3be0e4485961200513159c1291cdd0f1adcaa9b69a13a1455",
+        "valid": 249,
         "errors": 0,
         "skipped": 0,
         "read_errors": 0,
-        "visible": 242,
+        "visible": 249,
         "tombstones": 0,
         "stale": false,
         "warning_count": 0
@@ -54,9 +54,9 @@
       "type": "label_suggestion",
       "target_bead": "dragonfly-01m",
       "summary": "Consider adding label 'dports'",
-      "reason": "keywords: 2011, apply, bug, but, char, check, code, compare, confirm, core, didn, einval, first, freebsd, gcc, lang, libc, locale, longer, master, new, posix, problem, replaced, reporter, since, src, state, target, test, undefined, upstream, work",
+      "reason": "keywords: 2011, apply, bug, but, char, check, code, compare, confirm, core, didn, dumped, einval, first, freebsd, gcc, lang, libc, locale, longer, master, new, posix, problem, replaced, reporter, since, src, state, target, test, undefined, upstream, work",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "matched_keywords": [
@@ -71,6 +71,7 @@
           "confirm",
           "core",
           "didn",
+          "dumped",
           "einval",
           "first",
           "freebsd",
@@ -103,7 +104,7 @@
       "summary": "Consider adding label 'hammer2'",
       "reason": "keywords: 2015, behaviour, bug, but, check, code, compare, first, freebsd, invalid, isn, longer, master, new, problem, replaced, reporter, since, state, target, test, upstream, work, zeroed",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "matched_keywords": [
@@ -141,7 +142,7 @@
       "summary": "Consider adding label 'kernel'",
       "reason": "keywords: 2012, 2015, apply, assigned, behaviour, bug, but, check, code, compare, confirm, core, didn, einval, first, freebsd, gcc, i386, invalid, isn, lang, libc, longer, master, new, posix, problem, replaced, reporter, since, src, state, target, test, upstream, work, zeroed",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "matched_keywords": [
@@ -192,7 +193,7 @@
       "summary": "Consider adding label 'kernel'",
       "reason": "keywords: 0001, 2026, 21db329551, above, against, base, becomes, call, case, cases, cause, check, checked, code, compile, compiles, constant, dated, declares, deltaports, earlier, expected, fails, fix, found, freebsd, function, functions, graphics, int, label, macros, main, master, member, name, none, once, original, patch, port, problem, proposed, report, reported, reproduced, same, scope, session, static, stop, straight, sys, tested, through, types, unchanged, values, version, yet",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "matched_keywords": [
@@ -264,9 +265,9 @@
       "type": "label_suggestion",
       "target_bead": "dragonfly-03k",
       "summary": "Consider adding label 'libc'",
-      "reason": "keywords: 0001, 2026, 21db329551, above, against, base, call, case, cause, check, checked, code, compile, const, declares, deltaports, expected, fails, fix, found, freebsd, function, functions, int, main, master, member, name, original, patch, port, problem, proposed, report, reported, reproduced, same, session, sys, tested, through, unchanged, values, version, yet",
+      "reason": "keywords: 0001, 2026, 21db329551, above, against, base, call, case, cause, check, checked, code, compile, const, declares, deltaports, expected, fails, fix, found, freebsd, function, functions, graphics, int, main, master, member, name, once, original, patch, port, problem, proposed, report, reported, reproduced, same, session, static, sys, tested, through, unchanged, values, version, yet",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "matched_keywords": [
@@ -293,11 +294,13 @@
           "freebsd",
           "function",
           "functions",
+          "graphics",
           "int",
           "main",
           "master",
           "member",
           "name",
+          "once",
           "original",
           "patch",
           "port",
@@ -308,6 +311,7 @@
           "reproduced",
           "same",
           "session",
+          "static",
           "sys",
           "tested",
           "through",
@@ -325,7 +329,7 @@
       "summary": "Consider adding label 'master-fixes'",
       "reason": "keywords: 0001, 2026, 21db329551, above, against, base, call, case, cause, check, checked, code, compile, constant, earlier, fails, fix, found, freebsd, function, macros, main, master, name, none, once, original, patch, port, problem, proposed, reproduced, same, static, straight, sys, tested, through, unchanged, version, yet",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "matched_keywords": [
@@ -380,7 +384,7 @@
       "summary": "Consider adding label 'drm'",
       "reason": "keywords: a5s, accel, another, back, beads, both, busy, but, cedar, client, current, dragonfly, drm, every, fails, false, fence, fixes, glxgears, gpu, hang, kernel, kldunload, kvm, last, leaves, llvmpipe, master, monitor, needs, new, next, off, one, open, out, path, question, radeon, ran, related, reload, reset, returns, right, running, runs, same, says, second, seen, sets, started, starts, still, stops, switch, test, test2, testing, tests, trigger, ttm, twice, two, until, using, wait, whether, without, xorg",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "matched_keywords": [
@@ -465,7 +469,7 @@
       "summary": "Consider adding label 'hammer2'",
       "reason": "keywords: another, back, beads, blocks, both, busy, but, clean, current, data, dragonfly, eagain, every, fails, fixes, hang, happen, kernel, last, leaves, loaded, machine, master, material, needs, new, next, one, open, out, path, question, ran, recovery, related, returns, right, running, runs, same, says, second, seen, sets, starts, still, stops, switch, test, tests, times, tries, trigger, two, txt, until, using, wait, whether, without, working",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "matched_keywords": [
@@ -540,7 +544,7 @@
       "summary": "Consider adding label 'kernel'",
       "reason": "keywords: another, back, beads, blocks, both, busy, but, clean, current, data, df0, disabled, dmesg, dragonfly, drm, eagain, ebusy, every, failed, fails, failure, false, fence, fixes, got, gpu, hang, happen, init, kernel, kvm, last, leaves, loaded, machine, master, material, needs, new, next, off, one, open, out, path, pipe, question, ran, recovery, register, related, reload, reset, returns, right, ring, running, runs, same, says, second, seen, sets, starts, still, stops, switch, switches, test, test2, testing, tests, times, tries, trigger, ttm, twice, two, txt, until, using, wait, whether, without, working, xorg",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "matched_keywords": [
@@ -638,9 +642,9 @@
       "type": "label_suggestion",
       "target_bead": "dragonfly-0oy",
       "summary": "Consider adding label 'dports'",
-      "reason": "keywords: 2026, adds, anything, around, beads, but, calls, check, checked, code, deltaports, devel, dports, dragonfly, executable, fails, find, fix, flag, found, freebsd, glibc, graphics, handling, impact, keep, lang, library, link, linked, lower, main, master, material, needed, never, next, objects, origin, original, patches, per, platform, port, ports, reported, run, security, session, set, shared, sources, symptom, test1, time, token, too, without, works",
+      "reason": "keywords: 2026, adds, anything, around, beads, but, calls, check, checked, chromium, code, deltaports, devel, dports, dragonfly, elf, executable, fails, find, fix, flag, found, freebsd, glibc, graphics, handling, impact, keep, lang, library, link, linked, lower, main, master, material, needed, never, next, objects, origin, original, patches, per, platform, port, ports, reported, rtld, run, security, session, set, shared, skipped, sources, symptom, test1, time, token, too, without, works",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "matched_keywords": [
@@ -653,11 +657,13 @@
           "calls",
           "check",
           "checked",
+          "chromium",
           "code",
           "deltaports",
           "devel",
           "dports",
           "dragonfly",
+          "elf",
           "executable",
           "fails",
           "find",
@@ -690,11 +696,13 @@
           "port",
           "ports",
           "reported",
+          "rtld",
           "run",
           "security",
           "session",
           "set",
           "shared",
+          "skipped",
           "sources",
           "symptom",
           "test1",
@@ -710,70 +718,10 @@
     {
       "type": "label_suggestion",
       "target_bead": "dragonfly-0oy",
-      "summary": "Consider adding label 'drm'",
-      "reason": "keywords: 2026, adds, anything, beads, but, calls, check, code, compat, deltaports, dports, dragonfly, early, fails, find, fix, flag, found, freebsd, graphics, handles, handling, impact, keep, link, main, master, never, next, object, original, patches, per, platform, port, ports, run, session, set, sources, test1, time, too, volumes, without, works",
-      "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
-      "metadata": {
-        "action_unavailable_reason": "source has no verified live tracker route",
-        "matched_keywords": [
-          "2026",
-          "adds",
-          "anything",
-          "beads",
-          "but",
-          "calls",
-          "check",
-          "code",
-          "compat",
-          "deltaports",
-          "dports",
-          "dragonfly",
-          "early",
-          "fails",
-          "find",
-          "fix",
-          "flag",
-          "found",
-          "freebsd",
-          "graphics",
-          "handles",
-          "handling",
-          "impact",
-          "keep",
-          "link",
-          "main",
-          "master",
-          "never",
-          "next",
-          "object",
-          "original",
-          "patches",
-          "per",
-          "platform",
-          "port",
-          "ports",
-          "run",
-          "session",
-          "set",
-          "sources",
-          "test1",
-          "time",
-          "too",
-          "volumes",
-          "without",
-          "works"
-        ],
-        "suggested_label": "drm"
-      }
-    },
-    {
-      "type": "label_suggestion",
-      "target_bead": "dragonfly-0oy",
       "summary": "Consider adding label 'kernel'",
       "reason": "keywords: 2026, 2152, adds, anything, around, beads, but, calls, check, checked, code, deltaports, dports, dragonfly, early, elf, executable, fails, find, fix, flag, forces, found, freebsd, g732cbb, graphics, handles, handling, impact, improvement, keep, lang, link, linked, lower, main, master, material, needed, never, next, obj, object, objects, origin, original, patches, per, platform, port, ports, priority, released, relying, reported, run, security, session, set, shared, skipped, sources, symptom, test1, time, too, volumes, without, works",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "matched_keywords": [
@@ -852,11 +800,79 @@
     },
     {
       "type": "label_suggestion",
+      "target_bead": "dragonfly-0oy",
+      "summary": "Consider adding label 'libc'",
+      "reason": "keywords: 2026, adds, agent, anything, around, but, calls, check, checked, chromium, code, deltaports, devel, dports, dragonfly, elf, fails, find, fix, flag, found, freebsd, glibc, graphics, handling, lang, library, linked, main, master, material, needed, never, next, object, origin, original, per, platform, port, ports, reported, rtld, run, security, session, set, shared, skipped, sources, time, too, trust, without",
+      "confidence": 0.95,
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
+      "metadata": {
+        "action_unavailable_reason": "source has no verified live tracker route",
+        "matched_keywords": [
+          "2026",
+          "adds",
+          "agent",
+          "anything",
+          "around",
+          "but",
+          "calls",
+          "check",
+          "checked",
+          "chromium",
+          "code",
+          "deltaports",
+          "devel",
+          "dports",
+          "dragonfly",
+          "elf",
+          "fails",
+          "find",
+          "fix",
+          "flag",
+          "found",
+          "freebsd",
+          "glibc",
+          "graphics",
+          "handling",
+          "lang",
+          "library",
+          "linked",
+          "main",
+          "master",
+          "material",
+          "needed",
+          "never",
+          "next",
+          "object",
+          "origin",
+          "original",
+          "per",
+          "platform",
+          "port",
+          "ports",
+          "reported",
+          "rtld",
+          "run",
+          "security",
+          "session",
+          "set",
+          "shared",
+          "skipped",
+          "sources",
+          "time",
+          "too",
+          "trust",
+          "without"
+        ],
+        "suggested_label": "libc"
+      }
+    },
+    {
+      "type": "label_suggestion",
       "target_bead": "dragonfly-0sl",
       "summary": "Consider adding label 'dports'",
       "reason": "keywords: calls, current, dev, device, don, filed, freebsd, linux, macos, master, needs, netbsd, new, openbsd, opens, original, problem, program, read, reproducer, sets, target, unassigned, upstream, write, writes, yet",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "matched_keywords": [
@@ -897,7 +913,7 @@
       "summary": "Consider adding label 'drm'",
       "reason": "keywords: calls, current, dev, device, don, freebsd, hangs, linux, master, needs, new, original, problem, program, qemu, read, serial, sets, target, testing, upstream, usb, write, yet",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "matched_keywords": [
@@ -935,7 +951,7 @@
       "summary": "Consider adding label 'hammer2'",
       "reason": "keywords: calls, confirmed, current, dev, device, don, freebsd, hangs, master, needs, new, original, problem, qemu, read, sets, target, unassigned, upstream, write, writes, yet",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "matched_keywords": [
@@ -971,7 +987,7 @@
       "summary": "Consider adding label 'hammer2'",
       "reason": "keywords: around, both, cases, checks, commits, debug, design, different, directories, done, dragonfly, end, exists, files, found, gives, guest, hammer2, harness, helper, ideas, kernel, master, names, new, nothing, one, options, own, pass, per, point, prints, records, regression, reports, result, run, running, runs, sbin, small, something, status, stress, system, test, tests, their, them, through, tree, trees, two, under, until, while, whose, without, work, writing",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "matched_keywords": [
@@ -1044,9 +1060,9 @@
       "type": "label_suggestion",
       "target_bead": "dragonfly-0vw",
       "summary": "Consider adding label 'installer'",
-      "reason": "keywords: 141, area, around, bin, boot, both, cases, checks, commands, commits, component, dependencies, design, dfregress, different, directories, dragonfly, end, exists, exit, f6121679f6, fail, failed, files, found, hammer2, harness, heavy, install, installer, kernel, libaura, library, master, module, named, names, new, nothing, one, own, pass, per, pfq, point, prints, program, records, regression, reports, result, results, run, runlist, running, runs, sbin, scripts, several, small, something, sources, starting, status, system, test, testing, tests, their, them, through, tools, tree, two, under, until, usr, while, whose, without, work, writing",
+      "reason": "keywords: 141, area, around, bin, boot, both, cases, checks, commands, commits, component, dependencies, design, dfregress, different, directories, done, dragonfly, end, exists, exit, f6121679f6, fail, failed, files, found, gives, hammer2, harness, heavy, install, installer, kernel, libaura, library, master, module, named, names, new, nothing, one, own, pass, per, pfq, point, prints, program, records, regression, reports, result, results, run, runlist, running, runs, sbin, scripts, several, small, something, sources, starting, status, system, test, testing, tests, their, them, through, tools, tree, two, under, until, usr, while, whose, without, work, writing",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "matched_keywords": [
@@ -1066,6 +1082,7 @@
           "dfregress",
           "different",
           "directories",
+          "done",
           "dragonfly",
           "end",
           "exists",
@@ -1075,6 +1092,7 @@
           "failed",
           "files",
           "found",
+          "gives",
           "hammer2",
           "harness",
           "heavy",
@@ -1140,9 +1158,9 @@
       "type": "label_suggestion",
       "target_bead": "dragonfly-0vw",
       "summary": "Consider adding label 'kernel'",
-      "reason": "keywords: area, around, bin, boot, both, cases, checks, commands, commits, debug, dependencies, design, different, directories, done, dragonfly, end, exists, exit, fail, failed, files, found, gives, guest, hammer2, harness, helper, ideas, include, install, kernel, master, module, names, new, nothing, one, options, own, pass, per, point, post, pre, prints, program, records, regression, reports, result, results, run, running, runs, sbin, scripts, small, something, sources, starting, status, stress, system, test, testing, tests, their, them, through, timeout, tree, trees, two, types, under, until, usr, while, whose, without, work, writing",
+      "reason": "keywords: area, around, bin, boot, both, cases, checks, commands, commits, debug, dependencies, design, different, directories, done, dragonfly, end, exists, exit, fail, failed, files, found, gives, guest, hammer2, harness, helper, ideas, include, install, kernel, master, module, names, new, nothing, one, options, own, pass, per, point, post, pre, prints, program, records, regression, reports, result, results, run, running, runs, sbin, scripts, several, small, something, sources, starting, status, stress, system, test, testing, tests, their, them, through, timeout, tree, trees, two, types, under, until, usr, while, whose, without, work, writing",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "matched_keywords": [
@@ -1203,6 +1221,7 @@
           "runs",
           "sbin",
           "scripts",
+          "several",
           "small",
           "something",
           "sources",
@@ -1237,9 +1256,9 @@
       "type": "label_suggestion",
       "target_bead": "dragonfly-1a3",
       "summary": "Consider adding label 'dports'",
-      "reason": "keywords: across, affected, afterwards, already, another, around, atime, bead, block, call, case, code, device, devices, doesn, dragonfly, driver, drop, fix, fixed, found, functions, held, input, instead, ioctl, long, look, master, material, new, node, pointer, proposed, read, reading, reports, reproduced, return, same, see, shared, since, still, switch, sys, take, takes, test, tested, their, time, times, two, under, unless, until, version, vfs, vnode, while, without, write, writes, xorg",
+      "reason": "keywords: across, affected, afterwards, already, another, around, atime, bead, block, call, case, code, device, devices, doesn, dragonfly, driver, drop, fix, fixed, found, functions, held, input, instead, ioctl, likely, long, look, master, material, new, node, notes, pointer, proposed, read, reading, reports, reproduced, return, same, see, shared, since, still, switch, sys, take, takes, test, tested, their, time, times, two, under, unless, until, version, vfs, vnode, while, without, write, writes, xorg",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "matched_keywords": [
@@ -1269,12 +1288,14 @@
           "input",
           "instead",
           "ioctl",
+          "likely",
           "long",
           "look",
           "master",
           "material",
           "new",
           "node",
+          "notes",
           "pointer",
           "proposed",
           "read",
@@ -1318,7 +1339,7 @@
       "summary": "Consider adding label 'drm'",
       "reason": "keywords: across, affected, again, already, another, bead, block, blocked, call, case, clears, code, destroyed, device, devices, doesn, dragonfly, driver, drop, fix, fixed, found, freed, functions, held, input, instead, ioctl, kept, kvm, let, lock, look, master, move, must, new, node, notes, panic, pointer, possibly, read, reading, reproduced, return, reuses, same, see, still, switch, sys, take, takes, test, their, time, two, under, unless, until, usb, version, while, without, write, xorg",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "matched_keywords": [
@@ -1399,7 +1420,7 @@
       "summary": "Consider adding label 'hammer2'",
       "reason": "keywords: across, afterwards, again, already, another, around, block, blocked, blocking, call, case, clears, code, destroyed, device, devices, doesn, dragonfly, drop, exclusive, fix, fixed, found, freed, held, instead, kept, let, lock, long, look, master, material, must, new, node, notes, panic, possibly, proposed, read, reading, relocking, reports, return, same, see, shared, since, still, switch, take, takes, test, their, time, times, two, under, unlocking, until, update, version, vfs, vnode, while, without, write, writes",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "matched_keywords": [
@@ -1482,7 +1503,7 @@
       "summary": "Consider adding label 'kernel'",
       "reason": "keywords: 0001, 2026, 21db329551, actually, against, although, built, cause, change, check, checked, code, dated, declare, declared, default, deltaports, depends, doesn, environment, errors, freebsd, gcc, include, keep, later, level, long, main, mark, master, member, net, original, ours, patch, problem, proposed, reject, report, reported, reproduced, session, sets, std, test, tested, tests, without, yet",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "matched_keywords": [
@@ -1546,7 +1567,7 @@
       "summary": "Consider adding label 'libc'",
       "reason": "keywords: 0001, 2011, 2026, 21db329551, against, built, cause, change, check, checked, code, declared, default, deltaports, doesn, freebsd, gcc, include, later, main, master, member, original, patch, problem, proposed, reject, report, reported, reproduced, session, sets, std, test, tested, tests, theirs, without, yet",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "matched_keywords": [
@@ -1599,7 +1620,7 @@
       "summary": "Consider adding label 'master-fixes'",
       "reason": "keywords: 0001, 2026, 21db329551, actually, against, although, built, cause, change, check, checked, code, declare, declared, default, depends, doesn, errors, freebsd, gcc, include, keep, later, long, main, master, net, original, patch, problem, proposed, reproduced, sets, test, tested, tests, without, yet",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "matched_keywords": [
@@ -1651,7 +1672,7 @@
       "summary": "Consider adding label 'hammer2'",
       "reason": "keywords: 2026, across, another, back, beads, because, block, cause, check, code, compare, compares, copied, copies, copy, copying, create, current, dev, device, different, directory, dragonfly, fails, failures, fallback, falls, file, find, first, fix, freebsd, get, gives, hits, includes, instead, kernel, later, look, looks, lookup, master, material, mnt, mode, mount, mounts, needs, never, new, nothing, null, one, out, pass, patch, propagate, read, reported, return, returns, right, root, running, snapshot, source, stage, stages, stops, sub, system, systems, target, test, tmp, tmpfs, tree, trees, way, work, write, writing, yet",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "matched_keywords": [
@@ -1747,9 +1768,9 @@
       "type": "label_suggestion",
       "target_bead": "dragonfly-1gw",
       "summary": "Consider adding label 'installer'",
-      "reason": "keywords: 2026, 2481, another, back, base, beads, check, code, compare, compares, copied, copies, copy, create, current, dev, device, different, direction, directory, dragonfly, effect, exit, exited, exits, fails, failure, failures, file, find, first, fix, gb7a141ea1f, get, hits, instead, kern, kernel, later, look, master, material, mnt, mode, mount, mounts, needs, never, new, nothing, null, one, out, package, pass, ports, read, repo, reported, reproduced, return, returns, root, running, snapshot, source, stderr, sys, system, systems, target, test, tmp, tmpfs, tree, way, work, world, write, writing, yet",
+      "reason": "keywords: 2026, 2481, another, back, base, bc9d911ab6, beads, cause, check, code, compare, compares, copied, copies, copy, create, current, dev, device, different, direction, directory, dragonfly, effect, exit, exited, exits, fails, failure, failures, file, find, first, fix, gb7a141ea1f, get, gives, hits, instead, kern, kernel, later, look, master, material, mnt, mode, mount, mounts, needs, never, new, nothing, null, one, out, package, pass, ports, read, repo, reported, reproduced, return, returns, root, running, snapshot, source, stderr, sys, system, systems, target, test, tmp, tmpfs, tree, way, work, world, write, writing, yet",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "matched_keywords": [
@@ -1758,7 +1779,9 @@
           "another",
           "back",
           "base",
+          "bc9d911ab6",
           "beads",
+          "cause",
           "check",
           "code",
           "compare",
@@ -1787,6 +1810,7 @@
           "fix",
           "gb7a141ea1f",
           "get",
+          "gives",
           "hits",
           "instead",
           "kern",
@@ -1842,9 +1866,9 @@
       "type": "label_suggestion",
       "target_bead": "dragonfly-1gw",
       "summary": "Consider adding label 'libc'",
-      "reason": "keywords: 2026, 2481, another, back, base, bc9d911ab6, because, booted, cause, check, code, compare, copies, copy, current, different, direction, directory, dports, dragonfly, dsynth, effect, exit, fails, failure, fallback, falls, file, find, first, fix, freebsd, gb7a141ea1f, get, gives, instead, kern, kernel, later, libarchive, look, looks, lookup, master, material, needs, never, new, nothing, null, oct, one, out, patch, ports, posix, read, reported, reproduced, requested, return, returns, right, running, security, silently, snapshot, src, sys, system, systems, target, test, tree, work, world, write, yet",
+      "reason": "keywords: 2026, 2481, another, back, base, bc9d911ab6, because, booted, cause, check, code, compare, copies, copy, cpio, current, different, direction, directory, dports, dragonfly, dsynth, effect, exit, exits, fails, failure, fallback, falls, file, find, first, fix, freebsd, gb7a141ea1f, get, gives, graphics, hard, instead, kern, kernel, later, libarchive, look, looks, lookup, master, material, needs, never, new, nothing, null, oct, one, out, patch, ports, posix, read, reported, reproduced, requested, return, returns, right, running, security, silently, snapshot, src, sys, system, systems, target, test, tree, way, work, world, write, yet",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "matched_keywords": [
@@ -1862,6 +1886,7 @@
           "compare",
           "copies",
           "copy",
+          "cpio",
           "current",
           "different",
           "direction",
@@ -1871,6 +1896,7 @@
           "dsynth",
           "effect",
           "exit",
+          "exits",
           "fails",
           "failure",
           "fallback",
@@ -1883,6 +1909,8 @@
           "gb7a141ea1f",
           "get",
           "gives",
+          "graphics",
+          "hard",
           "instead",
           "kern",
           "kernel",
@@ -1922,6 +1950,7 @@
           "target",
           "test",
           "tree",
+          "way",
           "work",
           "world",
           "write",
@@ -1934,9 +1963,9 @@
       "type": "label_suggestion",
       "target_bead": "dragonfly-1sf",
       "summary": "Consider adding label 'dports'",
-      "reason": "keywords: add, added, already, between, both, case, checks, collects, command, counts, create, data, device, devices, doesn, done, dragonfly, empty, every, except, exists, file, first, flags, found, issue, last, marked, master, mnt, name, needs, neither, never, new, node, nodes, nothing, null, one, own, patches, per, problem, reporter, returns, root, runs, same, see, seen, sleeps, snapshot, state, steps, stop, succeeds, system, them, thread, two, txt, unpatched, upstream, user, waits, while, work, working, yet, you",
+      "reason": "keywords: add, added, already, between, both, case, checks, collects, command, counts, create, data, device, devices, doesn, done, dragonfly, empty, esrch, every, except, exists, file, first, flags, found, issue, itself, joins, last, marked, master, mnt, name, needs, neither, never, new, node, nodes, nothing, null, one, own, patches, per, problem, reporter, returns, root, runs, same, see, seen, skipped, sleeps, snapshot, state, steps, stop, succeeds, system, them, thread, two, txt, unpatched, upstream, user, waits, while, work, working, yet, you",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "matched_keywords": [
@@ -1958,6 +1987,7 @@
           "done",
           "dragonfly",
           "empty",
+          "esrch",
           "every",
           "except",
           "exists",
@@ -1966,6 +1996,8 @@
           "flags",
           "found",
           "issue",
+          "itself",
+          "joins",
           "last",
           "marked",
           "master",
@@ -1991,6 +2023,7 @@
           "same",
           "see",
           "seen",
+          "skipped",
           "sleeps",
           "snapshot",
           "state",
@@ -2021,7 +2054,7 @@
       "summary": "Consider adding label 'drm'",
       "reason": "keywords: add, added, already, both, case, checks, counts, create, device, devices, doesn, dragonfly, empty, every, existing, exists, file, first, flags, found, guest, hangs, hung, itself, last, leave, master, must, name, needs, neither, never, new, node, nodes, nothing, null, one, own, panic, patches, per, problem, qemu, queued, returns, root, runs, same, see, seen, sends, separate, sleeps, slots, starts, state, stop, system, them, thread, threads, two, upstream, user, vmcore, waits, while, work, yet, you",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "matched_keywords": [
@@ -2104,9 +2137,9 @@
       "type": "label_suggestion",
       "target_bead": "dragonfly-1sf",
       "summary": "Consider adding label 'installer'",
-      "reason": "keywords: add, agree, already, between, both, case, checks, command, counts, create, created, data, device, devices, dragonfly, empty, every, existing, exists, file, first, found, hammer2, itself, key, last, marked, master, mnt, must, name, needs, neither, never, new, nothing, null, one, own, per, pfs, problem, progress, qemu, returns, root, runs, same, seen, skipped, snapshot, starts, state, steps, stop, system, them, two, txt, upgrade, upstream, user, while, work, yet",
+      "reason": "keywords: add, agree, already, between, both, case, checks, command, counts, create, created, data, device, devices, done, dragonfly, empty, every, existing, exists, file, first, found, hammer2, itself, key, last, marked, master, mnt, must, name, needs, neither, never, new, nothing, null, one, own, per, pfs, problem, progress, qemu, reporter, returns, root, runs, same, seen, skipped, snapshot, starts, state, steps, stop, system, them, two, txt, upgrade, upstream, user, while, work, yet",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "matched_keywords": [
@@ -2124,6 +2157,7 @@
           "data",
           "device",
           "devices",
+          "done",
           "dragonfly",
           "empty",
           "every",
@@ -2154,6 +2188,7 @@
           "problem",
           "progress",
           "qemu",
+          "reporter",
           "returns",
           "root",
           "runs",
@@ -2186,7 +2221,7 @@
       "summary": "May depend on dragonfly-ckt",
       "reason": "17 shared keywords",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "shared_keywords": [
@@ -2217,7 +2252,7 @@
       "summary": "May depend on dragonfly-pfq",
       "reason": "20 shared keywords",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "shared_keywords": [
@@ -2251,7 +2286,7 @@
       "summary": "May depend on dragonfly-ebj",
       "reason": "24 shared keywords, 3 shared labels",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "shared_keywords": [
@@ -2294,7 +2329,7 @@
       "summary": "May depend on dragonfly-jb4",
       "reason": "22 shared keywords, 3 shared labels",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "shared_keywords": [
@@ -2335,7 +2370,7 @@
       "summary": "May depend on dragonfly-4mg",
       "reason": "36 shared keywords, 3 shared labels",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "shared_keywords": [
@@ -2390,7 +2425,7 @@
       "summary": "May depend on dragonfly-ck4",
       "reason": "32 shared keywords, 3 shared labels",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "shared_keywords": [
@@ -2441,7 +2476,7 @@
       "summary": "May depend on dragonfly-e9a",
       "reason": "42 shared keywords, 3 shared labels",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "shared_keywords": [
@@ -2502,7 +2537,7 @@
       "summary": "May depend on dragonfly-xvx",
       "reason": "52 shared keywords, 3 shared labels",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "shared_keywords": [
@@ -2573,7 +2608,7 @@
       "summary": "May depend on dragonfly-diq.16",
       "reason": "10 shared keywords",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "shared_keywords": [
@@ -2597,7 +2632,7 @@
       "summary": "May depend on dragonfly-4mg",
       "reason": "36 shared keywords, 3 shared labels",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "shared_keywords": [
@@ -2652,7 +2687,7 @@
       "summary": "May depend on dragonfly-ck4",
       "reason": "37 shared keywords, 3 shared labels",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "shared_keywords": [
@@ -2708,7 +2743,7 @@
       "summary": "May depend on dragonfly-e9a",
       "reason": "47 shared keywords, 3 shared labels",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "shared_keywords": [
@@ -2774,7 +2809,7 @@
       "summary": "May depend on dragonfly-diq.1",
       "reason": "10 shared keywords, 1 shared labels",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "shared_keywords": [
@@ -2801,7 +2836,7 @@
       "summary": "May depend on dragonfly-diq",
       "reason": "9 shared keywords, 1 shared labels",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "shared_keywords": [
@@ -2827,7 +2862,7 @@
       "summary": "May depend on dragonfly-diq.1",
       "reason": "5 shared keywords, 1 shared labels",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "shared_keywords": [
@@ -2849,7 +2884,7 @@
       "summary": "May depend on dragonfly-diq",
       "reason": "6 shared keywords, 1 shared labels",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "shared_keywords": [
@@ -2872,7 +2907,7 @@
       "summary": "May depend on dragonfly-1sf",
       "reason": "29 shared keywords, 3 shared labels",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "shared_keywords": [
@@ -2920,7 +2955,7 @@
       "summary": "May depend on dragonfly-9f8.9",
       "reason": "40 shared keywords, 3 shared labels",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "shared_keywords": [
@@ -2979,7 +3014,7 @@
       "summary": "May depend on dragonfly-cka",
       "reason": "24 shared keywords, 3 shared labels",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "shared_keywords": [
@@ -3022,7 +3057,7 @@
       "summary": "May depend on dragonfly-9f8.10",
       "reason": "44 shared keywords, 2 shared labels",
       "confidence": 0.95,
-      "generated_at": "2026-12-17T23:26:06.073544678Z",
+      "generated_at": "2026-12-26T13:17:43.699512401Z",
       "metadata": {
         "action_unavailable_reason": "source has no verified live tracker route",
         "shared_keywords": [
