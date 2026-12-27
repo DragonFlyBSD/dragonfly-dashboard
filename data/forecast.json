@@ -1,18 +1,18 @@
 {
-  "authority_hash": "7b13403dc21f1ef4b85d29e3a11f28c9b11bd01bb09cbc801262822f45eb172f",
-  "data_hash": "c9c027387d85e33ecf87f2ce0742c482f7a9348e28111af196209fcc681f4104",
-  "generated_at": "2026-12-26T18:55:23Z",
+  "authority_hash": "d8668785bbea32d30271a916e5bdbb6daf73f66c6ff42c87ff475b7e598d65a0",
+  "data_hash": "3a7955d7ea313bbced27f7aede5580dc5d61f467a0dd3420cd904d8903267416",
+  "generated_at": "2026-12-27T11:29:07Z",
   "global_capacity": {
-    "open_count": 190,
-    "total_minutes": 20821,
+    "open_count": 198,
+    "total_minutes": 21722,
     "critical_path_minutes": 590,
-    "parallelizable_pct": 97.16632246289804,
-    "velocity_minutes_per_day": 162.93333333333334,
-    "days_1_agent": 127.78846153846153,
-    "days_2_agents_min": 63.89423076923077,
-    "days_2_agents_max": 65.70478723404256,
-    "days_4_agents_min": 31.947115384615383,
-    "days_4_agents_max": 34.66295008183306,
+    "parallelizable_pct": 97.28385968142896,
+    "velocity_minutes_per_day": 155.6,
+    "days_1_agent": 139.60154241645245,
+    "days_2_agents_min": 69.80077120822622,
+    "days_2_agents_max": 71.69665809768638,
+    "days_4_agents_min": 34.90038560411311,
+    "days_4_agents_max": 37.74421593830334,
     "critical_path_ids": [
       "dragonfly-6es.1",
       "dragonfly-6es.2",
@@ -30,12 +30,12 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 2,
-      "impact_score": 0.3464595956288985,
+      "impact_score": 0.3475953769154856,
       "confidence": 1,
       "reasoning": [
         "High centrality in dependency graph",
         "Blocks 1 other item",
-        "Stale for 26+ days"
+        "Stale for 27+ days"
       ],
       "direction": "decrease",
       "what_if": {
@@ -57,12 +57,12 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 2,
-      "impact_score": 0.34477571137546176,
+      "impact_score": 0.3459113389803864,
       "confidence": 1,
       "reasoning": [
         "High centrality in dependency graph",
         "Blocks 1 other item",
-        "Stale for 25+ days"
+        "Stale for 26+ days"
       ],
       "direction": "decrease",
       "what_if": {
@@ -86,7 +86,7 @@
       ],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.29137433964326825,
+      "impact_score": 0.2938433574098012,
       "confidence": 0.8,
       "reasoning": [
         "High centrality in dependency graph",
@@ -109,10 +109,10 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.2653762959714451,
+      "impact_score": 0.26651195198267086,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 28+ days",
+        "Stale for 29+ days",
         "aging (36 days)",
         "Parallel-friendly (slack available)"
       ],
@@ -132,11 +132,11 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.2647612585965601,
+      "impact_score": 0.2659136381621324,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 28+ days",
-        "aging (34 days)",
+        "Stale for 29+ days",
+        "aging (35 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -155,11 +155,11 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.26450700353179113,
+      "impact_score": 0.26566686785054344,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 28+ days",
-        "aging (33 days)",
+        "Stale for 29+ days",
+        "aging (34 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -182,11 +182,11 @@
       ],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.26281524513167304,
+      "impact_score": 0.26393495070394785,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 26+ days",
-        "aging (36 days)",
+        "Stale for 27+ days",
+        "aging (37 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -205,11 +205,11 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.2621045079187413,
+      "impact_score": 0.26322133794725106,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 26+ days",
-        "aging (36 days)",
+        "Stale for 27+ days",
+        "aging (37 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -228,11 +228,11 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.26124562071681295,
+      "impact_score": 0.26238519061513665,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 26+ days",
-        "aging (33 days)",
+        "Stale for 27+ days",
+        "aging (34 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -254,10 +254,10 @@
       ],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.255989962153056,
+      "impact_score": 0.2571109805402031,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 28+ days",
+        "Stale for 29+ days",
         "aging (38 days)",
         "Parallel-friendly (slack available)"
       ],
@@ -277,11 +277,11 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.25476125859656007,
+      "impact_score": 0.2559136381621324,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 28+ days",
-        "aging (34 days)",
+        "Stale for 29+ days",
+        "aging (35 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -300,11 +300,11 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.24342049548522113,
+      "impact_score": 0.24487547476365976,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 18+ days",
-        "aging (19 days)",
+        "Stale for 19+ days",
+        "aging (20 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -323,10 +323,10 @@
       "labels": [],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.24161973556254787,
+      "impact_score": 0.24179580477508017,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 29+ days",
+        "Stale for 30+ days",
         "aging (36 days)",
         "Parallel-friendly (slack available)"
       ],
@@ -350,11 +350,11 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.24055115427170537,
+      "impact_score": 0.24168242569174003,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 28+ days",
-        "aging (36 days)",
+        "Stale for 29+ days",
+        "aging (37 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -373,11 +373,11 @@
       "labels": [],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.23953097737987863,
+      "impact_score": 0.24069012211329974,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 28+ days",
-        "aging (33 days)",
+        "Stale for 29+ days",
+        "aging (34 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -396,10 +396,10 @@
       "labels": [],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.23638219327825324,
+      "impact_score": 0.23751786107064904,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 26+ days",
+        "Stale for 27+ days",
         "aging (34 days)",
         "Parallel-friendly (slack available)"
       ],
@@ -424,11 +424,11 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.23592861368722173,
+      "impact_score": 0.23699691060412628,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 23+ days",
-        "aging (49 days)",
+        "Stale for 24+ days",
+        "aging (50 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -450,10 +450,10 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.2344509262520636,
+      "impact_score": 0.23561685423935438,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 25+ days",
+        "Stale for 26+ days",
         "aging (31 days)",
         "Parallel-friendly (slack available)"
       ],
@@ -478,11 +478,11 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.2334570679055827,
+      "impact_score": 0.2345274236675343,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 22+ days",
-        "aging (43 days)",
+        "Stale for 23+ days",
+        "aging (44 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -503,11 +503,11 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.23227915470361757,
+      "impact_score": 0.23353054283364727,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 25+ days",
-        "aging (26 days)",
+        "Stale for 26+ days",
+        "aging (27 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -521,7 +521,7 @@
       }
     }
   ],
-  "scope_hash": "7e48e5362051a5d1ba7e21e420af94c2cf4dd476113fba23af18dcc42a964385",
+  "scope_hash": "3006340c6e752e1873cd77668cc092f8e39e87b1d64e03abfb557c89cd9891dd",
   "source_authority": {
     "state": "complete",
     "claim_safe": true,
@@ -529,11 +529,11 @@
     "loaded": 1,
     "failed": 0,
     "disabled": 0,
-    "valid": 250,
+    "valid": 258,
     "errors": 0,
     "skipped": 0,
     "read_errors": 0,
-    "visible": 250,
+    "visible": 258,
     "tombstones": 0,
     "warning_count": 0,
     "sources": [
@@ -541,12 +541,12 @@
         "source_path": "/home/runner/work/_temp/dragonfly-dashboard/public/issues.jsonl",
         "source_kind": "jsonl_local",
         "status": "loaded",
-        "data_hash": "c9c027387d85e33ecf87f2ce0742c482f7a9348e28111af196209fcc681f4104",
-        "valid": 250,
+        "data_hash": "3a7955d7ea313bbced27f7aede5580dc5d61f467a0dd3420cd904d8903267416",
+        "valid": 258,
         "errors": 0,
         "skipped": 0,
         "read_errors": 0,
-        "visible": 250,
+        "visible": 258,
         "tombstones": 0,
         "stale": false,
         "warning_count": 0

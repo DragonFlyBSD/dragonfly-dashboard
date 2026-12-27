@@ -1,21 +1,21 @@
 {
-  "authority_hash": "7b13403dc21f1ef4b85d29e3a11f28c9b11bd01bb09cbc801262822f45eb172f",
+  "authority_hash": "d8668785bbea32d30271a916e5bdbb6daf73f66c6ff42c87ff475b7e598d65a0",
   "counts": {
-    "total": 250,
-    "open": 111,
+    "total": 258,
+    "open": 112,
     "closed": 60,
     "blocked": 0,
-    "actionable": 156,
-    "not_closed": 190,
-    "dependency_blocked": 34,
+    "actionable": 161,
+    "not_closed": 198,
+    "dependency_blocked": 37,
     "by_status": {
       "closed": 60,
       "deferred": 1,
-      "in_progress": 78,
-      "open": 111
+      "in_progress": 85,
+      "open": 112
     },
     "by_type": {
-      "bug": 184,
+      "bug": 192,
       "chore": 4,
       "epic": 8,
       "feature": 13,
@@ -24,22 +24,22 @@
     },
     "by_priority": {
       "1": 62,
-      "2": 137,
-      "3": 48,
+      "2": 144,
+      "3": 49,
       "4": 3
     }
   },
-  "data_hash": "c9c027387d85e33ecf87f2ce0742c482f7a9348e28111af196209fcc681f4104",
-  "generated_at": "2026-12-26T18:55:22Z",
+  "data_hash": "3a7955d7ea313bbced27f7aede5580dc5d61f467a0dd3420cd904d8903267416",
+  "generated_at": "2026-12-27T11:29:06Z",
   "graph": {
-    "node_count": 250,
-    "edge_count": 58,
-    "density": 0.0009317269076305221,
+    "node_count": 258,
+    "edge_count": 61,
+    "density": 0.0009199770759810575,
     "has_cycles": false,
     "phase2_ready": true
   },
   "output_format": "json",
-  "scope_hash": "7e48e5362051a5d1ba7e21e420af94c2cf4dd476113fba23af18dcc42a964385",
+  "scope_hash": "3006340c6e752e1873cd77668cc092f8e39e87b1d64e03abfb557c89cd9891dd",
   "source_authority": {
     "state": "complete",
     "claim_safe": true,
@@ -47,11 +47,11 @@
     "loaded": 1,
     "failed": 0,
     "disabled": 0,
-    "valid": 250,
+    "valid": 258,
     "errors": 0,
     "skipped": 0,
     "read_errors": 0,
-    "visible": 250,
+    "visible": 258,
     "tombstones": 0,
     "warning_count": 0,
     "sources": [
@@ -59,12 +59,12 @@
         "source_path": "/home/runner/work/_temp/dragonfly-dashboard/public/issues.jsonl",
         "source_kind": "jsonl_local",
         "status": "loaded",
-        "data_hash": "c9c027387d85e33ecf87f2ce0742c482f7a9348e28111af196209fcc681f4104",
-        "valid": 250,
+        "data_hash": "3a7955d7ea313bbced27f7aede5580dc5d61f467a0dd3420cd904d8903267416",
+        "valid": 258,
         "errors": 0,
         "skipped": 0,
         "read_errors": 0,
-        "visible": 250,
+        "visible": 258,
         "tombstones": 0,
         "stale": false,
         "warning_count": 0
@@ -76,12 +76,12 @@
   "staleness": {
     "stale_count": 118,
     "stalest_issue_id": "dragonfly-6es.7",
-    "stalest_issue_days": 29,
+    "stalest_issue_days": 30,
     "threshold_days": 14
   },
   "velocity": {
     "closed_last_7_days": 5,
-    "closed_last_30_days": 43,
+    "closed_last_30_days": 40,
     "avg_days_to_close": 6.449316936728395,
     "weekly": [
       {
