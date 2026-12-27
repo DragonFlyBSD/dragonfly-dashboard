@@ -1,5 +1,5 @@
 {
-  "authority_hash": "d8668785bbea32d30271a916e5bdbb6daf73f66c6ff42c87ff475b7e598d65a0",
+  "authority_hash": "d26f60338ec0b86ff0f957d645530ed5d33a49605317e6a68eb4234999e03173",
   "centrality": {
     "version": 1,
     "pagerank": {
@@ -525,11 +525,11 @@
     "status": {
       "PageRank": {
         "state": "computed",
-        "ms": 0.088085
+        "ms": 0.083606
       },
       "Betweenness": {
         "state": "computed",
-        "ms": 0.066785
+        "ms": 0.052888
       },
       "Eigenvector": {
         "state": "skipped"
@@ -554,9 +554,9 @@
       }
     }
   },
-  "data_hash": "3a7955d7ea313bbced27f7aede5580dc5d61f467a0dd3420cd904d8903267416",
+  "data_hash": "fc1180b3eb2fad99dbe608eebbc8ded90b03f02e5a9181e8154dc8e6a75156d5",
   "edge_count": 61,
-  "generated_at": "2026-12-27T11:29:06Z",
+  "generated_at": "2026-12-27T17:21:40Z",
   "links": [
     [
       "dragonfly-rvc.4",
@@ -2423,7 +2423,7 @@
     ],
     "dragonfly-rvc.4": [
       0.0057754801345746174,
-      2,
+      1,
       2,
       1,
       0
@@ -2451,7 +2451,7 @@
     ],
     "dragonfly-u0g": [
       0.0057754801345746174,
-      1,
+      0,
       1,
       1,
       0
@@ -3647,7 +3647,7 @@
       1840
     ]
   },
-  "scope_hash": "3006340c6e752e1873cd77668cc092f8e39e87b1d64e03abfb557c89cd9891dd",
+  "scope_hash": "5d6cf004d826c23d1a4a3104941d42c65a0d05fda4067b198a927d5f4e5c506f",
   "source_authority": {
     "state": "complete",
     "claim_safe": true,
@@ -3667,7 +3667,7 @@
         "source_path": "/home/runner/work/_temp/dragonfly-dashboard/public/issues.jsonl",
         "source_kind": "jsonl_local",
         "status": "loaded",
-        "data_hash": "3a7955d7ea313bbced27f7aede5580dc5d61f467a0dd3420cd904d8903267416",
+        "data_hash": "fc1180b3eb2fad99dbe608eebbc8ded90b03f02e5a9181e8154dc8e6a75156d5",
         "valid": 258,
         "errors": 0,
         "skipped": 0,

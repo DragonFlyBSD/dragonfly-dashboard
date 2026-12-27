@@ -1,18 +1,18 @@
 {
-  "authority_hash": "d8668785bbea32d30271a916e5bdbb6daf73f66c6ff42c87ff475b7e598d65a0",
-  "data_hash": "3a7955d7ea313bbced27f7aede5580dc5d61f467a0dd3420cd904d8903267416",
-  "generated_at": "2026-12-27T11:29:07Z",
+  "authority_hash": "d26f60338ec0b86ff0f957d645530ed5d33a49605317e6a68eb4234999e03173",
+  "data_hash": "fc1180b3eb2fad99dbe608eebbc8ded90b03f02e5a9181e8154dc8e6a75156d5",
+  "generated_at": "2026-12-27T17:21:43Z",
   "global_capacity": {
-    "open_count": 198,
-    "total_minutes": 21722,
+    "open_count": 195,
+    "total_minutes": 21330,
     "critical_path_minutes": 590,
-    "parallelizable_pct": 97.28385968142896,
-    "velocity_minutes_per_day": 155.6,
-    "days_1_agent": 139.60154241645245,
-    "days_2_agents_min": 69.80077120822622,
-    "days_2_agents_max": 71.69665809768638,
-    "days_4_agents_min": 34.90038560411311,
-    "days_4_agents_max": 37.74421593830334,
+    "parallelizable_pct": 97.23394280356305,
+    "velocity_minutes_per_day": 168.76666666666668,
+    "days_1_agent": 126.38751728224372,
+    "days_2_agents_min": 63.19375864112186,
+    "days_2_agents_max": 64.9417341497136,
+    "days_4_agents_min": 31.59687932056093,
+    "days_4_agents_max": 34.21884258344855,
     "critical_path_ids": [
       "dragonfly-6es.1",
       "dragonfly-6es.2",
@@ -30,7 +30,7 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 2,
-      "impact_score": 0.3475953769154856,
+      "impact_score": 0.34799810725822955,
       "confidence": 1,
       "reasoning": [
         "High centrality in dependency graph",
@@ -57,7 +57,7 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 2,
-      "impact_score": 0.3459113389803864,
+      "impact_score": 0.3463139678184463,
       "confidence": 1,
       "reasoning": [
         "High centrality in dependency graph",
@@ -86,21 +86,25 @@
       ],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.2938433574098012,
-      "confidence": 0.8,
+      "impact_score": 0.29468910588713815,
+      "confidence": 0.8999999999999999,
       "reasoning": [
         "High centrality in dependency graph",
-        "moderate time pressure",
-        "Parallel-friendly (slack available)"
+        "Blocks 1 other item",
+        "moderate time pressure"
       ],
       "direction": "decrease",
       "what_if": {
-        "direct_unblocks": 0,
-        "transitive_unblocks": 0,
-        "blocked_reduction": 0,
+        "direct_unblocks": 1,
+        "transitive_unblocks": 2,
+        "blocked_reduction": 1,
         "depth_reduction": 0.3,
-        "parallelization_gain": -1,
-        "explanation": "No immediate downstream impact"
+        "estimated_days_saved": 0.125,
+        "unblocked_issue_ids": [
+          "dragonfly-rvc.4"
+        ],
+        "parallelization_gain": 0,
+        "explanation": "Completing this directly unblocks 1 item (2 total including cascades), clears 1 blocked"
       }
     },
     {
@@ -109,11 +113,11 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.26651195198267086,
+      "impact_score": 0.26691469206923213,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 29+ days",
-        "aging (36 days)",
+        "aging (37 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -132,7 +136,7 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.2659136381621324,
+      "impact_score": 0.26632205769953043,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 29+ days",
@@ -155,7 +159,7 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.26566686785054344,
+      "impact_score": 0.26607782569513483,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 29+ days",
@@ -182,7 +186,7 @@
       ],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.26393495070394785,
+      "impact_score": 0.26433219382329687,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 27+ days",
@@ -205,7 +209,7 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.26322133794725106,
+      "impact_score": 0.2636175843941765,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 27+ days",
@@ -228,7 +232,7 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.26238519061513665,
+      "impact_score": 0.26278915504077904,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 27+ days",
@@ -254,11 +258,11 @@
       ],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.2571109805402031,
+      "impact_score": 0.2575087380858699,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 29+ days",
-        "aging (38 days)",
+        "aging (39 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -277,7 +281,7 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.2559136381621324,
+      "impact_score": 0.2563220576995304,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 29+ days",
@@ -300,34 +304,11 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.24487547476365976,
+      "impact_score": 0.2453847305926588,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 19+ days",
         "aging (20 days)",
-        "Parallel-friendly (slack available)"
-      ],
-      "direction": "decrease",
-      "what_if": {
-        "direct_unblocks": 0,
-        "transitive_unblocks": 0,
-        "blocked_reduction": 0,
-        "depth_reduction": 0.1,
-        "parallelization_gain": -1,
-        "explanation": "No immediate downstream impact"
-      }
-    },
-    {
-      "issue_id": "dragonfly-4he",
-      "title": "ums: support absolute pointers (QEMU USB tablet)",
-      "labels": [],
-      "current_priority": 2,
-      "suggested_priority": 3,
-      "impact_score": 0.24179580477508017,
-      "confidence": 0.8,
-      "reasoning": [
-        "Stale for 30+ days",
-        "aging (36 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -350,10 +331,33 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.24168242569174003,
+      "impact_score": 0.24208367458704097,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 29+ days",
+        "aging (37 days)",
+        "Parallel-friendly (slack available)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.1,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
+      "issue_id": "dragonfly-4he",
+      "title": "ums: support absolute pointers (QEMU USB tablet)",
+      "labels": [],
+      "current_priority": 2,
+      "suggested_priority": 3,
+      "impact_score": 0.24179232765193925,
+      "confidence": 0.8,
+      "reasoning": [
+        "Stale for 30+ days",
         "aging (37 days)",
         "Parallel-friendly (slack available)"
       ],
@@ -373,7 +377,7 @@
       "labels": [],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.24069012211329974,
+      "impact_score": 0.24110083600957438,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 29+ days",
@@ -396,11 +400,11 @@
       "labels": [],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.23751786107064904,
+      "impact_score": 0.23792050272277393,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 27+ days",
-        "aging (34 days)",
+        "aging (35 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -424,7 +428,7 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.23699691060412628,
+      "impact_score": 0.23737649427283453,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 24+ days",
@@ -450,11 +454,11 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.23561685423935438,
+      "impact_score": 0.23602970699501147,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 26+ days",
-        "aging (31 days)",
+        "aging (32 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -478,7 +482,7 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.2345274236675343,
+      "impact_score": 0.23490771053068638,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 23+ days",
@@ -503,7 +507,7 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.23353054283364727,
+      "impact_score": 0.23397220582294653,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 26+ days",
@@ -521,7 +525,7 @@
       }
     }
   ],
-  "scope_hash": "3006340c6e752e1873cd77668cc092f8e39e87b1d64e03abfb557c89cd9891dd",
+  "scope_hash": "5d6cf004d826c23d1a4a3104941d42c65a0d05fda4067b198a927d5f4e5c506f",
   "source_authority": {
     "state": "complete",
     "claim_safe": true,
@@ -541,7 +545,7 @@
         "source_path": "/home/runner/work/_temp/dragonfly-dashboard/public/issues.jsonl",
         "source_kind": "jsonl_local",
         "status": "loaded",
-        "data_hash": "3a7955d7ea313bbced27f7aede5580dc5d61f467a0dd3420cd904d8903267416",
+        "data_hash": "fc1180b3eb2fad99dbe608eebbc8ded90b03f02e5a9181e8154dc8e6a75156d5",
         "valid": 258,
         "errors": 0,
         "skipped": 0,

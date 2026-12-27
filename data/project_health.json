@@ -1,18 +1,18 @@
 {
-  "authority_hash": "d8668785bbea32d30271a916e5bdbb6daf73f66c6ff42c87ff475b7e598d65a0",
+  "authority_hash": "d26f60338ec0b86ff0f957d645530ed5d33a49605317e6a68eb4234999e03173",
   "counts": {
     "total": 258,
-    "open": 112,
-    "closed": 60,
+    "open": 110,
+    "closed": 63,
     "blocked": 0,
-    "actionable": 161,
-    "not_closed": 198,
-    "dependency_blocked": 37,
+    "actionable": 159,
+    "not_closed": 195,
+    "dependency_blocked": 36,
     "by_status": {
-      "closed": 60,
+      "closed": 63,
       "deferred": 1,
-      "in_progress": 85,
-      "open": 112
+      "in_progress": 84,
+      "open": 110
     },
     "by_type": {
       "bug": 192,
@@ -29,8 +29,8 @@
       "4": 3
     }
   },
-  "data_hash": "3a7955d7ea313bbced27f7aede5580dc5d61f467a0dd3420cd904d8903267416",
-  "generated_at": "2026-12-27T11:29:06Z",
+  "data_hash": "fc1180b3eb2fad99dbe608eebbc8ded90b03f02e5a9181e8154dc8e6a75156d5",
+  "generated_at": "2026-12-27T17:21:41Z",
   "graph": {
     "node_count": 258,
     "edge_count": 61,
@@ -39,7 +39,7 @@
     "phase2_ready": true
   },
   "output_format": "json",
-  "scope_hash": "3006340c6e752e1873cd77668cc092f8e39e87b1d64e03abfb557c89cd9891dd",
+  "scope_hash": "5d6cf004d826c23d1a4a3104941d42c65a0d05fda4067b198a927d5f4e5c506f",
   "source_authority": {
     "state": "complete",
     "claim_safe": true,
@@ -59,7 +59,7 @@
         "source_path": "/home/runner/work/_temp/dragonfly-dashboard/public/issues.jsonl",
         "source_kind": "jsonl_local",
         "status": "loaded",
-        "data_hash": "3a7955d7ea313bbced27f7aede5580dc5d61f467a0dd3420cd904d8903267416",
+        "data_hash": "fc1180b3eb2fad99dbe608eebbc8ded90b03f02e5a9181e8154dc8e6a75156d5",
         "valid": 258,
         "errors": 0,
         "skipped": 0,
@@ -74,19 +74,19 @@
   "source_kind": "jsonl_local",
   "source_path": "/home/runner/work/_temp/dragonfly-dashboard/public/issues.jsonl",
   "staleness": {
-    "stale_count": 118,
+    "stale_count": 117,
     "stalest_issue_id": "dragonfly-6es.7",
     "stalest_issue_days": 30,
     "threshold_days": 14
   },
   "velocity": {
-    "closed_last_7_days": 5,
-    "closed_last_30_days": 40,
-    "avg_days_to_close": 6.449316936728395,
+    "closed_last_7_days": 8,
+    "closed_last_30_days": 43,
+    "avg_days_to_close": 6.686398074661963,
     "weekly": [
       {
         "week_start": "2026-12-21T00:00:00Z",
-        "closed": 5
+        "closed": 8
       },
       {
         "week_start": "2026-12-14T00:00:00Z",
