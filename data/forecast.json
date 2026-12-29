@@ -1,18 +1,18 @@
 {
-  "authority_hash": "ad6993dc8834d6b220c0996b47ea27cdc465876101c7cfbf9ad0463ee77fb8d7",
-  "data_hash": "5fa8b5bbadb2a8f2c28a882b111ed6045dfea4e0dac8afc5354156a36baa9a6e",
-  "generated_at": "2026-12-29T11:43:13Z",
+  "authority_hash": "95f2ccacd90cbe40893d997ed7d6834e4439afd5012feb3024848f7c32fcf576",
+  "data_hash": "4a567b8065f88d362d874f3ae843ca5f98b1bc24d1ed73d7f4c4f629706b6fc6",
+  "generated_at": "2026-12-29T21:58:23Z",
   "global_capacity": {
-    "open_count": 198,
-    "total_minutes": 21722,
+    "open_count": 195,
+    "total_minutes": 21391,
     "critical_path_minutes": 590,
-    "parallelizable_pct": 97.28385968142896,
-    "velocity_minutes_per_day": 164.96666666666667,
-    "days_1_agent": 131.67508587593454,
-    "days_2_agents_min": 65.83754293796727,
-    "days_2_agents_max": 67.62578298646191,
-    "days_4_agents_min": 32.918771468983635,
-    "days_4_agents_max": 35.6011315417256,
+    "parallelizable_pct": 97.24183067645271,
+    "velocity_minutes_per_day": 191.1,
+    "days_1_agent": 111.93615907901622,
+    "days_2_agents_min": 55.96807953950811,
+    "days_2_agents_max": 57.51177394034537,
+    "days_4_agents_min": 27.984039769754055,
+    "days_4_agents_max": 30.299581371009943,
     "critical_path_ids": [
       "dragonfly-6es.1",
       "dragonfly-6es.2",
@@ -30,7 +30,7 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 2,
-      "impact_score": 0.3508963757792165,
+      "impact_score": 0.3515968586202103,
       "confidence": 1,
       "reasoning": [
         "High centrality in dependency graph",
@@ -57,7 +57,7 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.2991966741371466,
+      "impact_score": 0.29801401693750634,
       "confidence": 0.8999999999999999,
       "reasoning": [
         "High centrality in dependency graph",
@@ -88,57 +88,11 @@
       ],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.2671946082656371,
+      "impact_score": 0.26776014802477915,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 29+ days",
+        "Stale for 30+ days",
         "aging (39 days)",
-        "Parallel-friendly (slack available)"
-      ],
-      "direction": "decrease",
-      "what_if": {
-        "direct_unblocks": 0,
-        "transitive_unblocks": 0,
-        "blocked_reduction": 0,
-        "depth_reduction": 0.1,
-        "parallelization_gain": -1,
-        "explanation": "No immediate downstream impact"
-      }
-    },
-    {
-      "issue_id": "dragonfly-i25",
-      "title": "drm: Linux 'wait forever' (MAX_SCHEDULE_TIMEOUT) completion and wait_event waits return after one tick",
-      "labels": [],
-      "current_priority": 1,
-      "suggested_priority": 3,
-      "impact_score": 0.267033315966892,
-      "confidence": 0.8,
-      "reasoning": [
-        "Stale for 30+ days",
-        "aging (38 days)",
-        "Parallel-friendly (slack available)"
-      ],
-      "direction": "decrease",
-      "what_if": {
-        "direct_unblocks": 0,
-        "transitive_unblocks": 0,
-        "blocked_reduction": 0,
-        "depth_reduction": 0.1,
-        "parallelization_gain": -1,
-        "explanation": "No immediate downstream impact"
-      }
-    },
-    {
-      "issue_id": "dragonfly-ckt",
-      "title": "radeon: GPU reset and resume panic on a NULL pointer in radeon_wb_init()",
-      "labels": [],
-      "current_priority": 1,
-      "suggested_priority": 3,
-      "impact_score": 0.26647809151911656,
-      "confidence": 0.8,
-      "reasoning": [
-        "Stale for 30+ days",
-        "aging (37 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -157,7 +111,7 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.26647315725567583,
+      "impact_score": 0.2671642671844455,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 29+ days",
@@ -175,16 +129,16 @@
       }
     },
     {
-      "issue_id": "dragonfly-fb1",
-      "title": "drm: down_read_trylock() takes the lock exclusive, radeon fence interrupts never enabled under load, 15 s stalls",
+      "issue_id": "dragonfly-ckt",
+      "title": "radeon: GPU reset and resume panic on a NULL pointer in radeon_wb_init()",
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.2662505288974474,
+      "impact_score": 0.2664754528419943,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 30+ days",
-        "aging (36 days)",
+        "aging (37 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -203,7 +157,7 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.2656955032998895,
+      "impact_score": 0.26639774223219803,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 29+ days",
@@ -221,19 +175,16 @@
       }
     },
     {
-      "issue_id": "dragonfly-c3m",
-      "title": "sound: buffer resize can free the soft buffer under chn_read/write",
-      "labels": [
-        "kernel",
-        "sound"
-      ],
+      "issue_id": "dragonfly-fb1",
+      "title": "drm: down_read_trylock() takes the lock exclusive, radeon fence interrupts never enabled under load, 15 s stalls",
+      "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.25759438009960073,
+      "impact_score": 0.2662515359683527,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 30+ days",
-        "aging (40 days)",
+        "aging (36 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -252,7 +203,7 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.25647809151911655,
+      "impact_score": 0.2564754528419943,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 30+ days",
@@ -275,10 +226,10 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.24895941767062887,
+      "impact_score": 0.2498020311897294,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 21+ days",
+        "Stale for 22+ days",
         "aging (22 days)",
         "Parallel-friendly (slack available)"
       ],
@@ -302,7 +253,7 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.24219244584576058,
+      "impact_score": 0.2421794265124691,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 30+ days",
@@ -325,11 +276,11 @@
       "labels": [],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.24176321542964035,
+      "impact_score": 0.24175528459636994,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 30+ days",
-        "aging (38 days)",
+        "aging (39 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -348,11 +299,11 @@
       "labels": [],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.24081817151145948,
+      "impact_score": 0.2415185139286142,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 29+ days",
-        "aging (36 days)",
+        "aging (37 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -376,7 +327,7 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.24011973144019078,
+      "impact_score": 0.240785520832722,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 26+ days",
@@ -404,7 +355,7 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.23765568453476477,
+      "impact_score": 0.2383225515541608,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 25+ days",
@@ -422,18 +373,19 @@
       }
     },
     {
-      "issue_id": "dragonfly-4lz",
-      "title": "kernel: callout_stop() and callout_cancel() return 0 after stopping an armed callout",
+      "issue_id": "dragonfly-9f8.6",
+      "title": "hammer2: a write through the cluster turns a SLAVE's PFS inode into a MASTER",
       "labels": [
+        "hammer2",
         "kernel"
       ],
-      "current_priority": 2,
+      "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.23712304603913592,
+      "impact_score": 0.237364088155672,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 28+ days",
-        "aging (29 days)",
+        "Stale for 14+ days",
+        "aging (18 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -455,10 +407,10 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.23558176717100338,
+      "impact_score": 0.23634706682335435,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 27+ days",
+        "Stale for 28+ days",
         "aging (28 days)",
         "Parallel-friendly (slack available)"
       ],
@@ -478,7 +430,7 @@
       "labels": [],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.23530732866633947,
+      "impact_score": 0.23600056286696167,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 25+ days",
@@ -496,37 +448,87 @@
       }
     },
     {
-      "issue_id": "dragonfly-u0g",
-      "title": "makefs: symlinks in ISO images get their target's length as file size",
+      "issue_id": "dragonfly-2wb",
+      "title": "libc: posix_spawn_file_actions_addchdir() and addfchdir() (POSIX.1-2024) are missing",
       "labels": [
-        "build",
-        "release"
+        "dports",
+        "libc",
+        "spawn"
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.23240926680626434,
+      "impact_score": 0.2327119716030674,
       "confidence": 0.8,
       "reasoning": [
-        "High centrality in dependency graph",
-        "Blocks 1 other item",
+        "Stale for 26+ days",
+        "aging (26 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
       "what_if": {
-        "direct_unblocks": 1,
-        "transitive_unblocks": 1,
-        "blocked_reduction": 1,
-        "depth_reduction": 0.2,
-        "estimated_days_saved": 0.125,
-        "unblocked_issue_ids": [
-          "dragonfly-0ye"
-        ],
-        "parallelization_gain": 0,
-        "explanation": "Completing this directly unblocks 1 item, clears 1 blocked"
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.1,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
+      "issue_id": "dragonfly-2o2",
+      "title": "sys/socket.h: CMSG_DATA() and CMSG_NXTHDR() fail under _POSIX_C_SOURCE (_CMSG_ALIGN undefined)",
+      "labels": [
+        "dports",
+        "headers",
+        "socket"
+      ],
+      "current_priority": 2,
+      "suggested_priority": 3,
+      "impact_score": 0.2322174852613616,
+      "confidence": 0.8,
+      "reasoning": [
+        "Stale for 25+ days",
+        "aging (26 days)",
+        "Parallel-friendly (slack available)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.1,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
+      "issue_id": "dragonfly-dft",
+      "title": "sys/dirent.h: IFTODT() and DTTOIF() are missing",
+      "labels": [
+        "dports",
+        "headers"
+      ],
+      "current_priority": 2,
+      "suggested_priority": 3,
+      "impact_score": 0.23221587566373653,
+      "confidence": 0.8,
+      "reasoning": [
+        "Stale for 25+ days",
+        "aging (26 days)",
+        "Parallel-friendly (slack available)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.1,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
       }
     }
   ],
-  "scope_hash": "c160a82c554d63ab7269446a6e1622348ee054ea44e4f98cce1e709fc0efa36e",
+  "scope_hash": "dd74cff9e54fc8bdf93aeb344e25c7dc9ed2e8ab26bfd6fbda20e5d0ae068395",
   "source_authority": {
     "state": "complete",
     "claim_safe": true,
@@ -534,11 +536,11 @@
     "loaded": 1,
     "failed": 0,
     "disabled": 0,
-    "valid": 261,
+    "valid": 265,
     "errors": 0,
     "skipped": 0,
     "read_errors": 0,
-    "visible": 261,
+    "visible": 265,
     "tombstones": 0,
     "warning_count": 0,
     "sources": [
@@ -546,12 +548,12 @@
         "source_path": "/home/runner/work/_temp/dragonfly-dashboard/public/issues.jsonl",
         "source_kind": "jsonl_local",
         "status": "loaded",
-        "data_hash": "5fa8b5bbadb2a8f2c28a882b111ed6045dfea4e0dac8afc5354156a36baa9a6e",
-        "valid": 261,
+        "data_hash": "4a567b8065f88d362d874f3ae843ca5f98b1bc24d1ed73d7f4c4f629706b6fc6",
+        "valid": 265,
         "errors": 0,
         "skipped": 0,
         "read_errors": 0,
-        "visible": 261,
+        "visible": 265,
         "tombstones": 0,
         "stale": false,
         "warning_count": 0
