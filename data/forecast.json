@@ -1,18 +1,18 @@
 {
-  "authority_hash": "680f98f41f31258a2b76afa06ab4b5fe5f15bc110a2eaf70349be9159431db96",
-  "data_hash": "5ab08f8f34b38b6527b4078351470115bcc628f346188e1c318764bbcd93d9a9",
-  "generated_at": "2026-12-28T00:45:24Z",
+  "authority_hash": "ad6993dc8834d6b220c0996b47ea27cdc465876101c7cfbf9ad0463ee77fb8d7",
+  "data_hash": "5fa8b5bbadb2a8f2c28a882b111ed6045dfea4e0dac8afc5354156a36baa9a6e",
+  "generated_at": "2026-12-29T11:43:13Z",
   "global_capacity": {
-    "open_count": 197,
-    "total_minutes": 21601,
+    "open_count": 198,
+    "total_minutes": 21722,
     "critical_path_minutes": 590,
-    "parallelizable_pct": 97.26864497014027,
+    "parallelizable_pct": 97.28385968142896,
     "velocity_minutes_per_day": 164.96666666666667,
-    "days_1_agent": 130.94160436451807,
-    "days_2_agents_min": 65.47080218225904,
-    "days_2_agents_max": 67.25904223075369,
-    "days_4_agents_min": 32.73540109112952,
-    "days_4_agents_max": 35.41776116387149,
+    "days_1_agent": 131.67508587593454,
+    "days_2_agents_min": 65.83754293796727,
+    "days_2_agents_max": 67.62578298646191,
+    "days_4_agents_min": 32.918771468983635,
+    "days_4_agents_max": 35.6011315417256,
     "critical_path_ids": [
       "dragonfly-6es.1",
       "dragonfly-6es.2",
@@ -30,12 +30,12 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 2,
-      "impact_score": 0.3485046982435773,
+      "impact_score": 0.3508963757792165,
       "confidence": 1,
       "reasoning": [
         "High centrality in dependency graph",
         "Blocks 1 other item",
-        "Stale for 27+ days"
+        "Stale for 29+ days"
       ],
       "direction": "decrease",
       "what_if": {
@@ -56,13 +56,13 @@
       "title": "pmap: pmap_page_set_memattr() on a normal page rewrites the cache type of its whole 2 MB DMAP mapping",
       "labels": [],
       "current_priority": 1,
-      "suggested_priority": 2,
-      "impact_score": 0.346820398727039,
-      "confidence": 1,
+      "suggested_priority": 3,
+      "impact_score": 0.2991966741371466,
+      "confidence": 0.8999999999999999,
       "reasoning": [
         "High centrality in dependency graph",
         "Blocks 1 other item",
-        "Stale for 26+ days"
+        "aging (36 days)"
       ],
       "direction": "decrease",
       "what_if": {
@@ -79,16 +79,43 @@
       }
     },
     {
+      "issue_id": "dragonfly-7v8",
+      "title": "drm: kobject_release() frees kobj-\u003ename after the object was freed",
+      "labels": [
+        "drm",
+        "regression",
+        "ttm"
+      ],
+      "current_priority": 1,
+      "suggested_priority": 3,
+      "impact_score": 0.2671946082656371,
+      "confidence": 0.8,
+      "reasoning": [
+        "Stale for 29+ days",
+        "aging (39 days)",
+        "Parallel-friendly (slack available)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.1,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
       "issue_id": "dragonfly-i25",
       "title": "drm: Linux 'wait forever' (MAX_SCHEDULE_TIMEOUT) completion and wait_event waits return after one tick",
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.2670682831169161,
+      "impact_score": 0.267033315966892,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 30+ days",
-        "aging (37 days)",
+        "aging (38 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -107,60 +134,10 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.2664826164027004,
+      "impact_score": 0.26647809151911656,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 30+ days",
-        "aging (35 days)",
-        "Parallel-friendly (slack available)"
-      ],
-      "direction": "decrease",
-      "what_if": {
-        "direct_unblocks": 0,
-        "transitive_unblocks": 0,
-        "blocked_reduction": 0,
-        "depth_reduction": 0.1,
-        "parallelization_gain": -1,
-        "explanation": "No immediate downstream impact"
-      }
-    },
-    {
-      "issue_id": "dragonfly-fb1",
-      "title": "drm: down_read_trylock() takes the lock exclusive, radeon fence interrupts never enabled under load, 15 s stalls",
-      "labels": [],
-      "current_priority": 1,
-      "suggested_priority": 3,
-      "impact_score": 0.26624149584096685,
-      "confidence": 0.8,
-      "reasoning": [
-        "Stale for 30+ days",
-        "aging (34 days)",
-        "Parallel-friendly (slack available)"
-      ],
-      "direction": "decrease",
-      "what_if": {
-        "direct_unblocks": 0,
-        "transitive_unblocks": 0,
-        "blocked_reduction": 0,
-        "depth_reduction": 0.1,
-        "parallelization_gain": -1,
-        "explanation": "No immediate downstream impact"
-      }
-    },
-    {
-      "issue_id": "dragonfly-7v8",
-      "title": "drm: kobject_release() frees kobj-\u003ename after the object was freed",
-      "labels": [
-        "drm",
-        "regression",
-        "ttm"
-      ],
-      "current_priority": 1,
-      "suggested_priority": 3,
-      "impact_score": 0.2648320546574144,
-      "confidence": 0.8,
-      "reasoning": [
-        "Stale for 28+ days",
         "aging (37 days)",
         "Parallel-friendly (slack available)"
       ],
@@ -180,11 +157,34 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.2641162079936498,
+      "impact_score": 0.26647315725567583,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 27+ days",
-        "aging (37 days)",
+        "Stale for 29+ days",
+        "aging (39 days)",
+        "Parallel-friendly (slack available)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.1,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
+      "issue_id": "dragonfly-fb1",
+      "title": "drm: down_read_trylock() takes the lock exclusive, radeon fence interrupts never enabled under load, 15 s stalls",
+      "labels": [],
+      "current_priority": 1,
+      "suggested_priority": 3,
+      "impact_score": 0.2662505288974474,
+      "confidence": 0.8,
+      "reasoning": [
+        "Stale for 30+ days",
+        "aging (36 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -203,11 +203,11 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.26329724388319037,
+      "impact_score": 0.2656955032998895,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 27+ days",
-        "aging (35 days)",
+        "Stale for 29+ days",
+        "aging (36 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -229,11 +229,11 @@
       ],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.25765620807494344,
+      "impact_score": 0.25759438009960073,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 30+ days",
-        "aging (39 days)",
+        "aging (40 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -252,11 +252,11 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.25648261640270037,
+      "impact_score": 0.25647809151911655,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 30+ days",
-        "aging (35 days)",
+        "aging (37 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -275,11 +275,11 @@
       "labels": [],
       "current_priority": 1,
       "suggested_priority": 3,
-      "impact_score": 0.24602067541047032,
+      "impact_score": 0.24895941767062887,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 20+ days",
-        "aging (20 days)",
+        "Stale for 21+ days",
+        "aging (22 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -302,11 +302,11 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.242235434646402,
+      "impact_score": 0.24219244584576058,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 30+ days",
-        "aging (38 days)",
+        "aging (39 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -325,34 +325,11 @@
       "labels": [],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.2417877507713469,
+      "impact_score": 0.24176321542964035,
       "confidence": 0.8,
       "reasoning": [
         "Stale for 30+ days",
-        "aging (37 days)",
-        "Parallel-friendly (slack available)"
-      ],
-      "direction": "decrease",
-      "what_if": {
-        "direct_unblocks": 0,
-        "transitive_unblocks": 0,
-        "blocked_reduction": 0,
-        "depth_reduction": 0.1,
-        "parallelization_gain": -1,
-        "explanation": "No immediate downstream impact"
-      }
-    },
-    {
-      "issue_id": "dragonfly-df0",
-      "title": "devfs: fstat() on a device being detached panics in devfs_fo_stat() (DEVFS_NODE NULL)",
-      "labels": [],
-      "current_priority": 2,
-      "suggested_priority": 3,
-      "impact_score": 0.24126420718667443,
-      "confidence": 0.8,
-      "reasoning": [
-        "Stale for 30+ days",
-        "aging (34 days)",
+        "aging (38 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -371,11 +348,11 @@
       "labels": [],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.23842697050921155,
+      "impact_score": 0.24081817151145948,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 27+ days",
-        "aging (35 days)",
+        "Stale for 29+ days",
+        "aging (36 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -399,37 +376,11 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.23785454322918276,
+      "impact_score": 0.24011973144019078,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 25+ days",
-        "aging (50 days)",
-        "Parallel-friendly (slack available)"
-      ],
-      "direction": "decrease",
-      "what_if": {
-        "direct_unblocks": 0,
-        "transitive_unblocks": 0,
-        "blocked_reduction": 0,
-        "depth_reduction": 0.1,
-        "parallelization_gain": -1,
-        "explanation": "No immediate downstream impact"
-      }
-    },
-    {
-      "issue_id": "dragonfly-8ba",
-      "title": "pmap: kernel TLB invalidations over 128 pages reload %cr3, which keeps global (PG_G) entries",
-      "labels": [
-        "kernel",
-        "pc64"
-      ],
-      "current_priority": 2,
-      "suggested_priority": 3,
-      "impact_score": 0.23654865456475704,
-      "confidence": 0.8,
-      "reasoning": [
-        "Stale for 27+ days",
-        "aging (32 days)",
+        "Stale for 26+ days",
+        "aging (52 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -453,11 +404,11 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.23538662625326573,
+      "impact_score": 0.23765568453476477,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 23+ days",
-        "aging (44 days)",
+        "Stale for 25+ days",
+        "aging (46 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -478,11 +429,11 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.23452634446872184,
+      "impact_score": 0.23712304603913592,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 27+ days",
-        "aging (28 days)",
+        "Stale for 28+ days",
+        "aging (29 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -504,11 +455,11 @@
       ],
       "current_priority": 2,
       "suggested_priority": 3,
-      "impact_score": 0.23294517009930055,
+      "impact_score": 0.23558176717100338,
       "confidence": 0.8,
       "reasoning": [
-        "Stale for 26+ days",
-        "aging (27 days)",
+        "Stale for 27+ days",
+        "aging (28 days)",
         "Parallel-friendly (slack available)"
       ],
       "direction": "decrease",
@@ -520,9 +471,62 @@
         "parallelization_gain": -1,
         "explanation": "No immediate downstream impact"
       }
+    },
+    {
+      "issue_id": "dragonfly-m8r",
+      "title": "kernel: mlock() needs root on x86_64, so libgcrypt secure memory fails and gnome-shell aborts",
+      "labels": [],
+      "current_priority": 2,
+      "suggested_priority": 3,
+      "impact_score": 0.23530732866633947,
+      "confidence": 0.8,
+      "reasoning": [
+        "Stale for 25+ days",
+        "aging (35 days)",
+        "Parallel-friendly (slack available)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 0,
+        "transitive_unblocks": 0,
+        "blocked_reduction": 0,
+        "depth_reduction": 0.1,
+        "parallelization_gain": -1,
+        "explanation": "No immediate downstream impact"
+      }
+    },
+    {
+      "issue_id": "dragonfly-u0g",
+      "title": "makefs: symlinks in ISO images get their target's length as file size",
+      "labels": [
+        "build",
+        "release"
+      ],
+      "current_priority": 2,
+      "suggested_priority": 3,
+      "impact_score": 0.23240926680626434,
+      "confidence": 0.8,
+      "reasoning": [
+        "High centrality in dependency graph",
+        "Blocks 1 other item",
+        "Parallel-friendly (slack available)"
+      ],
+      "direction": "decrease",
+      "what_if": {
+        "direct_unblocks": 1,
+        "transitive_unblocks": 1,
+        "blocked_reduction": 1,
+        "depth_reduction": 0.2,
+        "estimated_days_saved": 0.125,
+        "unblocked_issue_ids": [
+          "dragonfly-0ye"
+        ],
+        "parallelization_gain": 0,
+        "explanation": "Completing this directly unblocks 1 item, clears 1 blocked"
+      }
     }
   ],
-  "scope_hash": "b4587918c4491434b84b7ccc0343acd3fcde7ec1c303b4b24873c35cdabe244e",
+  "scope_hash": "c160a82c554d63ab7269446a6e1622348ee054ea44e4f98cce1e709fc0efa36e",
   "source_authority": {
     "state": "complete",
     "claim_safe": true,
@@ -530,11 +534,11 @@
     "loaded": 1,
     "failed": 0,
     "disabled": 0,
-    "valid": 260,
+    "valid": 261,
     "errors": 0,
     "skipped": 0,
     "read_errors": 0,
-    "visible": 260,
+    "visible": 261,
     "tombstones": 0,
     "warning_count": 0,
     "sources": [
@@ -542,12 +546,12 @@
         "source_path": "/home/runner/work/_temp/dragonfly-dashboard/public/issues.jsonl",
         "source_kind": "jsonl_local",
         "status": "loaded",
-        "data_hash": "5ab08f8f34b38b6527b4078351470115bcc628f346188e1c318764bbcd93d9a9",
-        "valid": 260,
+        "data_hash": "5fa8b5bbadb2a8f2c28a882b111ed6045dfea4e0dac8afc5354156a36baa9a6e",
+        "valid": 261,
         "errors": 0,
         "skipped": 0,
         "read_errors": 0,
-        "visible": 260,
+        "visible": 261,
         "tombstones": 0,
         "stale": false,
         "warning_count": 0

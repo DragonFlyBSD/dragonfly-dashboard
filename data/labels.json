@@ -1,5 +1,5 @@
 {
-  "authority_hash": "680f98f41f31258a2b76afa06ab4b5fe5f15bc110a2eaf70349be9159431db96",
+  "authority_hash": "ad6993dc8834d6b220c0996b47ea27cdc465876101c7cfbf9ad0463ee77fb8d7",
   "cascades": [
     {
       "source_label": "kernel",
@@ -197,7 +197,7 @@
     }
   ],
   "critical_count": 60,
-  "data_hash": "5ab08f8f34b38b6527b4078351470115bcc628f346188e1c318764bbcd93d9a9",
+  "data_hash": "5fa8b5bbadb2a8f2c28a882b111ed6045dfea4e0dac8afc5354156a36baa9a6e",
   "flow": {
     "labels": [
       "accounting",
@@ -9750,7 +9750,7 @@
     ],
     "total_cross_label_deps": 48
   },
-  "generated_at": "2026-12-28T00:45:24Z",
+  "generated_at": "2026-12-29T11:43:13Z",
   "healthy_count": 0,
   "labels": [
     {
@@ -9897,7 +9897,7 @@
       "freshness": {
         "most_recent_update": "2026-12-12T16:29:04Z",
         "oldest_open_issue": "2026-11-13T19:24:57Z",
-        "avg_days_since_update": 30.181809555200353,
+        "avg_days_since_update": 31.638627152051523,
         "stale_count": 31,
         "stale_threshold_days": 14,
         "freshness_score": 0
@@ -9918,7 +9918,7 @@
         "flow_score": 50
       },
       "criticality": {
-        "avg_pagerank": 0.004499372037252892,
+        "avg_pagerank": 0.004485438065638358,
         "avg_betweenness": 0.8,
         "max_betweenness": 10,
         "critical_path_count": 35,
@@ -10065,7 +10065,7 @@
       "freshness": {
         "most_recent_update": "2026-11-28T17:55:00Z",
         "oldest_open_issue": "2026-11-13T19:24:57Z",
-        "avg_days_since_update": 30.02647241362329,
+        "avg_days_since_update": 31.48329001047447,
         "stale_count": 5,
         "stale_threshold_days": 14,
         "freshness_score": 0
@@ -10090,182 +10090,10 @@
         "flow_score": 80
       },
       "criticality": {
-        "avg_pagerank": 0.0036345829134400353,
+        "avg_pagerank": 0.0036233271246293663,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 5,
-        "bottleneck_count": 0,
-        "criticality_score": 1
-      }
-    },
-    {
-      "label": "pc64",
-      "issue_count": 6,
-      "open_count": 6,
-      "closed_count": 0,
-      "blocked_count": 1,
-      "health": 20,
-      "health_level": "critical",
-      "attention_score": 3.999999999999999,
-      "normalized_score": 0.19739367187022405,
-      "attention_rank": 3,
-      "closed_last_7_days": 0,
-      "closed_last_30_days": 0,
-      "trend_direction": "stable",
-      "weekly_closed": [
-        0,
-        0,
-        0,
-        0
-      ],
-      "stale_count": 6,
-      "incoming_deps": 4,
-      "outgoing_deps": 4,
-      "incoming_labels": [
-        "kernel",
-        "master-fixes",
-        "microvm",
-        "reboot"
-      ],
-      "outgoing_labels": [
-        "kernel",
-        "master-fixes",
-        "microvm",
-        "reboot"
-      ],
-      "cooccurring_labels": [
-        {
-          "label": "kernel",
-          "count": 6
-        },
-        {
-          "label": "master-fixes",
-          "count": 4
-        },
-        {
-          "label": "microvm",
-          "count": 3
-        },
-        {
-          "label": "reboot",
-          "count": 2
-        },
-        {
-          "label": "dports",
-          "count": 1
-        }
-      ],
-      "top_core_issue_id": "dragonfly-ck4",
-      "critical_path_count": 6,
-      "velocity": {
-        "closed_last_7_days": 0,
-        "closed_last_30_days": 0,
-        "avg_days_to_close": 0,
-        "trend_direction": "stable",
-        "trend_percent": 0,
-        "velocity_score": 0,
-        "historical": {
-          "label": "pc64",
-          "weekly_velocity": [
-            {
-              "week_start": "2026-12-28T00:00:00Z",
-              "week_end": "2027-01-04T00:00:00Z",
-              "closed": 0,
-              "weeks_ago": 0,
-              "cumulative": 0
-            },
-            {
-              "week_start": "2026-12-21T00:00:00Z",
-              "week_end": "2026-12-28T00:00:00Z",
-              "closed": 0,
-              "weeks_ago": 1,
-              "cumulative": 0
-            },
-            {
-              "week_start": "2026-12-14T00:00:00Z",
-              "week_end": "2026-12-21T00:00:00Z",
-              "closed": 0,
-              "weeks_ago": 2,
-              "cumulative": 0
-            },
-            {
-              "week_start": "2026-12-07T00:00:00Z",
-              "week_end": "2026-12-14T00:00:00Z",
-              "closed": 0,
-              "weeks_ago": 3,
-              "cumulative": 0
-            },
-            {
-              "week_start": "2026-11-30T00:00:00Z",
-              "week_end": "2026-12-07T00:00:00Z",
-              "closed": 0,
-              "weeks_ago": 4,
-              "cumulative": 0
-            },
-            {
-              "week_start": "2026-11-23T00:00:00Z",
-              "week_end": "2026-11-30T00:00:00Z",
-              "closed": 0,
-              "weeks_ago": 5,
-              "cumulative": 0
-            },
-            {
-              "week_start": "2026-11-16T00:00:00Z",
-              "week_end": "2026-11-23T00:00:00Z",
-              "closed": 0,
-              "weeks_ago": 6,
-              "cumulative": 0
-            },
-            {
-              "week_start": "2026-11-09T00:00:00Z",
-              "week_end": "2026-11-16T00:00:00Z",
-              "closed": 0,
-              "weeks_ago": 7,
-              "cumulative": 0
-            }
-          ],
-          "weeks_analyzed": 8,
-          "moving_avg_4_week": 0,
-          "peak_week": 0,
-          "peak_velocity": 0,
-          "trough_week": 0,
-          "trough_velocity": 0,
-          "variance": 0,
-          "consistency_score": 0
-        }
-      },
-      "freshness": {
-        "most_recent_update": "2026-12-04T01:58:16Z",
-        "oldest_open_issue": "2026-11-13T19:24:58Z",
-        "avg_days_since_update": 28.486597799425756,
-        "stale_count": 6,
-        "stale_threshold_days": 14,
-        "freshness_score": 0
-      },
-      "flow": {
-        "incoming_deps": 4,
-        "outgoing_deps": 4,
-        "incoming_labels": [
-          "kernel",
-          "master-fixes",
-          "microvm",
-          "reboot"
-        ],
-        "outgoing_labels": [
-          "kernel",
-          "master-fixes",
-          "microvm",
-          "reboot"
-        ],
-        "blocked_by_external": 1,
-        "blocking_external": 1,
-        "flow_score": 80
-      },
-      "criticality": {
-        "avg_pagerank": 0.0035465658825099776,
-        "avg_betweenness": 0,
-        "max_betweenness": 0,
-        "critical_path_count": 6,
         "bottleneck_count": 0,
         "criticality_score": 1
       }
@@ -10280,7 +10108,7 @@
       "health_level": "critical",
       "attention_score": 3.9999999999999996,
       "normalized_score": 0.19739367187022408,
-      "attention_rank": 4,
+      "attention_rank": 3,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -10405,7 +10233,7 @@
       "freshness": {
         "most_recent_update": "2026-11-28T17:55:00Z",
         "oldest_open_issue": "2026-11-13T19:24:58Z",
-        "avg_days_since_update": 29.74841685806773,
+        "avg_days_since_update": 31.205234454918912,
         "stale_count": 2,
         "stale_threshold_days": 14,
         "freshness_score": 0
@@ -10430,7 +10258,7 @@
         "flow_score": 80
       },
       "criticality": {
-        "avg_pagerank": 0.004426736191810556,
+        "avg_pagerank": 0.004413027211146248,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 2,
@@ -10439,12 +10267,184 @@
       }
     },
     {
+      "label": "pc64",
+      "issue_count": 6,
+      "open_count": 6,
+      "closed_count": 0,
+      "blocked_count": 1,
+      "health": 23,
+      "health_level": "critical",
+      "attention_score": 3.666666666666666,
+      "normalized_score": 0.18094419921437205,
+      "attention_rank": 4,
+      "closed_last_7_days": 0,
+      "closed_last_30_days": 0,
+      "trend_direction": "stable",
+      "weekly_closed": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "stale_count": 5,
+      "incoming_deps": 4,
+      "outgoing_deps": 4,
+      "incoming_labels": [
+        "kernel",
+        "master-fixes",
+        "microvm",
+        "reboot"
+      ],
+      "outgoing_labels": [
+        "kernel",
+        "master-fixes",
+        "microvm",
+        "reboot"
+      ],
+      "cooccurring_labels": [
+        {
+          "label": "kernel",
+          "count": 6
+        },
+        {
+          "label": "master-fixes",
+          "count": 4
+        },
+        {
+          "label": "microvm",
+          "count": 3
+        },
+        {
+          "label": "reboot",
+          "count": 2
+        },
+        {
+          "label": "dports",
+          "count": 1
+        }
+      ],
+      "top_core_issue_id": "dragonfly-ck4",
+      "critical_path_count": 6,
+      "velocity": {
+        "closed_last_7_days": 0,
+        "closed_last_30_days": 0,
+        "avg_days_to_close": 0,
+        "trend_direction": "stable",
+        "trend_percent": 0,
+        "velocity_score": 0,
+        "historical": {
+          "label": "pc64",
+          "weekly_velocity": [
+            {
+              "week_start": "2026-12-28T00:00:00Z",
+              "week_end": "2027-01-04T00:00:00Z",
+              "closed": 0,
+              "weeks_ago": 0,
+              "cumulative": 0
+            },
+            {
+              "week_start": "2026-12-21T00:00:00Z",
+              "week_end": "2026-12-28T00:00:00Z",
+              "closed": 0,
+              "weeks_ago": 1,
+              "cumulative": 0
+            },
+            {
+              "week_start": "2026-12-14T00:00:00Z",
+              "week_end": "2026-12-21T00:00:00Z",
+              "closed": 0,
+              "weeks_ago": 2,
+              "cumulative": 0
+            },
+            {
+              "week_start": "2026-12-07T00:00:00Z",
+              "week_end": "2026-12-14T00:00:00Z",
+              "closed": 0,
+              "weeks_ago": 3,
+              "cumulative": 0
+            },
+            {
+              "week_start": "2026-11-30T00:00:00Z",
+              "week_end": "2026-12-07T00:00:00Z",
+              "closed": 0,
+              "weeks_ago": 4,
+              "cumulative": 0
+            },
+            {
+              "week_start": "2026-11-23T00:00:00Z",
+              "week_end": "2026-11-30T00:00:00Z",
+              "closed": 0,
+              "weeks_ago": 5,
+              "cumulative": 0
+            },
+            {
+              "week_start": "2026-11-16T00:00:00Z",
+              "week_end": "2026-11-23T00:00:00Z",
+              "closed": 0,
+              "weeks_ago": 6,
+              "cumulative": 0
+            },
+            {
+              "week_start": "2026-11-09T00:00:00Z",
+              "week_end": "2026-11-16T00:00:00Z",
+              "closed": 0,
+              "weeks_ago": 7,
+              "cumulative": 0
+            }
+          ],
+          "weeks_analyzed": 8,
+          "moving_avg_4_week": 0,
+          "peak_week": 0,
+          "peak_velocity": 0,
+          "trough_week": 0,
+          "trough_velocity": 0,
+          "variance": 0,
+          "consistency_score": 0
+        }
+      },
+      "freshness": {
+        "most_recent_update": "2026-12-28T01:01:42Z",
+        "oldest_open_issue": "2026-11-13T19:24:58Z",
+        "avg_days_since_update": 25.433247572202863,
+        "stale_count": 5,
+        "stale_threshold_days": 14,
+        "freshness_score": 9
+      },
+      "flow": {
+        "incoming_deps": 4,
+        "outgoing_deps": 4,
+        "incoming_labels": [
+          "kernel",
+          "master-fixes",
+          "microvm",
+          "reboot"
+        ],
+        "outgoing_labels": [
+          "kernel",
+          "master-fixes",
+          "microvm",
+          "reboot"
+        ],
+        "blocked_by_external": 1,
+        "blocking_external": 1,
+        "flow_score": 80
+      },
+      "criticality": {
+        "avg_pagerank": 0.003535582670571935,
+        "avg_betweenness": 0,
+        "max_betweenness": 0,
+        "critical_path_count": 6,
+        "bottleneck_count": 0,
+        "criticality_score": 1
+      }
+    },
+    {
       "label": "netinet",
       "issue_count": 5,
       "open_count": 5,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 42,
+      "health": 40,
       "health_level": "warning",
       "attention_score": 2.391240866517846,
       "normalized_score": 0.11800395374202352,
@@ -10566,12 +10566,12 @@
         }
       },
       "freshness": {
-        "most_recent_update": "2026-12-28T00:44:36Z",
+        "most_recent_update": "2026-12-28T00:47:52Z",
         "oldest_open_issue": "2026-11-13T19:24:57Z",
-        "avg_days_since_update": 9.753495561771436,
+        "avg_days_since_update": 11.209859454918913,
         "stale_count": 2,
         "stale_threshold_days": 14,
-        "freshness_score": 65
+        "freshness_score": 59
       },
       "flow": {
         "incoming_deps": 0,
@@ -10585,7 +10585,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.0034321438139178124,
+        "avg_pagerank": 0.0034215149535018266,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 5,
@@ -10704,7 +10704,7 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-25T16:53:01Z",
-        "avg_days_since_update": 30.211842783993657,
+        "avg_days_since_update": 31.668660380844837,
         "stale_count": 1,
         "stale_threshold_days": 14,
         "freshness_score": 0
@@ -10719,7 +10719,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -10733,7 +10733,7 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 29,
+      "health": 28,
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
@@ -10842,10 +10842,10 @@
       "freshness": {
         "most_recent_update": "2026-12-04T03:00:07Z",
         "oldest_open_issue": "2026-12-03T15:58:06Z",
-        "avg_days_since_update": 23.906437691401067,
+        "avg_days_since_update": 25.363255288252248,
         "stale_count": 1,
         "stale_threshold_days": 14,
-        "freshness_score": 14
+        "freshness_score": 9
       },
       "flow": {
         "incoming_deps": 0,
@@ -10857,7 +10857,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -10871,7 +10871,7 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 29,
+      "health": 28,
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
@@ -10984,10 +10984,10 @@
       "freshness": {
         "most_recent_update": "2026-12-04T03:17:22Z",
         "oldest_open_issue": "2026-11-13T19:24:59Z",
-        "avg_days_since_update": 23.8944585247344,
+        "avg_days_since_update": 25.35127612158558,
         "stale_count": 1,
         "stale_threshold_days": 14,
-        "freshness_score": 14
+        "freshness_score": 9
       },
       "flow": {
         "incoming_deps": 0,
@@ -10999,145 +10999,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
-        "avg_betweenness": 0,
-        "max_betweenness": 0,
-        "critical_path_count": 1,
-        "bottleneck_count": 0,
-        "criticality_score": 1
-      }
-    },
-    {
-      "label": "devfs",
-      "issue_count": 1,
-      "open_count": 1,
-      "closed_count": 0,
-      "blocked_count": 0,
-      "health": 29,
-      "health_level": "critical",
-      "attention_score": 2,
-      "normalized_score": 0.09869683593511204,
-      "attention_rank": 9,
-      "closed_last_7_days": 0,
-      "closed_last_30_days": 0,
-      "trend_direction": "stable",
-      "weekly_closed": [
-        0,
-        0,
-        0,
-        0
-      ],
-      "stale_count": 1,
-      "incoming_deps": 0,
-      "outgoing_deps": 0,
-      "cooccurring_labels": [
-        {
-          "label": "kernel",
-          "count": 1
-        },
-        {
-          "label": "vfs",
-          "count": 1
-        }
-      ],
-      "top_core_issue_id": "dragonfly-1a3",
-      "critical_path_count": 1,
-      "velocity": {
-        "closed_last_7_days": 0,
-        "closed_last_30_days": 0,
-        "avg_days_to_close": 0,
-        "trend_direction": "stable",
-        "trend_percent": 0,
-        "velocity_score": 0,
-        "historical": {
-          "label": "devfs",
-          "weekly_velocity": [
-            {
-              "week_start": "2026-12-28T00:00:00Z",
-              "week_end": "2027-01-04T00:00:00Z",
-              "closed": 0,
-              "weeks_ago": 0,
-              "cumulative": 0
-            },
-            {
-              "week_start": "2026-12-21T00:00:00Z",
-              "week_end": "2026-12-28T00:00:00Z",
-              "closed": 0,
-              "weeks_ago": 1,
-              "cumulative": 0
-            },
-            {
-              "week_start": "2026-12-14T00:00:00Z",
-              "week_end": "2026-12-21T00:00:00Z",
-              "closed": 0,
-              "weeks_ago": 2,
-              "cumulative": 0
-            },
-            {
-              "week_start": "2026-12-07T00:00:00Z",
-              "week_end": "2026-12-14T00:00:00Z",
-              "closed": 0,
-              "weeks_ago": 3,
-              "cumulative": 0
-            },
-            {
-              "week_start": "2026-11-30T00:00:00Z",
-              "week_end": "2026-12-07T00:00:00Z",
-              "closed": 0,
-              "weeks_ago": 4,
-              "cumulative": 0
-            },
-            {
-              "week_start": "2026-11-23T00:00:00Z",
-              "week_end": "2026-11-30T00:00:00Z",
-              "closed": 0,
-              "weeks_ago": 5,
-              "cumulative": 0
-            },
-            {
-              "week_start": "2026-11-16T00:00:00Z",
-              "week_end": "2026-11-23T00:00:00Z",
-              "closed": 0,
-              "weeks_ago": 6,
-              "cumulative": 0
-            },
-            {
-              "week_start": "2026-11-09T00:00:00Z",
-              "week_end": "2026-11-16T00:00:00Z",
-              "closed": 0,
-              "weeks_ago": 7,
-              "cumulative": 0
-            }
-          ],
-          "weeks_analyzed": 8,
-          "moving_avg_4_week": 0,
-          "peak_week": 0,
-          "peak_velocity": 0,
-          "trough_week": 0,
-          "trough_velocity": 0,
-          "variance": 0,
-          "consistency_score": 0
-        }
-      },
-      "freshness": {
-        "most_recent_update": "2026-12-04T00:07:08Z",
-        "oldest_open_issue": "2026-11-25T23:00:10Z",
-        "avg_days_since_update": 24.02656500621588,
-        "stale_count": 1,
-        "stale_threshold_days": 14,
-        "freshness_score": 14
-      },
-      "flow": {
-        "incoming_deps": 0,
-        "outgoing_deps": 0,
-        "incoming_labels": null,
-        "outgoing_labels": null,
-        "blocked_by_external": 0,
-        "blocking_external": 0,
-        "flow_score": 100
-      },
-      "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -11151,11 +11013,11 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 31,
+      "health": 30,
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
-      "attention_rank": 10,
+      "attention_rank": 9,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -11260,10 +11122,10 @@
       "freshness": {
         "most_recent_update": "2026-12-06T20:10:33Z",
         "oldest_open_issue": "2026-12-06T18:02:59Z",
-        "avg_days_since_update": 21.19085898769736,
+        "avg_days_since_update": 22.647676584548538,
         "stale_count": 1,
         "stale_threshold_days": 14,
-        "freshness_score": 24
+        "freshness_score": 19
       },
       "flow": {
         "incoming_deps": 0,
@@ -11275,7 +11137,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -11289,11 +11151,11 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 29,
+      "health": 28,
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
-      "attention_rank": 11,
+      "attention_rank": 10,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -11398,10 +11260,10 @@
       "freshness": {
         "most_recent_update": "2026-12-04T15:33:43Z",
         "oldest_open_issue": "2026-12-04T15:33:43Z",
-        "avg_days_since_update": 23.38310435806773,
+        "avg_days_since_update": 24.83992195491891,
         "stale_count": 1,
         "stale_threshold_days": 14,
-        "freshness_score": 16
+        "freshness_score": 11
       },
       "flow": {
         "incoming_deps": 0,
@@ -11413,7 +11275,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -11427,11 +11289,11 @@
       "open_count": 8,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 29,
+      "health": 28,
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
-      "attention_rank": 12,
+      "attention_rank": 11,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -11548,10 +11410,10 @@
       "freshness": {
         "most_recent_update": "2026-12-09T00:33:42Z",
         "oldest_open_issue": "2026-12-03T15:58:02Z",
-        "avg_days_since_update": 23.3111700409381,
+        "avg_days_since_update": 24.767987637789282,
         "stale_count": 8,
         "stale_threshold_days": 14,
-        "freshness_score": 16
+        "freshness_score": 11
       },
       "flow": {
         "incoming_deps": 0,
@@ -11563,7 +11425,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 8,
@@ -11577,11 +11439,11 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 29,
+      "health": 28,
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
-      "attention_rank": 13,
+      "attention_rank": 12,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -11686,10 +11548,10 @@
       "freshness": {
         "most_recent_update": "2026-12-04T01:58:16Z",
         "oldest_open_issue": "2026-12-03T15:58:04Z",
-        "avg_days_since_update": 23.94938908028995,
+        "avg_days_since_update": 25.40620667714113,
         "stale_count": 1,
         "stale_threshold_days": 14,
-        "freshness_score": 14
+        "freshness_score": 9
       },
       "flow": {
         "incoming_deps": 0,
@@ -11701,7 +11563,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -11719,7 +11581,7 @@
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
-      "attention_rank": 14,
+      "attention_rank": 13,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -11828,7 +11690,7 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-13T19:25:00Z",
-        "avg_days_since_update": 30.211842783993657,
+        "avg_days_since_update": 31.668660380844837,
         "stale_count": 1,
         "stale_threshold_days": 14,
         "freshness_score": 0
@@ -11843,7 +11705,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -11857,11 +11719,11 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 31,
+      "health": 30,
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
-      "attention_rank": 15,
+      "attention_rank": 14,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -11962,10 +11824,10 @@
       "freshness": {
         "most_recent_update": "2026-12-06T12:15:59Z",
         "oldest_open_issue": "2026-12-06T12:15:59Z",
-        "avg_days_since_update": 21.520419172882544,
+        "avg_days_since_update": 22.977236769733725,
         "stale_count": 1,
         "stale_threshold_days": 14,
-        "freshness_score": 23
+        "freshness_score": 17
       },
       "flow": {
         "incoming_deps": 0,
@@ -11977,7 +11839,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -11995,7 +11857,7 @@
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
-      "attention_rank": 16,
+      "attention_rank": 15,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -12108,7 +11970,7 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-13T19:24:59Z",
-        "avg_days_since_update": 30.211842783993657,
+        "avg_days_since_update": 31.668660380844837,
         "stale_count": 1,
         "stale_threshold_days": 14,
         "freshness_score": 0
@@ -12123,7 +11985,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -12141,7 +12003,7 @@
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
-      "attention_rank": 17,
+      "attention_rank": 16,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -12246,7 +12108,7 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-20T12:38:21Z",
-        "avg_days_since_update": 30.211842783993657,
+        "avg_days_since_update": 31.668660380844837,
         "stale_count": 1,
         "stale_threshold_days": 14,
         "freshness_score": 0
@@ -12261,7 +12123,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -12275,11 +12137,11 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 31,
+      "health": 30,
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
-      "attention_rank": 18,
+      "attention_rank": 17,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -12380,10 +12242,10 @@
       "freshness": {
         "most_recent_update": "2026-12-06T12:15:59Z",
         "oldest_open_issue": "2026-12-06T12:15:59Z",
-        "avg_days_since_update": 21.520419172882544,
+        "avg_days_since_update": 22.977236769733725,
         "stale_count": 1,
         "stale_threshold_days": 14,
-        "freshness_score": 23
+        "freshness_score": 17
       },
       "flow": {
         "incoming_deps": 0,
@@ -12395,7 +12257,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -12409,11 +12271,11 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 29,
+      "health": 28,
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
-      "attention_rank": 19,
+      "attention_rank": 18,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -12514,10 +12376,10 @@
       "freshness": {
         "most_recent_update": "2026-12-04T02:21:13Z",
         "oldest_open_issue": "2026-12-03T15:58:02Z",
-        "avg_days_since_update": 23.933451580289955,
+        "avg_days_since_update": 25.390269177141136,
         "stale_count": 1,
         "stale_threshold_days": 14,
-        "freshness_score": 14
+        "freshness_score": 9
       },
       "flow": {
         "incoming_deps": 0,
@@ -12529,7 +12391,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -12543,11 +12405,11 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 29,
+      "health": 28,
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
-      "attention_rank": 20,
+      "attention_rank": 19,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -12652,10 +12514,10 @@
       "freshness": {
         "most_recent_update": "2026-12-04T15:33:43Z",
         "oldest_open_issue": "2026-12-04T15:33:43Z",
-        "avg_days_since_update": 23.38310435806773,
+        "avg_days_since_update": 24.83992195491891,
         "stale_count": 1,
         "stale_threshold_days": 14,
-        "freshness_score": 16
+        "freshness_score": 11
       },
       "flow": {
         "incoming_deps": 0,
@@ -12667,7 +12529,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -12681,11 +12543,11 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 29,
+      "health": 28,
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
-      "attention_rank": 21,
+      "attention_rank": 20,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -12790,10 +12652,10 @@
       "freshness": {
         "most_recent_update": "2026-12-04T02:04:09Z",
         "oldest_open_issue": "2026-12-03T15:58:01Z",
-        "avg_days_since_update": 23.945303432141802,
+        "avg_days_since_update": 25.402121028992983,
         "stale_count": 1,
         "stale_threshold_days": 14,
-        "freshness_score": 14
+        "freshness_score": 9
       },
       "flow": {
         "incoming_deps": 0,
@@ -12805,7 +12667,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -12823,7 +12685,7 @@
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
-      "attention_rank": 22,
+      "attention_rank": 21,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -12928,7 +12790,7 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-14T12:32:02Z",
-        "avg_days_since_update": 30.211842783993657,
+        "avg_days_since_update": 31.668660380844837,
         "stale_count": 1,
         "stale_threshold_days": 14,
         "freshness_score": 0
@@ -12943,7 +12805,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -12961,7 +12823,7 @@
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
-      "attention_rank": 23,
+      "attention_rank": 22,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -13074,7 +12936,7 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-13T19:24:58Z",
-        "avg_days_since_update": 30.211842783993657,
+        "avg_days_since_update": 31.668660380844837,
         "stale_count": 1,
         "stale_threshold_days": 14,
         "freshness_score": 0
@@ -13089,7 +12951,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -13103,11 +12965,11 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 29,
+      "health": 28,
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
-      "attention_rank": 24,
+      "attention_rank": 23,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -13212,10 +13074,10 @@
       "freshness": {
         "most_recent_update": "2026-12-04T15:33:44Z",
         "oldest_open_issue": "2026-12-04T15:33:44Z",
-        "avg_days_since_update": 23.383092783993657,
+        "avg_days_since_update": 24.839910380844838,
         "stale_count": 1,
         "stale_threshold_days": 14,
-        "freshness_score": 16
+        "freshness_score": 11
       },
       "flow": {
         "incoming_deps": 0,
@@ -13227,7 +13089,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -13241,11 +13103,11 @@
       "open_count": 2,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 31,
+      "health": 29,
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
-      "attention_rank": 25,
+      "attention_rank": 24,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -13354,10 +13216,10 @@
       "freshness": {
         "most_recent_update": "2026-12-09T01:18:44Z",
         "oldest_open_issue": "2026-11-07T12:54:56Z",
-        "avg_days_since_update": 21.99841685806773,
+        "avg_days_since_update": 23.455234454918912,
         "stale_count": 2,
         "stale_threshold_days": 14,
-        "freshness_score": 21
+        "freshness_score": 16
       },
       "flow": {
         "incoming_deps": 0,
@@ -13369,7 +13231,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 2,
@@ -13387,7 +13249,7 @@
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
-      "attention_rank": 26,
+      "attention_rank": 25,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -13488,7 +13350,7 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-25T16:53:01Z",
-        "avg_days_since_update": 30.211842783993657,
+        "avg_days_since_update": 31.668660380844837,
         "stale_count": 1,
         "stale_threshold_days": 14,
         "freshness_score": 0
@@ -13503,7 +13365,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -13517,11 +13379,11 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 29,
+      "health": 28,
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
-      "attention_rank": 27,
+      "attention_rank": 26,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -13630,10 +13492,10 @@
       "freshness": {
         "most_recent_update": "2026-12-04T03:18:05Z",
         "oldest_open_issue": "2026-12-04T02:15:25Z",
-        "avg_days_since_update": 23.893960839549212,
+        "avg_days_since_update": 25.350778436400393,
         "stale_count": 1,
         "stale_threshold_days": 14,
-        "freshness_score": 14
+        "freshness_score": 9
       },
       "flow": {
         "incoming_deps": 0,
@@ -13645,7 +13507,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -13663,7 +13525,7 @@
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
-      "attention_rank": 28,
+      "attention_rank": 27,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -13768,7 +13630,7 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-20T12:38:21Z",
-        "avg_days_since_update": 30.211842783993657,
+        "avg_days_since_update": 31.668660380844837,
         "stale_count": 1,
         "stale_threshold_days": 14,
         "freshness_score": 0
@@ -13783,7 +13645,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -13797,11 +13659,11 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 29,
+      "health": 28,
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
-      "attention_rank": 29,
+      "attention_rank": 28,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -13906,10 +13768,10 @@
       "freshness": {
         "most_recent_update": "2026-12-04T15:33:42Z",
         "oldest_open_issue": "2026-12-04T15:33:42Z",
-        "avg_days_since_update": 23.383115932141806,
+        "avg_days_since_update": 24.839933528992987,
         "stale_count": 1,
         "stale_threshold_days": 14,
-        "freshness_score": 16
+        "freshness_score": 11
       },
       "flow": {
         "incoming_deps": 0,
@@ -13921,7 +13783,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -13939,7 +13801,7 @@
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
-      "attention_rank": 30,
+      "attention_rank": 29,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -14052,7 +13914,7 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-13T19:24:59Z",
-        "avg_days_since_update": 30.211842783993657,
+        "avg_days_since_update": 31.668660380844837,
         "stale_count": 1,
         "stale_threshold_days": 14,
         "freshness_score": 0
@@ -14067,7 +13929,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -14081,11 +13943,11 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 29,
+      "health": 28,
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
-      "attention_rank": 31,
+      "attention_rank": 30,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -14190,10 +14052,10 @@
       "freshness": {
         "most_recent_update": "2026-12-04T02:04:09Z",
         "oldest_open_issue": "2026-12-03T15:58:01Z",
-        "avg_days_since_update": 23.945303432141802,
+        "avg_days_since_update": 25.402121028992983,
         "stale_count": 1,
         "stale_threshold_days": 14,
-        "freshness_score": 14
+        "freshness_score": 9
       },
       "flow": {
         "incoming_deps": 0,
@@ -14205,7 +14067,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -14219,11 +14081,11 @@
       "open_count": 2,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 29,
+      "health": 28,
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
-      "attention_rank": 32,
+      "attention_rank": 31,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -14336,10 +14198,10 @@
       "freshness": {
         "most_recent_update": "2026-12-04T15:33:43Z",
         "oldest_open_issue": "2026-12-03T15:58:04Z",
-        "avg_days_since_update": 23.670210839549213,
+        "avg_days_since_update": 25.127028436400394,
         "stale_count": 2,
         "stale_threshold_days": 14,
-        "freshness_score": 15
+        "freshness_score": 10
       },
       "flow": {
         "incoming_deps": 0,
@@ -14351,7 +14213,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 2,
@@ -14369,7 +14231,7 @@
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
-      "attention_rank": 33,
+      "attention_rank": 32,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -14470,7 +14332,7 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-19T00:18:50Z",
-        "avg_days_since_update": 30.211842783993657,
+        "avg_days_since_update": 31.668660380844837,
         "stale_count": 1,
         "stale_threshold_days": 14,
         "freshness_score": 0
@@ -14485,7 +14347,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -14499,11 +14361,11 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 28,
+      "health": 27,
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
-      "attention_rank": 34,
+      "attention_rank": 33,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -14608,10 +14470,10 @@
       "freshness": {
         "most_recent_update": "2026-12-03T16:04:25Z",
         "oldest_open_issue": "2026-12-03T15:45:55Z",
-        "avg_days_since_update": 24.361784913623286,
+        "avg_days_since_update": 25.818602510474467,
         "stale_count": 1,
         "stale_threshold_days": 14,
-        "freshness_score": 12
+        "freshness_score": 7
       },
       "flow": {
         "incoming_deps": 0,
@@ -14623,7 +14485,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -14637,11 +14499,11 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 31,
+      "health": 30,
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
-      "attention_rank": 35,
+      "attention_rank": 34,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -14746,10 +14608,10 @@
       "freshness": {
         "most_recent_update": "2026-12-06T20:10:33Z",
         "oldest_open_issue": "2026-12-06T18:02:59Z",
-        "avg_days_since_update": 21.19085898769736,
+        "avg_days_since_update": 22.647676584548538,
         "stale_count": 1,
         "stale_threshold_days": 14,
-        "freshness_score": 24
+        "freshness_score": 19
       },
       "flow": {
         "incoming_deps": 0,
@@ -14761,7 +14623,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -14775,11 +14637,11 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 30,
+      "health": 28,
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
-      "attention_rank": 36,
+      "attention_rank": 35,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -14880,10 +14742,10 @@
       "freshness": {
         "most_recent_update": "2026-12-05T00:53:16Z",
         "oldest_open_issue": "2026-12-05T00:53:16Z",
-        "avg_days_since_update": 22.994527969178844,
+        "avg_days_since_update": 24.451345566030025,
         "stale_count": 1,
         "stale_threshold_days": 14,
-        "freshness_score": 17
+        "freshness_score": 12
       },
       "flow": {
         "incoming_deps": 0,
@@ -14895,7 +14757,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -14913,7 +14775,7 @@
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
-      "attention_rank": 37,
+      "attention_rank": 36,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -15018,7 +14880,7 @@
       "freshness": {
         "most_recent_update": "2026-11-29T20:08:31Z",
         "oldest_open_issue": "2026-11-20T15:50:10Z",
-        "avg_days_since_update": 28.1922710247344,
+        "avg_days_since_update": 29.649088621585577,
         "stale_count": 1,
         "stale_threshold_days": 14,
         "freshness_score": 0
@@ -15033,7 +14895,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -15047,11 +14909,11 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 29,
+      "health": 28,
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
-      "attention_rank": 38,
+      "attention_rank": 37,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -15160,10 +15022,10 @@
       "freshness": {
         "most_recent_update": "2026-12-04T03:17:22Z",
         "oldest_open_issue": "2026-11-13T19:24:59Z",
-        "avg_days_since_update": 23.8944585247344,
+        "avg_days_since_update": 25.35127612158558,
         "stale_count": 1,
         "stale_threshold_days": 14,
-        "freshness_score": 14
+        "freshness_score": 9
       },
       "flow": {
         "incoming_deps": 0,
@@ -15175,7 +15037,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -15189,11 +15051,11 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 29,
+      "health": 28,
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
-      "attention_rank": 39,
+      "attention_rank": 38,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -15298,10 +15160,10 @@
       "freshness": {
         "most_recent_update": "2026-12-04T15:33:45Z",
         "oldest_open_issue": "2026-12-04T15:33:45Z",
-        "avg_days_since_update": 23.38308120991958,
+        "avg_days_since_update": 24.839898806770762,
         "stale_count": 1,
         "stale_threshold_days": 14,
-        "freshness_score": 16
+        "freshness_score": 11
       },
       "flow": {
         "incoming_deps": 0,
@@ -15313,7 +15175,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -15327,11 +15189,11 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 29,
+      "health": 28,
       "health_level": "critical",
       "attention_score": 2,
       "normalized_score": 0.09869683593511204,
-      "attention_rank": 40,
+      "attention_rank": 39,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -15436,10 +15298,10 @@
       "freshness": {
         "most_recent_update": "2026-12-04T03:00:07Z",
         "oldest_open_issue": "2026-12-03T15:58:03Z",
-        "avg_days_since_update": 23.906437691401067,
+        "avg_days_since_update": 25.363255288252248,
         "stale_count": 1,
         "stale_threshold_days": 14,
-        "freshness_score": 14
+        "freshness_score": 9
       },
       "flow": {
         "incoming_deps": 0,
@@ -15451,7 +15313,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -15465,11 +15327,11 @@
       "open_count": 3,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 36,
+      "health": 35,
       "health_level": "critical",
       "attention_score": 1.6666666666666665,
       "normalized_score": 0.08224736327926004,
-      "attention_rank": 41,
+      "attention_rank": 40,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -15574,10 +15436,10 @@
       "freshness": {
         "most_recent_update": "2026-12-27T17:31:49Z",
         "oldest_open_issue": "2026-12-04T15:33:42Z",
-        "avg_days_since_update": 15.68909587041341,
+        "avg_days_since_update": 17.14591346726459,
         "stale_count": 2,
         "stale_threshold_days": 14,
-        "freshness_score": 43
+        "freshness_score": 38
       },
       "flow": {
         "incoming_deps": 0,
@@ -15589,7 +15451,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 3,
@@ -15607,7 +15469,7 @@
       "health_level": "critical",
       "attention_score": 1.6247582179929678,
       "normalized_score": 0.08017924763773848,
-      "attention_rank": 42,
+      "attention_rank": 41,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -15722,7 +15584,7 @@
       "freshness": {
         "most_recent_update": "2026-12-12T16:29:04Z",
         "oldest_open_issue": "2026-11-20T12:59:52Z",
-        "avg_days_since_update": 30.04144210057213,
+        "avg_days_since_update": 31.49825969742331,
         "stale_count": 21,
         "stale_threshold_days": 14,
         "freshness_score": 0
@@ -15740,7 +15602,7 @@
         "flow_score": 90
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 24,
@@ -15754,11 +15616,11 @@
       "open_count": 2,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 38,
+      "health": 37,
       "health_level": "critical",
       "attention_score": 1.5,
       "normalized_score": 0.07402262695133403,
-      "attention_rank": 43,
+      "attention_rank": 42,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -15863,10 +15725,10 @@
       "freshness": {
         "most_recent_update": "2026-12-26T13:00:34Z",
         "oldest_open_issue": "2026-12-01T12:39:43Z",
-        "avg_days_since_update": 13.90131037658625,
+        "avg_days_since_update": 15.358127973437432,
         "stale_count": 1,
         "stale_threshold_days": 14,
-        "freshness_score": 50
+        "freshness_score": 45
       },
       "flow": {
         "incoming_deps": 0,
@@ -15878,7 +15740,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 2,
@@ -15892,11 +15754,11 @@
       "open_count": 2,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 33,
+      "health": 31,
       "health_level": "critical",
       "attention_score": 1.5,
       "normalized_score": 0.07402262695133403,
-      "attention_rank": 44,
+      "attention_rank": 43,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -16001,10 +15863,10 @@
       "freshness": {
         "most_recent_update": "2026-12-15T16:12:11Z",
         "oldest_open_issue": "2026-11-30T22:59:19Z",
-        "avg_days_since_update": 19.715025654364027,
+        "avg_days_since_update": 21.171843251215208,
         "stale_count": 1,
         "stale_threshold_days": 14,
-        "freshness_score": 29
+        "freshness_score": 24
       },
       "flow": {
         "incoming_deps": 0,
@@ -16016,7 +15878,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 2,
@@ -16026,25 +15888,25 @@
     },
     {
       "label": "kernel",
-      "issue_count": 78,
-      "open_count": 61,
+      "issue_count": 79,
+      "open_count": 62,
       "closed_count": 17,
       "blocked_count": 8,
       "health": 53,
       "health_level": "warning",
-      "attention_score": 1.4007728607381231,
-      "normalized_score": 0.06912592460931405,
-      "attention_rank": 45,
+      "attention_score": 1.4355550562261647,
+      "normalized_score": 0.07084237093008716,
+      "attention_rank": 44,
       "closed_last_7_days": 3,
       "closed_last_30_days": 11,
-      "trend_direction": "declining",
+      "trend_direction": "improving",
       "weekly_closed": [
         2,
         5,
         3,
         0
       ],
-      "stale_count": 43,
+      "stale_count": 46,
       "incoming_deps": 13,
       "outgoing_deps": 17,
       "incoming_labels": [
@@ -16087,13 +15949,13 @@
         }
       ],
       "top_core_issue_id": "dragonfly-6es.1",
-      "critical_path_count": 78,
+      "critical_path_count": 79,
       "velocity": {
         "closed_last_7_days": 3,
         "closed_last_30_days": 11,
         "avg_days_to_close": 9.058677832244008,
-        "trend_direction": "declining",
-        "trend_percent": -40,
+        "trend_direction": "improving",
+        "trend_percent": 100,
         "velocity_score": 100,
         "historical": {
           "label": "kernel",
@@ -16196,12 +16058,12 @@
         }
       },
       "freshness": {
-        "most_recent_update": "2026-12-28T00:44:36Z",
+        "most_recent_update": "2026-12-28T23:53:09Z",
         "oldest_open_issue": "2026-11-13T19:24:57Z",
-        "avg_days_since_update": 20.657258691704648,
-        "stale_count": 43,
+        "avg_days_since_update": 20.931123418479253,
+        "stale_count": 46,
         "stale_threshold_days": 14,
-        "freshness_score": 26
+        "freshness_score": 25
       },
       "flow": {
         "incoming_deps": 13,
@@ -16228,10 +16090,10 @@
         "flow_score": 35
       },
       "criticality": {
-        "avg_pagerank": 0.004013037747762295,
-        "avg_betweenness": 0.3717948717948718,
+        "avg_pagerank": 0.003989170047586852,
+        "avg_betweenness": 0.3670886075949367,
         "max_betweenness": 10,
-        "critical_path_count": 78,
+        "critical_path_count": 79,
         "bottleneck_count": 7,
         "criticality_score": 52
       }
@@ -16242,11 +16104,11 @@
       "open_count": 4,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 36,
+      "health": 35,
       "health_level": "critical",
       "attention_score": 1.3675215296928223,
       "normalized_score": 0.06748502402691296,
-      "attention_rank": 46,
+      "attention_rank": 45,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -16351,10 +16213,10 @@
       "freshness": {
         "most_recent_update": "2026-12-12T12:10:07Z",
         "oldest_open_issue": "2026-12-11T14:33:51Z",
-        "avg_days_since_update": 15.809530862697361,
+        "avg_days_since_update": 17.266348459548542,
         "stale_count": 4,
         "stale_threshold_days": 14,
-        "freshness_score": 43
+        "freshness_score": 38
       },
       "flow": {
         "incoming_deps": 0,
@@ -16366,7 +16228,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 4,
@@ -16380,11 +16242,11 @@
       "open_count": 20,
       "closed_count": 4,
       "blocked_count": 0,
-      "health": 36,
+      "health": 34,
       "health_level": "critical",
       "attention_score": 1.3172382325931047,
       "normalized_score": 0.06500362286484931,
-      "attention_rank": 47,
+      "attention_rank": 46,
       "closed_last_7_days": 0,
       "closed_last_30_days": 1,
       "trend_direction": "stable",
@@ -16513,12 +16375,12 @@
         }
       },
       "freshness": {
-        "most_recent_update": "2026-12-28T00:44:36Z",
+        "most_recent_update": "2026-12-28T00:47:52Z",
         "oldest_open_issue": "2026-11-14T12:32:02Z",
-        "avg_days_since_update": 19.119710839549217,
+        "avg_days_since_update": 20.576415010474467,
         "stale_count": 15,
         "stale_threshold_days": 14,
-        "freshness_score": 31
+        "freshness_score": 26
       },
       "flow": {
         "incoming_deps": 0,
@@ -16532,7 +16394,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.0032843484927843705,
+        "avg_pagerank": 0.0032741773331101194,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 24,
@@ -16546,11 +16408,11 @@
       "open_count": 3,
       "closed_count": 2,
       "blocked_count": 0,
-      "health": 29,
+      "health": 27,
       "health_level": "critical",
       "attention_score": 1.2,
       "normalized_score": 0.05921810156106722,
-      "attention_rank": 48,
+      "attention_rank": 47,
       "closed_last_7_days": 0,
       "closed_last_30_days": 0,
       "trend_direction": "stable",
@@ -16672,10 +16534,10 @@
       "freshness": {
         "most_recent_update": "2026-12-09T01:18:44Z",
         "oldest_open_issue": "2026-11-07T12:54:56Z",
-        "avg_days_since_update": 24.063034913623287,
+        "avg_days_since_update": 25.519852510474465,
         "stale_count": 3,
         "stale_threshold_days": 14,
-        "freshness_score": 14
+        "freshness_score": 8
       },
       "flow": {
         "incoming_deps": 0,
@@ -16687,7 +16549,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 5,
@@ -16705,7 +16567,7 @@
       "health_level": "critical",
       "attention_score": 1.108298167887331,
       "normalized_score": 0.05469276122158059,
-      "attention_rank": 49,
+      "attention_rank": 48,
       "closed_last_7_days": 2,
       "closed_last_30_days": 2,
       "trend_direction": "improving",
@@ -16839,7 +16701,7 @@
       "freshness": {
         "most_recent_update": "2026-12-23T23:20:36Z",
         "oldest_open_issue": "2026-11-13T19:24:57Z",
-        "avg_days_since_update": 28.002938463006004,
+        "avg_days_since_update": 29.459756059857185,
         "stale_count": 9,
         "stale_threshold_days": 14,
         "freshness_score": 0
@@ -16864,10 +16726,148 @@
         "flow_score": 80
       },
       "criticality": {
-        "avg_pagerank": 0.0033465271758507556,
+        "avg_pagerank": 0.0033361634568050457,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 11,
+        "bottleneck_count": 0,
+        "criticality_score": 1
+      }
+    },
+    {
+      "label": "devfs",
+      "issue_count": 1,
+      "open_count": 1,
+      "closed_count": 0,
+      "blocked_count": 0,
+      "health": 50,
+      "health_level": "warning",
+      "attention_score": 1,
+      "normalized_score": 0.04934841796755602,
+      "attention_rank": 49,
+      "closed_last_7_days": 0,
+      "closed_last_30_days": 0,
+      "trend_direction": "stable",
+      "weekly_closed": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "stale_count": 0,
+      "incoming_deps": 0,
+      "outgoing_deps": 0,
+      "cooccurring_labels": [
+        {
+          "label": "kernel",
+          "count": 1
+        },
+        {
+          "label": "vfs",
+          "count": 1
+        }
+      ],
+      "top_core_issue_id": "dragonfly-1a3",
+      "critical_path_count": 1,
+      "velocity": {
+        "closed_last_7_days": 0,
+        "closed_last_30_days": 0,
+        "avg_days_to_close": 0,
+        "trend_direction": "stable",
+        "trend_percent": 0,
+        "velocity_score": 0,
+        "historical": {
+          "label": "devfs",
+          "weekly_velocity": [
+            {
+              "week_start": "2026-12-28T00:00:00Z",
+              "week_end": "2027-01-04T00:00:00Z",
+              "closed": 0,
+              "weeks_ago": 0,
+              "cumulative": 0
+            },
+            {
+              "week_start": "2026-12-21T00:00:00Z",
+              "week_end": "2026-12-28T00:00:00Z",
+              "closed": 0,
+              "weeks_ago": 1,
+              "cumulative": 0
+            },
+            {
+              "week_start": "2026-12-14T00:00:00Z",
+              "week_end": "2026-12-21T00:00:00Z",
+              "closed": 0,
+              "weeks_ago": 2,
+              "cumulative": 0
+            },
+            {
+              "week_start": "2026-12-07T00:00:00Z",
+              "week_end": "2026-12-14T00:00:00Z",
+              "closed": 0,
+              "weeks_ago": 3,
+              "cumulative": 0
+            },
+            {
+              "week_start": "2026-11-30T00:00:00Z",
+              "week_end": "2026-12-07T00:00:00Z",
+              "closed": 0,
+              "weeks_ago": 4,
+              "cumulative": 0
+            },
+            {
+              "week_start": "2026-11-23T00:00:00Z",
+              "week_end": "2026-11-30T00:00:00Z",
+              "closed": 0,
+              "weeks_ago": 5,
+              "cumulative": 0
+            },
+            {
+              "week_start": "2026-11-16T00:00:00Z",
+              "week_end": "2026-11-23T00:00:00Z",
+              "closed": 0,
+              "weeks_ago": 6,
+              "cumulative": 0
+            },
+            {
+              "week_start": "2026-11-09T00:00:00Z",
+              "week_end": "2026-11-16T00:00:00Z",
+              "closed": 0,
+              "weeks_ago": 7,
+              "cumulative": 0
+            }
+          ],
+          "weeks_analyzed": 8,
+          "moving_avg_4_week": 0,
+          "peak_week": 0,
+          "peak_velocity": 0,
+          "trough_week": 0,
+          "trough_velocity": 0,
+          "variance": 0,
+          "consistency_score": 0
+        }
+      },
+      "freshness": {
+        "most_recent_update": "2026-12-28T15:55:50Z",
+        "oldest_open_issue": "2026-11-25T23:00:10Z",
+        "avg_days_since_update": 0.8245631586226158,
+        "stale_count": 0,
+        "stale_threshold_days": 14,
+        "freshness_score": 97
+      },
+      "flow": {
+        "incoming_deps": 0,
+        "outgoing_deps": 0,
+        "incoming_labels": null,
+        "outgoing_labels": null,
+        "blocked_by_external": 0,
+        "blocking_external": 0,
+        "flow_score": 100
+      },
+      "criticality": {
+        "avg_pagerank": 0.003096860400284779,
+        "avg_betweenness": 0,
+        "max_betweenness": 0,
+        "critical_path_count": 1,
         "bottleneck_count": 0,
         "criticality_score": 1
       }
@@ -16878,8 +16878,8 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 41,
-      "health_level": "warning",
+      "health": 39,
+      "health_level": "critical",
       "attention_score": 1,
       "normalized_score": 0.04934841796755602,
       "attention_rank": 50,
@@ -16991,10 +16991,10 @@
       "freshness": {
         "most_recent_update": "2026-12-17T10:42:13Z",
         "oldest_open_issue": "2026-12-03T15:58:05Z",
-        "avg_days_since_update": 10.585534913623286,
+        "avg_days_since_update": 12.042352510474467,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 62
+        "freshness_score": 56
       },
       "flow": {
         "incoming_deps": 0,
@@ -17006,7 +17006,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -17020,7 +17020,7 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 50,
+      "health": 49,
       "health_level": "warning",
       "attention_score": 1,
       "normalized_score": 0.04934841796755602,
@@ -17125,10 +17125,10 @@
       "freshness": {
         "most_recent_update": "2026-12-27T17:31:50Z",
         "oldest_open_issue": "2026-12-19T22:40:32Z",
-        "avg_days_since_update": 0.30107889510476854,
+        "avg_days_since_update": 1.7578964919559492,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 98
+        "freshness_score": 93
       },
       "flow": {
         "incoming_deps": 0,
@@ -17140,7 +17140,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -17275,7 +17275,7 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-07T12:54:56Z",
-        "avg_days_since_update": 30.211842783993657,
+        "avg_days_since_update": 31.668660380844837,
         "stale_count": 1,
         "stale_threshold_days": 14,
         "freshness_score": 0
@@ -17290,7 +17290,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 2,
@@ -17304,7 +17304,7 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 50,
+      "health": 49,
       "health_level": "warning",
       "attention_score": 1,
       "normalized_score": 0.04934841796755602,
@@ -17409,10 +17409,10 @@
       "freshness": {
         "most_recent_update": "2026-12-27T17:31:50Z",
         "oldest_open_issue": "2026-12-19T23:01:30Z",
-        "avg_days_since_update": 0.30107889510476854,
+        "avg_days_since_update": 1.7578964919559492,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 98
+        "freshness_score": 93
       },
       "flow": {
         "incoming_deps": 0,
@@ -17424,7 +17424,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -17438,7 +17438,7 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 39,
+      "health": 38,
       "health_level": "critical",
       "attention_score": 1,
       "normalized_score": 0.04934841796755602,
@@ -17543,10 +17543,10 @@
       "freshness": {
         "most_recent_update": "2026-12-15T16:12:11Z",
         "oldest_open_issue": "2026-12-11T00:39:01Z",
-        "avg_days_since_update": 12.356391395104767,
+        "avg_days_since_update": 13.813208991955948,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 55
+        "freshness_score": 50
       },
       "flow": {
         "incoming_deps": 0,
@@ -17558,7 +17558,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -17572,7 +17572,7 @@
       "open_count": 1,
       "closed_count": 0,
       "blocked_count": 0,
-      "health": 39,
+      "health": 38,
       "health_level": "critical",
       "attention_score": 1,
       "normalized_score": 0.04934841796755602,
@@ -17671,10 +17671,10 @@
       "freshness": {
         "most_recent_update": "2026-12-15T17:05:35Z",
         "oldest_open_issue": "2026-12-15T17:05:35Z",
-        "avg_days_since_update": 12.319308061771435,
+        "avg_days_since_update": 13.776125658622616,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 56
+        "freshness_score": 50
       },
       "flow": {
         "incoming_deps": 0,
@@ -17686,7 +17686,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -17700,7 +17700,7 @@
       "open_count": 1,
       "closed_count": 1,
       "blocked_count": 0,
-      "health": 29,
+      "health": 28,
       "health_level": "critical",
       "attention_score": 1,
       "normalized_score": 0.04934841796755602,
@@ -17821,10 +17821,10 @@
       "freshness": {
         "most_recent_update": "2026-12-04T15:33:45Z",
         "oldest_open_issue": "2026-12-04T15:33:45Z",
-        "avg_days_since_update": 23.38308120991958,
+        "avg_days_since_update": 24.839898806770762,
         "stale_count": 1,
         "stale_threshold_days": 14,
-        "freshness_score": 16
+        "freshness_score": 11
       },
       "flow": {
         "incoming_deps": 0,
@@ -17836,7 +17836,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 2,
@@ -17850,7 +17850,7 @@
       "open_count": 3,
       "closed_count": 1,
       "blocked_count": 0,
-      "health": 38,
+      "health": 37,
       "health_level": "critical",
       "attention_score": 1,
       "normalized_score": 0.04934841796755602,
@@ -17975,10 +17975,10 @@
       "freshness": {
         "most_recent_update": "2026-12-27T12:02:55Z",
         "oldest_open_issue": "2026-11-07T12:54:56Z",
-        "avg_days_since_update": 13.787664543252916,
+        "avg_days_since_update": 15.244482140104097,
         "stale_count": 1,
         "stale_threshold_days": 14,
-        "freshness_score": 50
+        "freshness_score": 45
       },
       "flow": {
         "incoming_deps": 0,
@@ -17990,7 +17990,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 4,
@@ -18004,7 +18004,7 @@
       "open_count": 3,
       "closed_count": 1,
       "blocked_count": 0,
-      "health": 33,
+      "health": 31,
       "health_level": "critical",
       "attention_score": 0.75,
       "normalized_score": 0.03701131347566702,
@@ -18129,10 +18129,10 @@
       "freshness": {
         "most_recent_update": "2026-12-08T18:59:16Z",
         "oldest_open_issue": "2026-11-07T12:54:56Z",
-        "avg_days_since_update": 22.54781500621588,
+        "avg_days_since_update": 24.004632603067062,
         "stale_count": 3,
         "stale_threshold_days": 14,
-        "freshness_score": 19
+        "freshness_score": 14
       },
       "flow": {
         "incoming_deps": 0,
@@ -18144,7 +18144,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 4,
@@ -18275,7 +18275,7 @@
       "freshness": {
         "most_recent_update": "2026-11-27T19:40:20Z",
         "oldest_open_issue": "2026-11-25T21:58:43Z",
-        "avg_days_since_update": 31.13185435806773,
+        "avg_days_since_update": 32.588671954918915,
         "stale_count": 1,
         "stale_threshold_days": 14,
         "freshness_score": 0
@@ -18290,7 +18290,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.004426736191810556,
+        "avg_pagerank": 0.004413027211146248,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 2,
@@ -18304,7 +18304,7 @@
       "open_count": 2,
       "closed_count": 1,
       "blocked_count": 0,
-      "health": 50,
+      "health": 49,
       "health_level": "warning",
       "attention_score": 0.6666666666666666,
       "normalized_score": 0.032898945311704016,
@@ -18429,10 +18429,10 @@
       "freshness": {
         "most_recent_update": "2026-12-27T17:31:50Z",
         "oldest_open_issue": "2026-12-19T22:40:32Z",
-        "avg_days_since_update": 0.30107889510476854,
+        "avg_days_since_update": 1.7578964919559492,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 98
+        "freshness_score": 93
       },
       "flow": {
         "incoming_deps": 0,
@@ -18444,7 +18444,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 3,
@@ -18458,7 +18458,7 @@
       "open_count": 4,
       "closed_count": 3,
       "blocked_count": 0,
-      "health": 34,
+      "health": 33,
       "health_level": "critical",
       "attention_score": 0.5714285714285713,
       "normalized_score": 0.028199095981460576,
@@ -18587,10 +18587,10 @@
       "freshness": {
         "most_recent_update": "2026-12-23T23:20:36Z",
         "oldest_open_issue": "2026-12-03T15:58:03Z",
-        "avg_days_since_update": 23.524681325660325,
+        "avg_days_since_update": 24.981498922511506,
         "stale_count": 4,
         "stale_threshold_days": 14,
-        "freshness_score": 15
+        "freshness_score": 10
       },
       "flow": {
         "incoming_deps": 0,
@@ -18602,7 +18602,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.0031064807278596888,
+        "avg_pagerank": 0.0030968604002847796,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 7,
@@ -18616,7 +18616,7 @@
       "open_count": 11,
       "closed_count": 5,
       "blocked_count": 2,
-      "health": 53,
+      "health": 51,
       "health_level": "warning",
       "attention_score": 0.5247312914183823,
       "normalized_score": 0.025894659089569772,
@@ -18755,10 +18755,10 @@
       "freshness": {
         "most_recent_update": "2026-12-27T17:19:04Z",
         "oldest_open_issue": "2026-11-13T19:24:57Z",
-        "avg_days_since_update": 11.385434955710828,
+        "avg_days_since_update": 12.842252552562009,
         "stale_count": 5,
         "stale_threshold_days": 14,
-        "freshness_score": 59
+        "freshness_score": 54
       },
       "flow": {
         "incoming_deps": 1,
@@ -18774,7 +18774,7 @@
         "flow_score": 95
       },
       "criticality": {
-        "avg_pagerank": 0.0036015765268412646,
+        "avg_pagerank": 0.003590422954357829,
         "avg_betweenness": 0.0625,
         "max_betweenness": 1,
         "critical_path_count": 16,
@@ -18788,7 +18788,7 @@
       "open_count": 1,
       "closed_count": 1,
       "blocked_count": 0,
-      "health": 36,
+      "health": 34,
       "health_level": "critical",
       "attention_score": 0.5,
       "normalized_score": 0.02467420898377801,
@@ -18909,10 +18909,10 @@
       "freshness": {
         "most_recent_update": "2026-12-08T18:59:16Z",
         "oldest_open_issue": "2026-11-10T15:24:23Z",
-        "avg_days_since_update": 19.240361302512174,
+        "avg_days_since_update": 20.697178899363355,
         "stale_count": 1,
         "stale_threshold_days": 14,
-        "freshness_score": 31
+        "freshness_score": 26
       },
       "flow": {
         "incoming_deps": 0,
@@ -18924,7 +18924,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 2,
@@ -18938,7 +18938,7 @@
       "open_count": 1,
       "closed_count": 1,
       "blocked_count": 0,
-      "health": 45,
+      "health": 44,
       "health_level": "warning",
       "attention_score": 0.5,
       "normalized_score": 0.02467420898377801,
@@ -19059,10 +19059,10 @@
       "freshness": {
         "most_recent_update": "2026-12-21T23:46:15Z",
         "oldest_open_issue": "2026-12-04T15:33:41Z",
-        "avg_days_since_update": 6.041067321030694,
+        "avg_days_since_update": 7.497884917881875,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 78
+        "freshness_score": 73
       },
       "flow": {
         "incoming_deps": 0,
@@ -19074,7 +19074,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 2,
@@ -19088,7 +19088,7 @@
       "open_count": 1,
       "closed_count": 1,
       "blocked_count": 0,
-      "health": 36,
+      "health": 34,
       "health_level": "critical",
       "attention_score": 0.5,
       "normalized_score": 0.02467420898377801,
@@ -19201,10 +19201,10 @@
       "freshness": {
         "most_recent_update": "2026-12-11T00:02:22Z",
         "oldest_open_issue": "2026-12-06T19:38:43Z",
-        "avg_days_since_update": 19.008115932141806,
+        "avg_days_since_update": 20.464933528992987,
         "stale_count": 1,
         "stale_threshold_days": 14,
-        "freshness_score": 32
+        "freshness_score": 26
       },
       "flow": {
         "incoming_deps": 0,
@@ -19216,7 +19216,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 2,
@@ -19230,10 +19230,10 @@
       "open_count": 4,
       "closed_count": 2,
       "blocked_count": 0,
-      "health": 40,
+      "health": 44,
       "health_level": "warning",
-      "attention_score": 0.4999999999999999,
-      "normalized_score": 0.024674208983778007,
+      "attention_score": 0.4166666666666666,
+      "normalized_score": 0.020561840819815005,
       "attention_rank": 66,
       "closed_last_7_days": 0,
       "closed_last_30_days": 1,
@@ -19244,7 +19244,7 @@
         0,
         0
       ],
-      "stale_count": 2,
+      "stale_count": 1,
       "incoming_deps": 0,
       "outgoing_deps": 0,
       "cooccurring_labels": [
@@ -19356,12 +19356,12 @@
         }
       },
       "freshness": {
-        "most_recent_update": "2026-12-27T17:31:49Z",
+        "most_recent_update": "2026-12-28T15:55:50Z",
         "oldest_open_issue": "2026-11-25T23:00:10Z",
-        "avg_days_since_update": 14.715641973808472,
-        "stale_count": 2,
+        "avg_days_since_update": 10.007754709548541,
+        "stale_count": 1,
         "stale_threshold_days": 14,
-        "freshness_score": 47
+        "freshness_score": 64
       },
       "flow": {
         "incoming_deps": 0,
@@ -19373,7 +19373,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 6,
@@ -19387,7 +19387,7 @@
       "open_count": 2,
       "closed_count": 2,
       "blocked_count": 0,
-      "health": 43,
+      "health": 41,
       "health_level": "warning",
       "attention_score": 0.375,
       "normalized_score": 0.01850565673783351,
@@ -19515,10 +19515,10 @@
       "freshness": {
         "most_recent_update": "2026-12-24T13:20:31Z",
         "oldest_open_issue": "2026-11-10T15:24:23Z",
-        "avg_days_since_update": 11.357982830289952,
+        "avg_days_since_update": 12.814800427141133,
         "stale_count": 1,
         "stale_threshold_days": 14,
-        "freshness_score": 59
+        "freshness_score": 54
       },
       "flow": {
         "incoming_deps": 0,
@@ -19530,7 +19530,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 4,
@@ -19544,7 +19544,7 @@
       "open_count": 8,
       "closed_count": 4,
       "blocked_count": 0,
-      "health": 42,
+      "health": 41,
       "health_level": "warning",
       "attention_score": 0.29166666666666663,
       "normalized_score": 0.014393288573870506,
@@ -19676,10 +19676,10 @@
       "freshness": {
         "most_recent_update": "2026-12-27T17:31:49Z",
         "oldest_open_issue": "2026-11-07T12:54:56Z",
-        "avg_days_since_update": 17.559386186771434,
+        "avg_days_since_update": 19.016203783622615,
         "stale_count": 6,
         "stale_threshold_days": 14,
-        "freshness_score": 37
+        "freshness_score": 32
       },
       "flow": {
         "incoming_deps": 0,
@@ -19691,7 +19691,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.0031064807278596896,
+        "avg_pagerank": 0.0030968604002847787,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 12,
@@ -19705,7 +19705,7 @@
       "open_count": 4,
       "closed_count": 2,
       "blocked_count": 0,
-      "health": 42,
+      "health": 40,
       "health_level": "warning",
       "attention_score": 0.2547770580208956,
       "normalized_score": 0.012572844747759429,
@@ -19829,10 +19829,10 @@
       "freshness": {
         "most_recent_update": "2026-12-15T18:23:16Z",
         "oldest_open_issue": "2026-12-11T23:17:26Z",
-        "avg_days_since_update": 12.26937750621588,
+        "avg_days_since_update": 13.726195103067061,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 56
+        "freshness_score": 50
       },
       "flow": {
         "incoming_deps": 0,
@@ -19844,7 +19844,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003546565882509978,
+        "avg_pagerank": 0.0035355826705719354,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 6,
@@ -19858,7 +19858,7 @@
       "open_count": 7,
       "closed_count": 6,
       "blocked_count": 3,
-      "health": 64,
+      "health": 63,
       "health_level": "warning",
       "attention_score": 0.23859358770938213,
       "normalized_score": 0.011774216090661328,
@@ -19995,10 +19995,10 @@
       "freshness": {
         "most_recent_update": "2026-12-27T17:19:04Z",
         "oldest_open_issue": "2026-12-17T21:41:15Z",
-        "avg_days_since_update": 5.950688683464557,
+        "avg_days_since_update": 7.407506280315738,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 78
+        "freshness_score": 73
       },
       "flow": {
         "incoming_deps": 4,
@@ -20017,7 +20017,7 @@
         "flow_score": 80
       },
       "criticality": {
-        "avg_pagerank": 0.004914833289919864,
+        "avg_pagerank": 0.004899612741813233,
         "avg_betweenness": 1,
         "max_betweenness": 5,
         "critical_path_count": 13,
@@ -20174,7 +20174,7 @@
       "freshness": {
         "most_recent_update": "2026-12-12T16:29:04Z",
         "oldest_open_issue": "2026-11-20T12:38:21Z",
-        "avg_days_since_update": 29.4124659321418,
+        "avg_days_since_update": 30.869283528992977,
         "stale_count": 25,
         "stale_threshold_days": 14,
         "freshness_score": 0
@@ -20192,7 +20192,7 @@
         "flow_score": 90
       },
       "criticality": {
-        "avg_pagerank": 0.0031064807278596875,
+        "avg_pagerank": 0.003096860400284781,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 34,
@@ -20206,7 +20206,7 @@
       "open_count": 1,
       "closed_count": 2,
       "blocked_count": 0,
-      "health": 37,
+      "health": 35,
       "health_level": "critical",
       "attention_score": 0.17316012681334012,
       "normalized_score": 0.008545178313299713,
@@ -20328,10 +20328,10 @@
       "freshness": {
         "most_recent_update": "2026-12-07T15:29:47Z",
         "oldest_open_issue": "2026-12-06T18:02:59Z",
-        "avg_days_since_update": 21.19085898769736,
+        "avg_days_since_update": 22.647676584548538,
         "stale_count": 1,
         "stale_threshold_days": 14,
-        "freshness_score": 24
+        "freshness_score": 19
       },
       "flow": {
         "incoming_deps": 0,
@@ -20343,7 +20343,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003986651037160266,
+        "avg_pagerank": 0.003974304940859092,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 3,
@@ -20357,21 +20357,21 @@
       "open_count": 21,
       "closed_count": 7,
       "blocked_count": 0,
-      "health": 54,
+      "health": 53,
       "health_level": "warning",
-      "attention_score": 0.13247604707508254,
-      "normalized_score": 0.006537483341750801,
+      "attention_score": 0.1553167448466485,
+      "normalized_score": 0.007664635642052664,
       "attention_rank": 73,
       "closed_last_7_days": 0,
       "closed_last_30_days": 6,
-      "trend_direction": "declining",
+      "trend_direction": "stable",
       "weekly_closed": [
         1,
         5,
         0,
         0
       ],
-      "stale_count": 8,
+      "stale_count": 13,
       "incoming_deps": 0,
       "outgoing_deps": 0,
       "cooccurring_labels": [
@@ -20402,8 +20402,8 @@
         "closed_last_7_days": 0,
         "closed_last_30_days": 6,
         "avg_days_to_close": 1.943829365079365,
-        "trend_direction": "declining",
-        "trend_percent": -100,
+        "trend_direction": "stable",
+        "trend_percent": 0,
         "velocity_score": 60,
         "historical": {
           "label": "hammer2",
@@ -20492,10 +20492,10 @@
       "freshness": {
         "most_recent_update": "2026-12-15T18:23:16Z",
         "oldest_open_issue": "2026-12-04T15:33:46Z",
-        "avg_days_since_update": 14.152593445369323,
-        "stale_count": 8,
+        "avg_days_since_update": 15.609411042220504,
+        "stale_count": 13,
         "stale_threshold_days": 14,
-        "freshness_score": 49
+        "freshness_score": 44
       },
       "flow": {
         "incoming_deps": 0,
@@ -20507,7 +20507,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.0034695510188123787,
+        "avg_pagerank": 0.003458806312488408,
         "avg_betweenness": 0.03571428571428571,
         "max_betweenness": 1,
         "critical_path_count": 28,
@@ -20521,7 +20521,7 @@
       "open_count": 1,
       "closed_count": 3,
       "blocked_count": 0,
-      "health": 39,
+      "health": 38,
       "health_level": "critical",
       "attention_score": 0.125,
       "normalized_score": 0.0061685522459445025,
@@ -20650,10 +20650,10 @@
       "freshness": {
         "most_recent_update": "2026-12-23T23:20:36Z",
         "oldest_open_issue": "2026-12-03T15:58:05Z",
-        "avg_days_since_update": 23.94219000621588,
+        "avg_days_since_update": 25.399007603067062,
         "stale_count": 1,
         "stale_threshold_days": 14,
-        "freshness_score": 14
+        "freshness_score": 9
       },
       "flow": {
         "incoming_deps": 0,
@@ -20665,7 +20665,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 4,
@@ -20679,7 +20679,7 @@
       "open_count": 40,
       "closed_count": 11,
       "blocked_count": 0,
-      "health": 65,
+      "health": 64,
       "health_level": "warning",
       "attention_score": 0.040355149551342166,
       "normalized_score": 0.0019914627872028644,
@@ -20800,10 +20800,10 @@
       "freshness": {
         "most_recent_update": "2026-12-27T12:54:50Z",
         "oldest_open_issue": "2026-12-15T16:17:03Z",
-        "avg_days_since_update": 11.888418304826995,
+        "avg_days_since_update": 13.345235901678175,
         "stale_count": 0,
         "stale_threshold_days": 14,
-        "freshness_score": 57
+        "freshness_score": 52
       },
       "flow": {
         "incoming_deps": 0,
@@ -20815,7 +20815,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.004950523824072454,
+        "avg_pagerank": 0.004935192743939451,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 51,
@@ -20969,7 +20969,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -21111,7 +21111,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -21253,7 +21253,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -21407,7 +21407,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -21560,7 +21560,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.004426736191810556,
+        "avg_pagerank": 0.004413027211146248,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 2,
@@ -21702,7 +21702,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.005746991655761422,
+        "avg_pagerank": 0.005729194022007717,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -21848,7 +21848,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -21994,7 +21994,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -22140,7 +22140,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -22282,7 +22282,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -22432,7 +22432,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -22586,7 +22586,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -22732,7 +22732,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -22874,7 +22874,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -23020,7 +23020,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -23174,7 +23174,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -23312,7 +23312,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -23444,7 +23444,7 @@
         "flow_score": 100
       },
       "criticality": {
-        "avg_pagerank": 0.003106480727859689,
+        "avg_pagerank": 0.003096860400284779,
         "avg_betweenness": 0,
         "max_betweenness": 0,
         "critical_path_count": 1,
@@ -23454,7 +23454,7 @@
     }
   ],
   "output_format": "json",
-  "scope_hash": "b4587918c4491434b84b7ccc0343acd3fcde7ec1c303b4b24873c35cdabe244e",
+  "scope_hash": "c160a82c554d63ab7269446a6e1622348ee054ea44e4f98cce1e709fc0efa36e",
   "source_authority": {
     "state": "complete",
     "claim_safe": true,
@@ -23462,11 +23462,11 @@
     "loaded": 1,
     "failed": 0,
     "disabled": 0,
-    "valid": 260,
+    "valid": 261,
     "errors": 0,
     "skipped": 0,
     "read_errors": 0,
-    "visible": 260,
+    "visible": 261,
     "tombstones": 0,
     "warning_count": 0,
     "sources": [
@@ -23474,12 +23474,12 @@
         "source_path": "/home/runner/work/_temp/dragonfly-dashboard/public/issues.jsonl",
         "source_kind": "jsonl_local",
         "status": "loaded",
-        "data_hash": "5ab08f8f34b38b6527b4078351470115bcc628f346188e1c318764bbcd93d9a9",
-        "valid": 260,
+        "data_hash": "5fa8b5bbadb2a8f2c28a882b111ed6045dfea4e0dac8afc5354156a36baa9a6e",
+        "valid": 261,
         "errors": 0,
         "skipped": 0,
         "read_errors": 0,
-        "visible": 260,
+        "visible": 261,
         "tombstones": 0,
         "stale": false,
         "warning_count": 0
